@@ -1,0 +1,2895 @@
+{
+  "duration": 109.5254,
+  "fps": 30,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.16,
+      "startFrame": 0,
+      "endFrame": 95,
+      "text": "Day 26, 92% of you voted to brush the teeth.",
+      "words": [
+        {
+          "word": "Day",
+          "start": 0.0,
+          "end": 0.1,
+          "startFrame": 0,
+          "endFrame": 3
+        },
+        {
+          "word": "26,",
+          "start": 0.1,
+          "end": 0.38,
+          "startFrame": 3,
+          "endFrame": 11
+        },
+        {
+          "word": "92",
+          "start": 1.12,
+          "end": 1.54,
+          "startFrame": 34,
+          "endFrame": 46
+        },
+        {
+          "word": "%",
+          "start": 1.54,
+          "end": 2.0,
+          "startFrame": 46,
+          "endFrame": 60
+        },
+        {
+          "word": "of",
+          "start": 2.0,
+          "end": 2.16,
+          "startFrame": 60,
+          "endFrame": 65
+        },
+        {
+          "word": "you",
+          "start": 2.16,
+          "end": 2.24,
+          "startFrame": 65,
+          "endFrame": 67
+        },
+        {
+          "word": "voted",
+          "start": 2.24,
+          "end": 2.46,
+          "startFrame": 67,
+          "endFrame": 74
+        },
+        {
+          "word": "to",
+          "start": 2.46,
+          "end": 2.6,
+          "startFrame": 74,
+          "endFrame": 78
+        },
+        {
+          "word": "brush",
+          "start": 2.6,
+          "end": 2.78,
+          "startFrame": 78,
+          "endFrame": 83
+        },
+        {
+          "word": "the",
+          "start": 2.78,
+          "end": 3.0,
+          "startFrame": 83,
+          "endFrame": 90
+        },
+        {
+          "word": "teeth.",
+          "start": 3.0,
+          "end": 3.16,
+          "startFrame": 90,
+          "endFrame": 95
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.82,
+      "end": 5.9,
+      "startFrame": 115,
+      "endFrame": 177,
+      "text": "The other 8% wanted to shave the neck beard,",
+      "words": [
+        {
+          "word": "The",
+          "start": 3.82,
+          "end": 3.9,
+          "startFrame": 115,
+          "endFrame": 117
+        },
+        {
+          "word": "other",
+          "start": 3.9,
+          "end": 4.08,
+          "startFrame": 117,
+          "endFrame": 122
+        },
+        {
+          "word": "8",
+          "start": 4.08,
+          "end": 4.36,
+          "startFrame": 122,
+          "endFrame": 131
+        },
+        {
+          "word": "%",
+          "start": 4.36,
+          "end": 4.7,
+          "startFrame": 131,
+          "endFrame": 141
+        },
+        {
+          "word": "wanted",
+          "start": 4.7,
+          "end": 4.96,
+          "startFrame": 141,
+          "endFrame": 149
+        },
+        {
+          "word": "to",
+          "start": 4.96,
+          "end": 5.08,
+          "startFrame": 149,
+          "endFrame": 152
+        },
+        {
+          "word": "shave",
+          "start": 5.08,
+          "end": 5.34,
+          "startFrame": 152,
+          "endFrame": 160
+        },
+        {
+          "word": "the",
+          "start": 5.34,
+          "end": 5.54,
+          "startFrame": 160,
+          "endFrame": 166
+        },
+        {
+          "word": "neck",
+          "start": 5.54,
+          "end": 5.7,
+          "startFrame": 166,
+          "endFrame": 171
+        },
+        {
+          "word": "beard,",
+          "start": 5.7,
+          "end": 5.9,
+          "startFrame": 171,
+          "endFrame": 177
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.2,
+      "end": 8.64,
+      "startFrame": 186,
+      "endFrame": 259,
+      "text": "but Maya's text about Marlon's gold tooth gap",
+      "words": [
+        {
+          "word": "but",
+          "start": 6.2,
+          "end": 6.3,
+          "startFrame": 186,
+          "endFrame": 189
+        },
+        {
+          "word": "Maya's",
+          "start": 6.3,
+          "end": 6.68,
+          "startFrame": 189,
+          "endFrame": 200
+        },
+        {
+          "word": "text",
+          "start": 6.68,
+          "end": 6.88,
+          "startFrame": 200,
+          "endFrame": 206
+        },
+        {
+          "word": "about",
+          "start": 6.88,
+          "end": 7.2,
+          "startFrame": 206,
+          "endFrame": 216
+        },
+        {
+          "word": "Marlon's",
+          "start": 7.2,
+          "end": 7.84,
+          "startFrame": 216,
+          "endFrame": 235
+        },
+        {
+          "word": "gold",
+          "start": 7.84,
+          "end": 8.0,
+          "startFrame": 235,
+          "endFrame": 240
+        },
+        {
+          "word": "tooth",
+          "start": 8.0,
+          "end": 8.32,
+          "startFrame": 240,
+          "endFrame": 250
+        },
+        {
+          "word": "gap",
+          "start": 8.32,
+          "end": 8.64,
+          "startFrame": 250,
+          "endFrame": 259
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 8.64,
+      "end": 11.32,
+      "startFrame": 259,
+      "endFrame": 340,
+      "text": "triggered a collective dental panic across the internet.",
+      "words": [
+        {
+          "word": "triggered",
+          "start": 8.64,
+          "end": 9.12,
+          "startFrame": 259,
+          "endFrame": 274
+        },
+        {
+          "word": "a",
+          "start": 9.12,
+          "end": 9.32,
+          "startFrame": 274,
+          "endFrame": 280
+        },
+        {
+          "word": "collective",
+          "start": 9.32,
+          "end": 9.68,
+          "startFrame": 280,
+          "endFrame": 290
+        },
+        {
+          "word": "dental",
+          "start": 9.68,
+          "end": 10.04,
+          "startFrame": 290,
+          "endFrame": 301
+        },
+        {
+          "word": "panic",
+          "start": 10.04,
+          "end": 10.44,
+          "startFrame": 301,
+          "endFrame": 313
+        },
+        {
+          "word": "across",
+          "start": 10.44,
+          "end": 10.8,
+          "startFrame": 313,
+          "endFrame": 324
+        },
+        {
+          "word": "the",
+          "start": 10.8,
+          "end": 11.04,
+          "startFrame": 324,
+          "endFrame": 331
+        },
+        {
+          "word": "internet.",
+          "start": 11.04,
+          "end": 11.32,
+          "startFrame": 331,
+          "endFrame": 340
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 11.76,
+      "end": 14.44,
+      "startFrame": 353,
+      "endFrame": 433,
+      "text": "Marlon leaned into the mirror and pulled back his lower lip.",
+      "words": [
+        {
+          "word": "Marlon",
+          "start": 11.76,
+          "end": 12.16,
+          "startFrame": 353,
+          "endFrame": 365
+        },
+        {
+          "word": "leaned",
+          "start": 12.16,
+          "end": 12.44,
+          "startFrame": 365,
+          "endFrame": 373
+        },
+        {
+          "word": "into",
+          "start": 12.44,
+          "end": 12.72,
+          "startFrame": 373,
+          "endFrame": 382
+        },
+        {
+          "word": "the",
+          "start": 12.72,
+          "end": 12.86,
+          "startFrame": 382,
+          "endFrame": 386
+        },
+        {
+          "word": "mirror",
+          "start": 12.86,
+          "end": 13.04,
+          "startFrame": 386,
+          "endFrame": 391
+        },
+        {
+          "word": "and",
+          "start": 13.04,
+          "end": 13.28,
+          "startFrame": 391,
+          "endFrame": 398
+        },
+        {
+          "word": "pulled",
+          "start": 13.28,
+          "end": 13.44,
+          "startFrame": 398,
+          "endFrame": 403
+        },
+        {
+          "word": "back",
+          "start": 13.44,
+          "end": 13.78,
+          "startFrame": 403,
+          "endFrame": 413
+        },
+        {
+          "word": "his",
+          "start": 13.78,
+          "end": 13.96,
+          "startFrame": 413,
+          "endFrame": 419
+        },
+        {
+          "word": "lower",
+          "start": 13.96,
+          "end": 14.16,
+          "startFrame": 419,
+          "endFrame": 425
+        },
+        {
+          "word": "lip.",
+          "start": 14.16,
+          "end": 14.44,
+          "startFrame": 425,
+          "endFrame": 433
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 14.9,
+      "end": 16.44,
+      "startFrame": 447,
+      "endFrame": 493,
+      "text": "It was an archeological excavation.",
+      "words": [
+        {
+          "word": "It",
+          "start": 14.9,
+          "end": 15.0,
+          "startFrame": 447,
+          "endFrame": 450
+        },
+        {
+          "word": "was",
+          "start": 15.0,
+          "end": 15.1,
+          "startFrame": 450,
+          "endFrame": 453
+        },
+        {
+          "word": "an",
+          "start": 15.1,
+          "end": 15.18,
+          "startFrame": 453,
+          "endFrame": 455
+        },
+        {
+          "word": "archeological",
+          "start": 15.18,
+          "end": 15.7,
+          "startFrame": 455,
+          "endFrame": 471
+        },
+        {
+          "word": "excavation.",
+          "start": 15.7,
+          "end": 16.44,
+          "startFrame": 471,
+          "endFrame": 493
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 17.38,
+      "end": 19.98,
+      "startFrame": 521,
+      "endFrame": 599,
+      "text": "Four solid years of fossilized yellow tartar",
+      "words": [
+        {
+          "word": "Four",
+          "start": 17.38,
+          "end": 17.56,
+          "startFrame": 521,
+          "endFrame": 527
+        },
+        {
+          "word": "solid",
+          "start": 17.56,
+          "end": 18.04,
+          "startFrame": 527,
+          "endFrame": 541
+        },
+        {
+          "word": "years",
+          "start": 18.04,
+          "end": 18.34,
+          "startFrame": 541,
+          "endFrame": 550
+        },
+        {
+          "word": "of",
+          "start": 18.34,
+          "end": 18.58,
+          "startFrame": 550,
+          "endFrame": 557
+        },
+        {
+          "word": "fossilized",
+          "start": 18.58,
+          "end": 19.26,
+          "startFrame": 557,
+          "endFrame": 578
+        },
+        {
+          "word": "yellow",
+          "start": 19.26,
+          "end": 19.46,
+          "startFrame": 578,
+          "endFrame": 584
+        },
+        {
+          "word": "tartar",
+          "start": 19.46,
+          "end": 19.98,
+          "startFrame": 584,
+          "endFrame": 599
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 19.98,
+      "end": 22.0,
+      "startFrame": 599,
+      "endFrame": 660,
+      "text": "had formed a calcified defensive fortress",
+      "words": [
+        {
+          "word": "had",
+          "start": 19.98,
+          "end": 20.12,
+          "startFrame": 599,
+          "endFrame": 604
+        },
+        {
+          "word": "formed",
+          "start": 20.12,
+          "end": 20.38,
+          "startFrame": 604,
+          "endFrame": 611
+        },
+        {
+          "word": "a",
+          "start": 20.38,
+          "end": 20.54,
+          "startFrame": 611,
+          "endFrame": 616
+        },
+        {
+          "word": "calcified",
+          "start": 20.54,
+          "end": 21.14,
+          "startFrame": 616,
+          "endFrame": 634
+        },
+        {
+          "word": "defensive",
+          "start": 21.14,
+          "end": 21.46,
+          "startFrame": 634,
+          "endFrame": 644
+        },
+        {
+          "word": "fortress",
+          "start": 21.46,
+          "end": 22.0,
+          "startFrame": 644,
+          "endFrame": 660
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 22.0,
+      "end": 22.98,
+      "startFrame": 660,
+      "endFrame": 689,
+      "text": "across his enamel.",
+      "words": [
+        {
+          "word": "across",
+          "start": 22.0,
+          "end": 22.4,
+          "startFrame": 660,
+          "endFrame": 672
+        },
+        {
+          "word": "his",
+          "start": 22.4,
+          "end": 22.66,
+          "startFrame": 672,
+          "endFrame": 680
+        },
+        {
+          "word": "enamel.",
+          "start": 22.66,
+          "end": 22.98,
+          "startFrame": 680,
+          "endFrame": 689
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 23.54,
+      "end": 25.38,
+      "startFrame": 706,
+      "endFrame": 761,
+      "text": "When he breathed out, the bathroom mirror",
+      "words": [
+        {
+          "word": "When",
+          "start": 23.54,
+          "end": 23.68,
+          "startFrame": 706,
+          "endFrame": 710
+        },
+        {
+          "word": "he",
+          "start": 23.68,
+          "end": 23.76,
+          "startFrame": 710,
+          "endFrame": 713
+        },
+        {
+          "word": "breathed",
+          "start": 23.76,
+          "end": 23.9,
+          "startFrame": 713,
+          "endFrame": 717
+        },
+        {
+          "word": "out,",
+          "start": 23.9,
+          "end": 24.28,
+          "startFrame": 717,
+          "endFrame": 728
+        },
+        {
+          "word": "the",
+          "start": 24.58,
+          "end": 24.72,
+          "startFrame": 737,
+          "endFrame": 742
+        },
+        {
+          "word": "bathroom",
+          "start": 24.72,
+          "end": 24.94,
+          "startFrame": 742,
+          "endFrame": 748
+        },
+        {
+          "word": "mirror",
+          "start": 24.94,
+          "end": 25.38,
+          "startFrame": 748,
+          "endFrame": 761
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 25.38,
+      "end": 26.92,
+      "startFrame": 761,
+      "endFrame": 808,
+      "text": "actually tried to crack itself.",
+      "words": [
+        {
+          "word": "actually",
+          "start": 25.38,
+          "end": 25.92,
+          "startFrame": 761,
+          "endFrame": 778
+        },
+        {
+          "word": "tried",
+          "start": 25.92,
+          "end": 26.18,
+          "startFrame": 778,
+          "endFrame": 785
+        },
+        {
+          "word": "to",
+          "start": 26.18,
+          "end": 26.42,
+          "startFrame": 785,
+          "endFrame": 793
+        },
+        {
+          "word": "crack",
+          "start": 26.42,
+          "end": 26.6,
+          "startFrame": 793,
+          "endFrame": 798
+        },
+        {
+          "word": "itself.",
+          "start": 26.6,
+          "end": 26.92,
+          "startFrame": 798,
+          "endFrame": 808
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 27.54,
+      "end": 28.54,
+      "startFrame": 826,
+      "endFrame": 856,
+      "text": "In the countertop tumbler,",
+      "words": [
+        {
+          "word": "In",
+          "start": 27.54,
+          "end": 27.58,
+          "startFrame": 826,
+          "endFrame": 827
+        },
+        {
+          "word": "the",
+          "start": 27.58,
+          "end": 27.64,
+          "startFrame": 827,
+          "endFrame": 829
+        },
+        {
+          "word": "countertop",
+          "start": 27.64,
+          "end": 28.06,
+          "startFrame": 829,
+          "endFrame": 842
+        },
+        {
+          "word": "tumbler,",
+          "start": 28.06,
+          "end": 28.54,
+          "startFrame": 842,
+          "endFrame": 856
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 28.54,
+      "end": 30.34,
+      "startFrame": 856,
+      "endFrame": 910,
+      "text": "he retrieved a manual toothbrush",
+      "words": [
+        {
+          "word": "he",
+          "start": 28.54,
+          "end": 28.92,
+          "startFrame": 856,
+          "endFrame": 868
+        },
+        {
+          "word": "retrieved",
+          "start": 28.92,
+          "end": 29.12,
+          "startFrame": 868,
+          "endFrame": 874
+        },
+        {
+          "word": "a",
+          "start": 29.12,
+          "end": 29.46,
+          "startFrame": 874,
+          "endFrame": 884
+        },
+        {
+          "word": "manual",
+          "start": 29.46,
+          "end": 29.78,
+          "startFrame": 884,
+          "endFrame": 893
+        },
+        {
+          "word": "toothbrush",
+          "start": 29.78,
+          "end": 30.34,
+          "startFrame": 893,
+          "endFrame": 910
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 30.34,
+      "end": 32.84,
+      "startFrame": 910,
+      "endFrame": 985,
+      "text": "whose bristles were splayed out at 90 degree angles",
+      "words": [
+        {
+          "word": "whose",
+          "start": 30.34,
+          "end": 30.68,
+          "startFrame": 910,
+          "endFrame": 920
+        },
+        {
+          "word": "bristles",
+          "start": 30.68,
+          "end": 31.12,
+          "startFrame": 920,
+          "endFrame": 934
+        },
+        {
+          "word": "were",
+          "start": 31.12,
+          "end": 31.22,
+          "startFrame": 934,
+          "endFrame": 937
+        },
+        {
+          "word": "splayed",
+          "start": 31.22,
+          "end": 31.46,
+          "startFrame": 937,
+          "endFrame": 944
+        },
+        {
+          "word": "out",
+          "start": 31.46,
+          "end": 31.72,
+          "startFrame": 944,
+          "endFrame": 952
+        },
+        {
+          "word": "at",
+          "start": 31.72,
+          "end": 31.86,
+          "startFrame": 952,
+          "endFrame": 956
+        },
+        {
+          "word": "90",
+          "start": 31.86,
+          "end": 32.08,
+          "startFrame": 956,
+          "endFrame": 962
+        },
+        {
+          "word": "degree",
+          "start": 32.08,
+          "end": 32.38,
+          "startFrame": 962,
+          "endFrame": 971
+        },
+        {
+          "word": "angles",
+          "start": 32.38,
+          "end": 32.84,
+          "startFrame": 971,
+          "endFrame": 985
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 32.84,
+      "end": 34.22,
+      "startFrame": 985,
+      "endFrame": 1027,
+      "text": "like a crushed highway sweeper.",
+      "words": [
+        {
+          "word": "like",
+          "start": 32.84,
+          "end": 33.06,
+          "startFrame": 985,
+          "endFrame": 992
+        },
+        {
+          "word": "a",
+          "start": 33.06,
+          "end": 33.14,
+          "startFrame": 992,
+          "endFrame": 994
+        },
+        {
+          "word": "crushed",
+          "start": 33.14,
+          "end": 33.32,
+          "startFrame": 994,
+          "endFrame": 1000
+        },
+        {
+          "word": "highway",
+          "start": 33.32,
+          "end": 33.64,
+          "startFrame": 1000,
+          "endFrame": 1009
+        },
+        {
+          "word": "sweeper.",
+          "start": 33.64,
+          "end": 34.22,
+          "startFrame": 1009,
+          "endFrame": 1027
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 34.7,
+      "end": 38.22,
+      "startFrame": 1041,
+      "endFrame": 1147,
+      "text": "Beside it lay an ancient tube of 2017 tartar control paste",
+      "words": [
+        {
+          "word": "Beside",
+          "start": 34.7,
+          "end": 35.1,
+          "startFrame": 1041,
+          "endFrame": 1053
+        },
+        {
+          "word": "it",
+          "start": 35.1,
+          "end": 35.22,
+          "startFrame": 1053,
+          "endFrame": 1057
+        },
+        {
+          "word": "lay",
+          "start": 35.22,
+          "end": 35.38,
+          "startFrame": 1057,
+          "endFrame": 1061
+        },
+        {
+          "word": "an",
+          "start": 35.38,
+          "end": 35.54,
+          "startFrame": 1061,
+          "endFrame": 1066
+        },
+        {
+          "word": "ancient",
+          "start": 35.54,
+          "end": 35.76,
+          "startFrame": 1066,
+          "endFrame": 1073
+        },
+        {
+          "word": "tube",
+          "start": 35.76,
+          "end": 36.04,
+          "startFrame": 1073,
+          "endFrame": 1081
+        },
+        {
+          "word": "of",
+          "start": 36.04,
+          "end": 36.2,
+          "startFrame": 1081,
+          "endFrame": 1086
+        },
+        {
+          "word": "2017",
+          "start": 36.2,
+          "end": 36.86,
+          "startFrame": 1086,
+          "endFrame": 1106
+        },
+        {
+          "word": "tartar",
+          "start": 36.86,
+          "end": 37.62,
+          "startFrame": 1106,
+          "endFrame": 1129
+        },
+        {
+          "word": "control",
+          "start": 37.62,
+          "end": 37.8,
+          "startFrame": 1129,
+          "endFrame": 1134
+        },
+        {
+          "word": "paste",
+          "start": 37.8,
+          "end": 38.22,
+          "startFrame": 1134,
+          "endFrame": 1147
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 38.78,
+      "end": 40.06,
+      "startFrame": 1163,
+      "endFrame": 1202,
+      "text": "petrified into solid chalk.",
+      "words": [
+        {
+          "word": "petrified",
+          "start": 38.78,
+          "end": 39.08,
+          "startFrame": 1163,
+          "endFrame": 1172
+        },
+        {
+          "word": "into",
+          "start": 39.08,
+          "end": 39.34,
+          "startFrame": 1172,
+          "endFrame": 1180
+        },
+        {
+          "word": "solid",
+          "start": 39.34,
+          "end": 39.74,
+          "startFrame": 1180,
+          "endFrame": 1192
+        },
+        {
+          "word": "chalk.",
+          "start": 39.74,
+          "end": 40.06,
+          "startFrame": 1192,
+          "endFrame": 1202
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 40.76,
+      "end": 42.66,
+      "startFrame": 1223,
+      "endFrame": 1280,
+      "text": "Marlon squeezed the tube with both hands",
+      "words": [
+        {
+          "word": "Marlon",
+          "start": 40.76,
+          "end": 41.18,
+          "startFrame": 1223,
+          "endFrame": 1235
+        },
+        {
+          "word": "squeezed",
+          "start": 41.18,
+          "end": 41.46,
+          "startFrame": 1235,
+          "endFrame": 1244
+        },
+        {
+          "word": "the",
+          "start": 41.46,
+          "end": 41.78,
+          "startFrame": 1244,
+          "endFrame": 1253
+        },
+        {
+          "word": "tube",
+          "start": 41.78,
+          "end": 41.98,
+          "startFrame": 1253,
+          "endFrame": 1259
+        },
+        {
+          "word": "with",
+          "start": 41.98,
+          "end": 42.16,
+          "startFrame": 1259,
+          "endFrame": 1265
+        },
+        {
+          "word": "both",
+          "start": 42.16,
+          "end": 42.32,
+          "startFrame": 1265,
+          "endFrame": 1270
+        },
+        {
+          "word": "hands",
+          "start": 42.32,
+          "end": 42.66,
+          "startFrame": 1270,
+          "endFrame": 1280
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 42.66,
+      "end": 43.8,
+      "startFrame": 1280,
+      "endFrame": 1314,
+      "text": "like he was choking a python",
+      "words": [
+        {
+          "word": "like",
+          "start": 42.66,
+          "end": 42.92,
+          "startFrame": 1280,
+          "endFrame": 1288
+        },
+        {
+          "word": "he",
+          "start": 42.92,
+          "end": 43.06,
+          "startFrame": 1288,
+          "endFrame": 1292
+        },
+        {
+          "word": "was",
+          "start": 43.06,
+          "end": 43.14,
+          "startFrame": 1292,
+          "endFrame": 1294
+        },
+        {
+          "word": "choking",
+          "start": 43.14,
+          "end": 43.36,
+          "startFrame": 1294,
+          "endFrame": 1301
+        },
+        {
+          "word": "a",
+          "start": 43.36,
+          "end": 43.6,
+          "startFrame": 1301,
+          "endFrame": 1308
+        },
+        {
+          "word": "python",
+          "start": 43.6,
+          "end": 43.8,
+          "startFrame": 1308,
+          "endFrame": 1314
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 44.42,
+      "end": 46.38,
+      "startFrame": 1333,
+      "endFrame": 1391,
+      "text": "until a single rubbery blue pellet popped",
+      "words": [
+        {
+          "word": "until",
+          "start": 44.26,
+          "end": 44.52,
+          "startFrame": 1328,
+          "endFrame": 1336
+        },
+        {
+          "word": "a",
+          "start": 44.52,
+          "end": 44.66,
+          "startFrame": 1336,
+          "endFrame": 1340
+        },
+        {
+          "word": "single",
+          "start": 44.66,
+          "end": 44.96,
+          "startFrame": 1340,
+          "endFrame": 1349
+        },
+        {
+          "word": "rubbery",
+          "start": 44.96,
+          "end": 45.5,
+          "startFrame": 1349,
+          "endFrame": 1365
+        },
+        {
+          "word": "blue",
+          "start": 45.5,
+          "end": 45.74,
+          "startFrame": 1365,
+          "endFrame": 1372
+        },
+        {
+          "word": "pellet",
+          "start": 45.74,
+          "end": 46.14,
+          "startFrame": 1372,
+          "endFrame": 1384
+        },
+        {
+          "word": "popped",
+          "start": 46.14,
+          "end": 46.38,
+          "startFrame": 1384,
+          "endFrame": 1391
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 46.38,
+      "end": 47.72,
+      "startFrame": 1391,
+      "endFrame": 1432,
+      "text": "onto the brush with a squeak.",
+      "words": [
+        {
+          "word": "onto",
+          "start": 46.38,
+          "end": 46.64,
+          "startFrame": 1391,
+          "endFrame": 1399
+        },
+        {
+          "word": "the",
+          "start": 46.64,
+          "end": 46.78,
+          "startFrame": 1399,
+          "endFrame": 1403
+        },
+        {
+          "word": "brush",
+          "start": 46.78,
+          "end": 47.0,
+          "startFrame": 1403,
+          "endFrame": 1410
+        },
+        {
+          "word": "with",
+          "start": 47.0,
+          "end": 47.18,
+          "startFrame": 1410,
+          "endFrame": 1415
+        },
+        {
+          "word": "a",
+          "start": 47.18,
+          "end": 47.26,
+          "startFrame": 1415,
+          "endFrame": 1418
+        },
+        {
+          "word": "squeak.",
+          "start": 47.26,
+          "end": 47.72,
+          "startFrame": 1418,
+          "endFrame": 1432
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 48.04,
+      "end": 49.44,
+      "startFrame": 1441,
+      "endFrame": 1483,
+      "text": "He jammed the bristles into his mouth",
+      "words": [
+        {
+          "word": "He",
+          "start": 48.04,
+          "end": 48.12,
+          "startFrame": 1441,
+          "endFrame": 1444
+        },
+        {
+          "word": "jammed",
+          "start": 48.12,
+          "end": 48.3,
+          "startFrame": 1444,
+          "endFrame": 1449
+        },
+        {
+          "word": "the",
+          "start": 48.3,
+          "end": 48.54,
+          "startFrame": 1449,
+          "endFrame": 1456
+        },
+        {
+          "word": "bristles",
+          "start": 48.54,
+          "end": 48.9,
+          "startFrame": 1456,
+          "endFrame": 1467
+        },
+        {
+          "word": "into",
+          "start": 48.9,
+          "end": 49.02,
+          "startFrame": 1467,
+          "endFrame": 1471
+        },
+        {
+          "word": "his",
+          "start": 49.02,
+          "end": 49.22,
+          "startFrame": 1471,
+          "endFrame": 1477
+        },
+        {
+          "word": "mouth",
+          "start": 49.22,
+          "end": 49.44,
+          "startFrame": 1477,
+          "endFrame": 1483
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 49.44,
+      "end": 50.52,
+      "startFrame": 1483,
+      "endFrame": 1516,
+      "text": "and initiated the scrub.",
+      "words": [
+        {
+          "word": "and",
+          "start": 49.44,
+          "end": 49.68,
+          "startFrame": 1483,
+          "endFrame": 1490
+        },
+        {
+          "word": "initiated",
+          "start": 49.68,
+          "end": 49.96,
+          "startFrame": 1490,
+          "endFrame": 1499
+        },
+        {
+          "word": "the",
+          "start": 49.96,
+          "end": 50.32,
+          "startFrame": 1499,
+          "endFrame": 1510
+        },
+        {
+          "word": "scrub.",
+          "start": 50.32,
+          "end": 50.52,
+          "startFrame": 1510,
+          "endFrame": 1516
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 51.2,
+      "end": 52.08,
+      "startFrame": 1536,
+      "endFrame": 1562,
+      "text": "Total sonic violence.",
+      "words": [
+        {
+          "word": "Total",
+          "start": 51.2,
+          "end": 51.32,
+          "startFrame": 1536,
+          "endFrame": 1540
+        },
+        {
+          "word": "sonic",
+          "start": 51.32,
+          "end": 51.68,
+          "startFrame": 1540,
+          "endFrame": 1550
+        },
+        {
+          "word": "violence.",
+          "start": 51.68,
+          "end": 52.08,
+          "startFrame": 1550,
+          "endFrame": 1562
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 52.92,
+      "end": 54.66,
+      "startFrame": 1588,
+      "endFrame": 1640,
+      "text": "His cheeks vibrated foam erupted",
+      "words": [
+        {
+          "word": "His",
+          "start": 52.92,
+          "end": 52.94,
+          "startFrame": 1588,
+          "endFrame": 1588
+        },
+        {
+          "word": "cheeks",
+          "start": 52.94,
+          "end": 53.16,
+          "startFrame": 1588,
+          "endFrame": 1595
+        },
+        {
+          "word": "vibrated",
+          "start": 53.16,
+          "end": 53.88,
+          "startFrame": 1595,
+          "endFrame": 1616
+        },
+        {
+          "word": "foam",
+          "start": 53.88,
+          "end": 54.26,
+          "startFrame": 1616,
+          "endFrame": 1628
+        },
+        {
+          "word": "erupted",
+          "start": 54.26,
+          "end": 54.66,
+          "startFrame": 1628,
+          "endFrame": 1640
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 54.66,
+      "end": 57.1,
+      "startFrame": 1640,
+      "endFrame": 1713,
+      "text": "into a frothy blue volcano across his mustache",
+      "words": [
+        {
+          "word": "into",
+          "start": 54.66,
+          "end": 55.06,
+          "startFrame": 1640,
+          "endFrame": 1652
+        },
+        {
+          "word": "a",
+          "start": 55.06,
+          "end": 55.18,
+          "startFrame": 1652,
+          "endFrame": 1655
+        },
+        {
+          "word": "frothy",
+          "start": 55.18,
+          "end": 55.54,
+          "startFrame": 1655,
+          "endFrame": 1666
+        },
+        {
+          "word": "blue",
+          "start": 55.54,
+          "end": 55.76,
+          "startFrame": 1666,
+          "endFrame": 1673
+        },
+        {
+          "word": "volcano",
+          "start": 55.76,
+          "end": 56.22,
+          "startFrame": 1673,
+          "endFrame": 1687
+        },
+        {
+          "word": "across",
+          "start": 56.22,
+          "end": 56.64,
+          "startFrame": 1687,
+          "endFrame": 1699
+        },
+        {
+          "word": "his",
+          "start": 56.64,
+          "end": 56.88,
+          "startFrame": 1699,
+          "endFrame": 1706
+        },
+        {
+          "word": "mustache",
+          "start": 56.88,
+          "end": 57.1,
+          "startFrame": 1706,
+          "endFrame": 1713
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 57.78,
+      "end": 59.12,
+      "startFrame": 1733,
+      "endFrame": 1774,
+      "text": "and chunks of prehistoric plaque",
+      "words": [
+        {
+          "word": "and",
+          "start": 57.61,
+          "end": 57.86,
+          "startFrame": 1728,
+          "endFrame": 1736
+        },
+        {
+          "word": "chunks",
+          "start": 57.86,
+          "end": 58.02,
+          "startFrame": 1736,
+          "endFrame": 1741
+        },
+        {
+          "word": "of",
+          "start": 58.02,
+          "end": 58.3,
+          "startFrame": 1741,
+          "endFrame": 1749
+        },
+        {
+          "word": "prehistoric",
+          "start": 58.3,
+          "end": 58.82,
+          "startFrame": 1749,
+          "endFrame": 1765
+        },
+        {
+          "word": "plaque",
+          "start": 58.82,
+          "end": 59.12,
+          "startFrame": 1765,
+          "endFrame": 1774
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 59.12,
+      "end": 60.78,
+      "startFrame": 1774,
+      "endFrame": 1823,
+      "text": "literally detonated off his teeth",
+      "words": [
+        {
+          "word": "literally",
+          "start": 59.12,
+          "end": 59.52,
+          "startFrame": 1774,
+          "endFrame": 1786
+        },
+        {
+          "word": "detonated",
+          "start": 59.52,
+          "end": 59.9,
+          "startFrame": 1786,
+          "endFrame": 1797
+        },
+        {
+          "word": "off",
+          "start": 59.9,
+          "end": 60.4,
+          "startFrame": 1797,
+          "endFrame": 1812
+        },
+        {
+          "word": "his",
+          "start": 60.4,
+          "end": 60.56,
+          "startFrame": 1812,
+          "endFrame": 1817
+        },
+        {
+          "word": "teeth",
+          "start": 60.56,
+          "end": 60.78,
+          "startFrame": 1817,
+          "endFrame": 1823
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 60.78,
+      "end": 61.98,
+      "startFrame": 1823,
+      "endFrame": 1859,
+      "text": "like tectonic shrapnel.",
+      "words": [
+        {
+          "word": "like",
+          "start": 60.78,
+          "end": 61.08,
+          "startFrame": 1823,
+          "endFrame": 1832
+        },
+        {
+          "word": "tectonic",
+          "start": 61.08,
+          "end": 61.6,
+          "startFrame": 1832,
+          "endFrame": 1848
+        },
+        {
+          "word": "shrapnel.",
+          "start": 61.6,
+          "end": 61.98,
+          "startFrame": 1848,
+          "endFrame": 1859
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 62.5,
+      "end": 63.16,
+      "startFrame": 1875,
+      "endFrame": 1895,
+      "text": "Critical scrub.",
+      "words": [
+        {
+          "word": "Critical",
+          "start": 62.5,
+          "end": 62.88,
+          "startFrame": 1875,
+          "endFrame": 1886
+        },
+        {
+          "word": "scrub.",
+          "start": 62.88,
+          "end": 63.16,
+          "startFrame": 1886,
+          "endFrame": 1895
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 63.74,
+      "end": 65.36,
+      "startFrame": 1912,
+      "endFrame": 1961,
+      "text": "He spat a majestic tidal wave",
+      "words": [
+        {
+          "word": "He",
+          "start": 63.74,
+          "end": 63.84,
+          "startFrame": 1912,
+          "endFrame": 1915
+        },
+        {
+          "word": "spat",
+          "start": 63.84,
+          "end": 63.98,
+          "startFrame": 1915,
+          "endFrame": 1919
+        },
+        {
+          "word": "a",
+          "start": 63.98,
+          "end": 64.18,
+          "startFrame": 1919,
+          "endFrame": 1925
+        },
+        {
+          "word": "majestic",
+          "start": 64.18,
+          "end": 64.32,
+          "startFrame": 1925,
+          "endFrame": 1930
+        },
+        {
+          "word": "tidal",
+          "start": 64.32,
+          "end": 64.9,
+          "startFrame": 1930,
+          "endFrame": 1947
+        },
+        {
+          "word": "wave",
+          "start": 64.9,
+          "end": 65.36,
+          "startFrame": 1947,
+          "endFrame": 1961
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 65.36,
+      "end": 67.14,
+      "startFrame": 1961,
+      "endFrame": 2014,
+      "text": "of neon blue foam into the sink,",
+      "words": [
+        {
+          "word": "of",
+          "start": 65.36,
+          "end": 65.54,
+          "startFrame": 1961,
+          "endFrame": 1966
+        },
+        {
+          "word": "neon",
+          "start": 65.54,
+          "end": 65.74,
+          "startFrame": 1966,
+          "endFrame": 1972
+        },
+        {
+          "word": "blue",
+          "start": 65.74,
+          "end": 66.22,
+          "startFrame": 1972,
+          "endFrame": 1987
+        },
+        {
+          "word": "foam",
+          "start": 66.22,
+          "end": 66.48,
+          "startFrame": 1987,
+          "endFrame": 1994
+        },
+        {
+          "word": "into",
+          "start": 66.48,
+          "end": 66.76,
+          "startFrame": 1994,
+          "endFrame": 2003
+        },
+        {
+          "word": "the",
+          "start": 66.76,
+          "end": 66.9,
+          "startFrame": 2003,
+          "endFrame": 2007
+        },
+        {
+          "word": "sink,",
+          "start": 66.9,
+          "end": 67.14,
+          "startFrame": 2007,
+          "endFrame": 2014
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 67.46,
+      "end": 69.18,
+      "startFrame": 2024,
+      "endFrame": 2075,
+      "text": "rinsed and looked up into the mirror.",
+      "words": [
+        {
+          "word": "rinsed",
+          "start": 67.46,
+          "end": 68.04,
+          "startFrame": 2024,
+          "endFrame": 2041
+        },
+        {
+          "word": "and",
+          "start": 68.04,
+          "end": 68.32,
+          "startFrame": 2041,
+          "endFrame": 2050
+        },
+        {
+          "word": "looked",
+          "start": 68.32,
+          "end": 68.46,
+          "startFrame": 2050,
+          "endFrame": 2054
+        },
+        {
+          "word": "up",
+          "start": 68.46,
+          "end": 68.68,
+          "startFrame": 2054,
+          "endFrame": 2060
+        },
+        {
+          "word": "into",
+          "start": 68.68,
+          "end": 68.82,
+          "startFrame": 2060,
+          "endFrame": 2065
+        },
+        {
+          "word": "the",
+          "start": 68.82,
+          "end": 68.98,
+          "startFrame": 2065,
+          "endFrame": 2069
+        },
+        {
+          "word": "mirror.",
+          "start": 68.98,
+          "end": 69.18,
+          "startFrame": 2069,
+          "endFrame": 2075
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 69.64,
+      "end": 71.14,
+      "startFrame": 2089,
+      "endFrame": 2134,
+      "text": "Look at that, pearly white enamel.",
+      "words": [
+        {
+          "word": "Look",
+          "start": 69.64,
+          "end": 69.8,
+          "startFrame": 2089,
+          "endFrame": 2094
+        },
+        {
+          "word": "at",
+          "start": 69.8,
+          "end": 69.92,
+          "startFrame": 2094,
+          "endFrame": 2098
+        },
+        {
+          "word": "that,",
+          "start": 69.92,
+          "end": 70.1,
+          "startFrame": 2098,
+          "endFrame": 2103
+        },
+        {
+          "word": "pearly",
+          "start": 70.24,
+          "end": 70.5,
+          "startFrame": 2107,
+          "endFrame": 2115
+        },
+        {
+          "word": "white",
+          "start": 70.5,
+          "end": 70.76,
+          "startFrame": 2115,
+          "endFrame": 2123
+        },
+        {
+          "word": "enamel.",
+          "start": 70.76,
+          "end": 71.14,
+          "startFrame": 2123,
+          "endFrame": 2134
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 71.64,
+      "end": 72.52,
+      "startFrame": 2149,
+      "endFrame": 2176,
+      "text": "And in the center of the gap,",
+      "words": [
+        {
+          "word": "And",
+          "start": 71.64,
+          "end": 71.72,
+          "startFrame": 2149,
+          "endFrame": 2152
+        },
+        {
+          "word": "in",
+          "start": 71.72,
+          "end": 71.8,
+          "startFrame": 2152,
+          "endFrame": 2154
+        },
+        {
+          "word": "the",
+          "start": 71.8,
+          "end": 71.86,
+          "startFrame": 2154,
+          "endFrame": 2156
+        },
+        {
+          "word": "center",
+          "start": 71.86,
+          "end": 72.1,
+          "startFrame": 2156,
+          "endFrame": 2163
+        },
+        {
+          "word": "of",
+          "start": 72.1,
+          "end": 72.26,
+          "startFrame": 2163,
+          "endFrame": 2168
+        },
+        {
+          "word": "the",
+          "start": 72.26,
+          "end": 72.32,
+          "startFrame": 2168,
+          "endFrame": 2170
+        },
+        {
+          "word": "gap,",
+          "start": 72.32,
+          "end": 72.52,
+          "startFrame": 2170,
+          "endFrame": 2176
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 72.66,
+      "end": 74.38,
+      "startFrame": 2180,
+      "endFrame": 2231,
+      "text": "the legendary gold tooth was polished",
+      "words": [
+        {
+          "word": "the",
+          "start": 72.66,
+          "end": 72.72,
+          "startFrame": 2180,
+          "endFrame": 2182
+        },
+        {
+          "word": "legendary",
+          "start": 72.72,
+          "end": 73.04,
+          "startFrame": 2182,
+          "endFrame": 2191
+        },
+        {
+          "word": "gold",
+          "start": 73.04,
+          "end": 73.42,
+          "startFrame": 2191,
+          "endFrame": 2203
+        },
+        {
+          "word": "tooth",
+          "start": 73.42,
+          "end": 73.74,
+          "startFrame": 2203,
+          "endFrame": 2212
+        },
+        {
+          "word": "was",
+          "start": 73.74,
+          "end": 74.0,
+          "startFrame": 2212,
+          "endFrame": 2220
+        },
+        {
+          "word": "polished",
+          "start": 74.0,
+          "end": 74.38,
+          "startFrame": 2220,
+          "endFrame": 2231
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 74.38,
+      "end": 75.6,
+      "startFrame": 2231,
+      "endFrame": 2268,
+      "text": "to a blinding mirror shine.",
+      "words": [
+        {
+          "word": "to",
+          "start": 74.38,
+          "end": 74.6,
+          "startFrame": 2231,
+          "endFrame": 2238
+        },
+        {
+          "word": "a",
+          "start": 74.6,
+          "end": 74.68,
+          "startFrame": 2238,
+          "endFrame": 2240
+        },
+        {
+          "word": "blinding",
+          "start": 74.68,
+          "end": 74.94,
+          "startFrame": 2240,
+          "endFrame": 2248
+        },
+        {
+          "word": "mirror",
+          "start": 74.94,
+          "end": 75.32,
+          "startFrame": 2248,
+          "endFrame": 2260
+        },
+        {
+          "word": "shine.",
+          "start": 75.32,
+          "end": 75.6,
+          "startFrame": 2260,
+          "endFrame": 2268
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 76.28,
+      "end": 77.52,
+      "startFrame": 2288,
+      "endFrame": 2326,
+      "text": "He flashed a gentleman's grin",
+      "words": [
+        {
+          "word": "He",
+          "start": 76.28,
+          "end": 76.38,
+          "startFrame": 2288,
+          "endFrame": 2291
+        },
+        {
+          "word": "flashed",
+          "start": 76.38,
+          "end": 76.58,
+          "startFrame": 2291,
+          "endFrame": 2297
+        },
+        {
+          "word": "a",
+          "start": 76.58,
+          "end": 76.82,
+          "startFrame": 2297,
+          "endFrame": 2305
+        },
+        {
+          "word": "gentleman's",
+          "start": 76.82,
+          "end": 77.34,
+          "startFrame": 2305,
+          "endFrame": 2320
+        },
+        {
+          "word": "grin",
+          "start": 77.34,
+          "end": 77.52,
+          "startFrame": 2320,
+          "endFrame": 2326
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 77.52,
+      "end": 79.94,
+      "startFrame": 2326,
+      "endFrame": 2398,
+      "text": "and an actual specular sparkle pinged off his canine.",
+      "words": [
+        {
+          "word": "and",
+          "start": 77.52,
+          "end": 77.76,
+          "startFrame": 2326,
+          "endFrame": 2333
+        },
+        {
+          "word": "an",
+          "start": 77.76,
+          "end": 77.86,
+          "startFrame": 2333,
+          "endFrame": 2336
+        },
+        {
+          "word": "actual",
+          "start": 77.86,
+          "end": 78.16,
+          "startFrame": 2336,
+          "endFrame": 2345
+        },
+        {
+          "word": "specular",
+          "start": 78.16,
+          "end": 78.66,
+          "startFrame": 2345,
+          "endFrame": 2360
+        },
+        {
+          "word": "sparkle",
+          "start": 78.66,
+          "end": 79.14,
+          "startFrame": 2360,
+          "endFrame": 2374
+        },
+        {
+          "word": "pinged",
+          "start": 79.14,
+          "end": 79.44,
+          "startFrame": 2374,
+          "endFrame": 2383
+        },
+        {
+          "word": "off",
+          "start": 79.44,
+          "end": 79.56,
+          "startFrame": 2383,
+          "endFrame": 2387
+        },
+        {
+          "word": "his",
+          "start": 79.56,
+          "end": 79.72,
+          "startFrame": 2387,
+          "endFrame": 2392
+        },
+        {
+          "word": "canine.",
+          "start": 79.72,
+          "end": 79.94,
+          "startFrame": 2392,
+          "endFrame": 2398
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 80.76,
+      "end": 82.2,
+      "startFrame": 2423,
+      "endFrame": 2466,
+      "text": "Glow up, 14%.",
+      "words": [
+        {
+          "word": "Glow",
+          "start": 80.76,
+          "end": 80.88,
+          "startFrame": 2423,
+          "endFrame": 2426
+        },
+        {
+          "word": "up,",
+          "start": 80.88,
+          "end": 81.16,
+          "startFrame": 2426,
+          "endFrame": 2435
+        },
+        {
+          "word": "14%.",
+          "start": 81.4,
+          "end": 82.2,
+          "startFrame": 2442,
+          "endFrame": 2466
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 82.78,
+      "end": 84.56,
+      "startFrame": 2483,
+      "endFrame": 2537,
+      "text": "Then right on schedule, the foam buzzed.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 82.61,
+          "end": 82.86,
+          "startFrame": 2478,
+          "endFrame": 2486
+        },
+        {
+          "word": "right",
+          "start": 82.86,
+          "end": 83.04,
+          "startFrame": 2486,
+          "endFrame": 2491
+        },
+        {
+          "word": "on",
+          "start": 83.04,
+          "end": 83.22,
+          "startFrame": 2491,
+          "endFrame": 2497
+        },
+        {
+          "word": "schedule,",
+          "start": 83.22,
+          "end": 83.46,
+          "startFrame": 2497,
+          "endFrame": 2504
+        },
+        {
+          "word": "the",
+          "start": 83.68,
+          "end": 83.78,
+          "startFrame": 2510,
+          "endFrame": 2513
+        },
+        {
+          "word": "foam",
+          "start": 83.78,
+          "end": 83.98,
+          "startFrame": 2513,
+          "endFrame": 2519
+        },
+        {
+          "word": "buzzed.",
+          "start": 83.98,
+          "end": 84.56,
+          "startFrame": 2519,
+          "endFrame": 2537
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 84.92,
+      "end": 85.78,
+      "startFrame": 2548,
+      "endFrame": 2573,
+      "text": "Maya texts, wait.",
+      "words": [
+        {
+          "word": "Maya",
+          "start": 84.92,
+          "end": 84.96,
+          "startFrame": 2548,
+          "endFrame": 2549
+        },
+        {
+          "word": "texts,",
+          "start": 84.96,
+          "end": 85.28,
+          "startFrame": 2549,
+          "endFrame": 2558
+        },
+        {
+          "word": "wait.",
+          "start": 85.54,
+          "end": 85.78,
+          "startFrame": 2566,
+          "endFrame": 2573
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 85.78,
+      "end": 87.24,
+      "startFrame": 2573,
+      "endFrame": 2617,
+      "text": "Did you just brush your teeth?",
+      "words": [
+        {
+          "word": "Did",
+          "start": 85.78,
+          "end": 86.32,
+          "startFrame": 2573,
+          "endFrame": 2590
+        },
+        {
+          "word": "you",
+          "start": 86.32,
+          "end": 86.44,
+          "startFrame": 2590,
+          "endFrame": 2593
+        },
+        {
+          "word": "just",
+          "start": 86.44,
+          "end": 86.62,
+          "startFrame": 2593,
+          "endFrame": 2599
+        },
+        {
+          "word": "brush",
+          "start": 86.62,
+          "end": 86.78,
+          "startFrame": 2599,
+          "endFrame": 2603
+        },
+        {
+          "word": "your",
+          "start": 86.78,
+          "end": 87.0,
+          "startFrame": 2603,
+          "endFrame": 2610
+        },
+        {
+          "word": "teeth?",
+          "start": 87.0,
+          "end": 87.24,
+          "startFrame": 2610,
+          "endFrame": 2617
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 87.76,
+      "end": 90.04,
+      "startFrame": 2633,
+      "endFrame": 2701,
+      "text": "The glare off your gold tooth just blinded my GPS.",
+      "words": [
+        {
+          "word": "The",
+          "start": 87.76,
+          "end": 87.78,
+          "startFrame": 2633,
+          "endFrame": 2633
+        },
+        {
+          "word": "glare",
+          "start": 87.78,
+          "end": 87.92,
+          "startFrame": 2633,
+          "endFrame": 2638
+        },
+        {
+          "word": "off",
+          "start": 87.92,
+          "end": 88.16,
+          "startFrame": 2638,
+          "endFrame": 2645
+        },
+        {
+          "word": "your",
+          "start": 88.16,
+          "end": 88.28,
+          "startFrame": 2645,
+          "endFrame": 2648
+        },
+        {
+          "word": "gold",
+          "start": 88.28,
+          "end": 88.46,
+          "startFrame": 2648,
+          "endFrame": 2654
+        },
+        {
+          "word": "tooth",
+          "start": 88.46,
+          "end": 88.74,
+          "startFrame": 2654,
+          "endFrame": 2662
+        },
+        {
+          "word": "just",
+          "start": 88.74,
+          "end": 89.08,
+          "startFrame": 2662,
+          "endFrame": 2672
+        },
+        {
+          "word": "blinded",
+          "start": 89.08,
+          "end": 89.42,
+          "startFrame": 2672,
+          "endFrame": 2683
+        },
+        {
+          "word": "my",
+          "start": 89.42,
+          "end": 89.8,
+          "startFrame": 2683,
+          "endFrame": 2694
+        },
+        {
+          "word": "GPS.",
+          "start": 89.8,
+          "end": 90.04,
+          "startFrame": 2694,
+          "endFrame": 2701
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 90.92,
+      "end": 91.68,
+      "startFrame": 2728,
+      "endFrame": 2750,
+      "text": "Now what are we doing",
+      "words": [
+        {
+          "word": "Now",
+          "start": 90.92,
+          "end": 91.14,
+          "startFrame": 2728,
+          "endFrame": 2734
+        },
+        {
+          "word": "what",
+          "start": 91.14,
+          "end": 91.34,
+          "startFrame": 2734,
+          "endFrame": 2740
+        },
+        {
+          "word": "are",
+          "start": 91.34,
+          "end": 91.42,
+          "startFrame": 2740,
+          "endFrame": 2743
+        },
+        {
+          "word": "we",
+          "start": 91.42,
+          "end": 91.52,
+          "startFrame": 2743,
+          "endFrame": 2746
+        },
+        {
+          "word": "doing",
+          "start": 91.52,
+          "end": 91.68,
+          "startFrame": 2746,
+          "endFrame": 2750
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 91.68,
+      "end": 93.04,
+      "startFrame": 2750,
+      "endFrame": 2791,
+      "text": "about the bird's nest on your neck?",
+      "words": [
+        {
+          "word": "about",
+          "start": 91.68,
+          "end": 91.94,
+          "startFrame": 2750,
+          "endFrame": 2758
+        },
+        {
+          "word": "the",
+          "start": 91.94,
+          "end": 92.06,
+          "startFrame": 2758,
+          "endFrame": 2762
+        },
+        {
+          "word": "bird's",
+          "start": 92.06,
+          "end": 92.4,
+          "startFrame": 2762,
+          "endFrame": 2772
+        },
+        {
+          "word": "nest",
+          "start": 92.4,
+          "end": 92.56,
+          "startFrame": 2772,
+          "endFrame": 2777
+        },
+        {
+          "word": "on",
+          "start": 92.56,
+          "end": 92.76,
+          "startFrame": 2777,
+          "endFrame": 2783
+        },
+        {
+          "word": "your",
+          "start": 92.76,
+          "end": 92.84,
+          "startFrame": 2783,
+          "endFrame": 2785
+        },
+        {
+          "word": "neck?",
+          "start": 92.84,
+          "end": 93.04,
+          "startFrame": 2785,
+          "endFrame": 2791
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 93.34,
+      "end": 94.9,
+      "startFrame": 2800,
+      "endFrame": 2847,
+      "text": "Rehearsal starts in 26 days.",
+      "words": [
+        {
+          "word": "Rehearsal",
+          "start": 93.34,
+          "end": 93.7,
+          "startFrame": 2800,
+          "endFrame": 2811
+        },
+        {
+          "word": "starts",
+          "start": 93.7,
+          "end": 93.92,
+          "startFrame": 2811,
+          "endFrame": 2818
+        },
+        {
+          "word": "in",
+          "start": 93.92,
+          "end": 94.14,
+          "startFrame": 2818,
+          "endFrame": 2824
+        },
+        {
+          "word": "26",
+          "start": 94.14,
+          "end": 94.34,
+          "startFrame": 2824,
+          "endFrame": 2830
+        },
+        {
+          "word": "days.",
+          "start": 94.34,
+          "end": 94.9,
+          "startFrame": 2830,
+          "endFrame": 2847
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 95.56,
+      "end": 97.22,
+      "startFrame": 2867,
+      "endFrame": 2917,
+      "text": "The breath is fresh, the brows are divorced,",
+      "words": [
+        {
+          "word": "The",
+          "start": 95.56,
+          "end": 95.58,
+          "startFrame": 2867,
+          "endFrame": 2867
+        },
+        {
+          "word": "breath",
+          "start": 95.58,
+          "end": 95.74,
+          "startFrame": 2867,
+          "endFrame": 2872
+        },
+        {
+          "word": "is",
+          "start": 95.74,
+          "end": 95.9,
+          "startFrame": 2872,
+          "endFrame": 2877
+        },
+        {
+          "word": "fresh,",
+          "start": 95.9,
+          "end": 96.1,
+          "startFrame": 2877,
+          "endFrame": 2883
+        },
+        {
+          "word": "the",
+          "start": 96.42,
+          "end": 96.5,
+          "startFrame": 2893,
+          "endFrame": 2895
+        },
+        {
+          "word": "brows",
+          "start": 96.5,
+          "end": 96.9,
+          "startFrame": 2895,
+          "endFrame": 2907
+        },
+        {
+          "word": "are",
+          "start": 96.9,
+          "end": 96.98,
+          "startFrame": 2907,
+          "endFrame": 2909
+        },
+        {
+          "word": "divorced,",
+          "start": 96.98,
+          "end": 97.22,
+          "startFrame": 2909,
+          "endFrame": 2917
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "start": 97.56,
+      "end": 99.0,
+      "startFrame": 2927,
+      "endFrame": 2970,
+      "text": "but the rest of the man is still a wilderness.",
+      "words": [
+        {
+          "word": "but",
+          "start": 97.56,
+          "end": 97.64,
+          "startFrame": 2927,
+          "endFrame": 2929
+        },
+        {
+          "word": "the",
+          "start": 97.64,
+          "end": 97.74,
+          "startFrame": 2929,
+          "endFrame": 2932
+        },
+        {
+          "word": "rest",
+          "start": 97.74,
+          "end": 97.88,
+          "startFrame": 2932,
+          "endFrame": 2936
+        },
+        {
+          "word": "of",
+          "start": 97.88,
+          "end": 98.06,
+          "startFrame": 2936,
+          "endFrame": 2942
+        },
+        {
+          "word": "the",
+          "start": 98.06,
+          "end": 98.14,
+          "startFrame": 2942,
+          "endFrame": 2944
+        },
+        {
+          "word": "man",
+          "start": 98.14,
+          "end": 98.32,
+          "startFrame": 2944,
+          "endFrame": 2950
+        },
+        {
+          "word": "is",
+          "start": 98.32,
+          "end": 98.48,
+          "startFrame": 2950,
+          "endFrame": 2954
+        },
+        {
+          "word": "still",
+          "start": 98.48,
+          "end": 98.7,
+          "startFrame": 2954,
+          "endFrame": 2961
+        },
+        {
+          "word": "a",
+          "start": 98.7,
+          "end": 98.8,
+          "startFrame": 2961,
+          "endFrame": 2964
+        },
+        {
+          "word": "wilderness.",
+          "start": 98.8,
+          "end": 99.0,
+          "startFrame": 2964,
+          "endFrame": 2970
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "start": 99.62,
+      "end": 101.94,
+      "startFrame": 2989,
+      "endFrame": 3058,
+      "text": "Tomorrow, do we shave the scraggly neck beard",
+      "words": [
+        {
+          "word": "Tomorrow,",
+          "start": 99.62,
+          "end": 100.06,
+          "startFrame": 2989,
+          "endFrame": 3002
+        },
+        {
+          "word": "do",
+          "start": 100.54,
+          "end": 100.68,
+          "startFrame": 3016,
+          "endFrame": 3020
+        },
+        {
+          "word": "we",
+          "start": 100.68,
+          "end": 100.78,
+          "startFrame": 3020,
+          "endFrame": 3023
+        },
+        {
+          "word": "shave",
+          "start": 100.78,
+          "end": 100.96,
+          "startFrame": 3023,
+          "endFrame": 3029
+        },
+        {
+          "word": "the",
+          "start": 100.96,
+          "end": 101.16,
+          "startFrame": 3029,
+          "endFrame": 3035
+        },
+        {
+          "word": "scraggly",
+          "start": 101.16,
+          "end": 101.56,
+          "startFrame": 3035,
+          "endFrame": 3047
+        },
+        {
+          "word": "neck",
+          "start": 101.56,
+          "end": 101.72,
+          "startFrame": 3047,
+          "endFrame": 3052
+        },
+        {
+          "word": "beard",
+          "start": 101.72,
+          "end": 101.94,
+          "startFrame": 3052,
+          "endFrame": 3058
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "start": 101.94,
+      "end": 103.96,
+      "startFrame": 3058,
+      "endFrame": 3119,
+      "text": "or tame the greasy receding antenna hair?",
+      "words": [
+        {
+          "word": "or",
+          "start": 101.94,
+          "end": 102.14,
+          "startFrame": 3058,
+          "endFrame": 3064
+        },
+        {
+          "word": "tame",
+          "start": 102.14,
+          "end": 102.32,
+          "startFrame": 3064,
+          "endFrame": 3070
+        },
+        {
+          "word": "the",
+          "start": 102.32,
+          "end": 102.54,
+          "startFrame": 3070,
+          "endFrame": 3076
+        },
+        {
+          "word": "greasy",
+          "start": 102.54,
+          "end": 102.86,
+          "startFrame": 3076,
+          "endFrame": 3086
+        },
+        {
+          "word": "receding",
+          "start": 102.86,
+          "end": 103.3,
+          "startFrame": 3086,
+          "endFrame": 3099
+        },
+        {
+          "word": "antenna",
+          "start": 103.3,
+          "end": 103.48,
+          "startFrame": 3099,
+          "endFrame": 3104
+        },
+        {
+          "word": "hair?",
+          "start": 103.48,
+          "end": 103.96,
+          "startFrame": 3104,
+          "endFrame": 3119
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "start": 104.42,
+      "end": 106.52,
+      "startFrame": 3133,
+      "endFrame": 3196,
+      "text": "Comment one word below, shave or hair.",
+      "words": [
+        {
+          "word": "Comment",
+          "start": 104.42,
+          "end": 104.58,
+          "startFrame": 3133,
+          "endFrame": 3137
+        },
+        {
+          "word": "one",
+          "start": 104.58,
+          "end": 104.86,
+          "startFrame": 3137,
+          "endFrame": 3146
+        },
+        {
+          "word": "word",
+          "start": 104.86,
+          "end": 105.12,
+          "startFrame": 3146,
+          "endFrame": 3154
+        },
+        {
+          "word": "below,",
+          "start": 105.12,
+          "end": 105.38,
+          "startFrame": 3154,
+          "endFrame": 3161
+        },
+        {
+          "word": "shave",
+          "start": 105.7,
+          "end": 105.9,
+          "startFrame": 3171,
+          "endFrame": 3177
+        },
+        {
+          "word": "or",
+          "start": 105.9,
+          "end": 106.32,
+          "startFrame": 3177,
+          "endFrame": 3190
+        },
+        {
+          "word": "hair.",
+          "start": 106.32,
+          "end": 106.52,
+          "startFrame": 3190,
+          "endFrame": 3196
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "start": 107.14,
+      "end": 109.14,
+      "startFrame": 3214,
+      "endFrame": 3274,
+      "text": "Top voted comment decides day 25.",
+      "words": [
+        {
+          "word": "Top",
+          "start": 107.14,
+          "end": 107.2,
+          "startFrame": 3214,
+          "endFrame": 3216
+        },
+        {
+          "word": "voted",
+          "start": 107.2,
+          "end": 107.56,
+          "startFrame": 3216,
+          "endFrame": 3227
+        },
+        {
+          "word": "comment",
+          "start": 107.56,
+          "end": 107.88,
+          "startFrame": 3227,
+          "endFrame": 3236
+        },
+        {
+          "word": "decides",
+          "start": 107.88,
+          "end": 108.34,
+          "startFrame": 3236,
+          "endFrame": 3250
+        },
+        {
+          "word": "day",
+          "start": 108.34,
+          "end": 108.66,
+          "startFrame": 3250,
+          "endFrame": 3260
+        },
+        {
+          "word": "25.",
+          "start": 108.66,
+          "end": 109.14,
+          "startFrame": 3260,
+          "endFrame": 3274
+        }
+      ]
+    }
+  ]
+}

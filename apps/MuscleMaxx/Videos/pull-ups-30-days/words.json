@@ -1,0 +1,552 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.24,
+    "word": "What"
+  },
+  {
+    "start": 0.24,
+    "end": 0.62,
+    "word": "happens"
+  },
+  {
+    "start": 0.62,
+    "end": 0.88,
+    "word": "if"
+  },
+  {
+    "start": 0.88,
+    "end": 0.98,
+    "word": "you"
+  },
+  {
+    "start": 0.98,
+    "end": 1.26,
+    "word": "do"
+  },
+  {
+    "start": 1.26,
+    "end": 1.52,
+    "word": "pull"
+  },
+  {
+    "start": 1.52,
+    "end": 1.68,
+    "word": "-ups"
+  },
+  {
+    "start": 1.68,
+    "end": 2.14,
+    "word": "every"
+  },
+  {
+    "start": 2.14,
+    "end": 2.44,
+    "word": "day"
+  },
+  {
+    "start": 2.44,
+    "end": 2.64,
+    "word": "for"
+  },
+  {
+    "start": 2.64,
+    "end": 3.08,
+    "word": "30"
+  },
+  {
+    "start": 3.08,
+    "end": 3.44,
+    "word": "days?"
+  },
+  {
+    "start": 4.08,
+    "end": 4.22,
+    "word": "On"
+  },
+  {
+    "start": 4.22,
+    "end": 4.46,
+    "word": "day"
+  },
+  {
+    "start": 4.46,
+    "end": 4.78,
+    "word": "one,"
+  },
+  {
+    "start": 5.08,
+    "end": 5.48,
+    "word": "every"
+  },
+  {
+    "start": 5.48,
+    "end": 5.72,
+    "word": "rep"
+  },
+  {
+    "start": 5.72,
+    "end": 6.12,
+    "word": "feels"
+  },
+  {
+    "start": 6.12,
+    "end": 6.58,
+    "word": "heavy."
+  },
+  {
+    "start": 7.14,
+    "end": 7.24,
+    "word": "Your"
+  },
+  {
+    "start": 7.24,
+    "end": 7.48,
+    "word": "grip"
+  },
+  {
+    "start": 7.48,
+    "end": 7.76,
+    "word": "gives"
+  },
+  {
+    "start": 7.76,
+    "end": 8.0,
+    "word": "out"
+  },
+  {
+    "start": 8.0,
+    "end": 8.38,
+    "word": "and"
+  },
+  {
+    "start": 8.38,
+    "end": 8.62,
+    "word": "getting"
+  },
+  {
+    "start": 8.62,
+    "end": 8.82,
+    "word": "your"
+  },
+  {
+    "start": 8.82,
+    "end": 9.04,
+    "word": "chin"
+  },
+  {
+    "start": 9.04,
+    "end": 9.26,
+    "word": "over"
+  },
+  {
+    "start": 9.26,
+    "end": 9.4,
+    "word": "the"
+  },
+  {
+    "start": 9.4,
+    "end": 9.66,
+    "word": "bar"
+  },
+  {
+    "start": 9.66,
+    "end": 9.9,
+    "word": "is"
+  },
+  {
+    "start": 9.9,
+    "end": 10.0,
+    "word": "a"
+  },
+  {
+    "start": 10.0,
+    "end": 10.4,
+    "word": "battle."
+  },
+  {
+    "start": 10.98,
+    "end": 11.18,
+    "word": "As"
+  },
+  {
+    "start": 11.18,
+    "end": 11.3,
+    "word": "you"
+  },
+  {
+    "start": 11.3,
+    "end": 11.62,
+    "word": "practice,"
+  },
+  {
+    "start": 12.06,
+    "end": 12.18,
+    "word": "the"
+  },
+  {
+    "start": 12.18,
+    "end": 12.5,
+    "word": "movement"
+  },
+  {
+    "start": 12.5,
+    "end": 12.88,
+    "word": "may"
+  },
+  {
+    "start": 12.88,
+    "end": 13.16,
+    "word": "start"
+  },
+  {
+    "start": 13.16,
+    "end": 13.36,
+    "word": "to"
+  },
+  {
+    "start": 13.36,
+    "end": 13.56,
+    "word": "feel"
+  },
+  {
+    "start": 13.56,
+    "end": 13.78,
+    "word": "more"
+  },
+  {
+    "start": 13.78,
+    "end": 14.18,
+    "word": "familiar."
+  },
+  {
+    "start": 14.78,
+    "end": 14.94,
+    "word": "By"
+  },
+  {
+    "start": 14.94,
+    "end": 15.08,
+    "word": "the"
+  },
+  {
+    "start": 15.08,
+    "end": 15.22,
+    "word": "end"
+  },
+  {
+    "start": 15.22,
+    "end": 15.34,
+    "word": "of"
+  },
+  {
+    "start": 15.34,
+    "end": 15.4,
+    "word": "the"
+  },
+  {
+    "start": 15.4,
+    "end": 15.68,
+    "word": "month,"
+  },
+  {
+    "start": 15.94,
+    "end": 16.1,
+    "word": "you"
+  },
+  {
+    "start": 16.1,
+    "end": 16.34,
+    "word": "might"
+  },
+  {
+    "start": 16.34,
+    "end": 16.54,
+    "word": "be"
+  },
+  {
+    "start": 16.54,
+    "end": 16.72,
+    "word": "able"
+  },
+  {
+    "start": 16.72,
+    "end": 16.86,
+    "word": "to"
+  },
+  {
+    "start": 16.86,
+    "end": 17.04,
+    "word": "do"
+  },
+  {
+    "start": 17.04,
+    "end": 17.32,
+    "word": "more"
+  },
+  {
+    "start": 17.32,
+    "end": 17.66,
+    "word": "reps."
+  },
+  {
+    "start": 18.2,
+    "end": 18.38,
+    "word": "But"
+  },
+  {
+    "start": 18.38,
+    "end": 18.7,
+    "word": "here's"
+  },
+  {
+    "start": 18.7,
+    "end": 18.82,
+    "word": "the"
+  },
+  {
+    "start": 18.82,
+    "end": 19.08,
+    "word": "catch."
+  },
+  {
+    "start": 19.68,
+    "end": 19.9,
+    "word": "Going"
+  },
+  {
+    "start": 19.9,
+    "end": 20.28,
+    "word": "all"
+  },
+  {
+    "start": 20.28,
+    "end": 20.54,
+    "word": "out"
+  },
+  {
+    "start": 20.54,
+    "end": 21.0,
+    "word": "every"
+  },
+  {
+    "start": 21.0,
+    "end": 21.3,
+    "word": "single"
+  },
+  {
+    "start": 21.3,
+    "end": 21.66,
+    "word": "day"
+  },
+  {
+    "start": 21.66,
+    "end": 21.92,
+    "word": "can"
+  },
+  {
+    "start": 21.92,
+    "end": 22.12,
+    "word": "leave"
+  },
+  {
+    "start": 22.12,
+    "end": 22.34,
+    "word": "you"
+  },
+  {
+    "start": 22.34,
+    "end": 22.58,
+    "word": "too"
+  },
+  {
+    "start": 22.58,
+    "end": 23.14,
+    "word": "fatigued"
+  },
+  {
+    "start": 23.14,
+    "end": 23.34,
+    "word": "to"
+  },
+  {
+    "start": 23.34,
+    "end": 23.62,
+    "word": "train"
+  },
+  {
+    "start": 23.62,
+    "end": 23.88,
+    "word": "well."
+  },
+  {
+    "start": 24.38,
+    "end": 24.58,
+    "word": "Better"
+  },
+  {
+    "start": 24.58,
+    "end": 24.96,
+    "word": "progress"
+  },
+  {
+    "start": 24.96,
+    "end": 25.38,
+    "word": "comes"
+  },
+  {
+    "start": 25.38,
+    "end": 25.58,
+    "word": "from"
+  },
+  {
+    "start": 25.58,
+    "end": 25.72,
+    "word": "a"
+  },
+  {
+    "start": 25.72,
+    "end": 25.96,
+    "word": "plan"
+  },
+  {
+    "start": 25.96,
+    "end": 26.16,
+    "word": "you"
+  },
+  {
+    "start": 26.16,
+    "end": 26.3,
+    "word": "can"
+  },
+  {
+    "start": 26.3,
+    "end": 26.64,
+    "word": "recover"
+  },
+  {
+    "start": 26.64,
+    "end": 26.98,
+    "word": "from."
+  },
+  {
+    "start": 27.5,
+    "end": 27.8,
+    "word": "Start"
+  },
+  {
+    "start": 27.8,
+    "end": 28.02,
+    "word": "with"
+  },
+  {
+    "start": 28.02,
+    "end": 28.14,
+    "word": "a"
+  },
+  {
+    "start": 28.14,
+    "end": 28.32,
+    "word": "level"
+  },
+  {
+    "start": 28.32,
+    "end": 28.5,
+    "word": "you"
+  },
+  {
+    "start": 28.5,
+    "end": 28.68,
+    "word": "can"
+  },
+  {
+    "start": 28.68,
+    "end": 29.1,
+    "word": "control."
+  },
+  {
+    "start": 29.1,
+    "end": 29.74,
+    "word": "Build"
+  },
+  {
+    "start": 29.74,
+    "end": 29.92,
+    "word": "up"
+  },
+  {
+    "start": 29.92,
+    "end": 30.36,
+    "word": "gradually"
+  },
+  {
+    "start": 30.36,
+    "end": 30.9,
+    "word": "and"
+  },
+  {
+    "start": 30.9,
+    "end": 31.16,
+    "word": "give"
+  },
+  {
+    "start": 31.16,
+    "end": 31.48,
+    "word": "yourself"
+  },
+  {
+    "start": 31.48,
+    "end": 31.82,
+    "word": "room"
+  },
+  {
+    "start": 31.82,
+    "end": 31.98,
+    "word": "to"
+  },
+  {
+    "start": 31.98,
+    "end": 32.34,
+    "word": "recover."
+  },
+  {
+    "start": 32.88,
+    "end": 33.14,
+    "word": "Want"
+  },
+  {
+    "start": 33.14,
+    "end": 33.36,
+    "word": "help"
+  },
+  {
+    "start": 33.36,
+    "end": 33.74,
+    "word": "building"
+  },
+  {
+    "start": 33.74,
+    "end": 33.98,
+    "word": "your"
+  },
+  {
+    "start": 33.98,
+    "end": 34.16,
+    "word": "next"
+  },
+  {
+    "start": 34.16,
+    "end": 34.54,
+    "word": "workout?"
+  },
+  {
+    "start": 34.9,
+    "end": 35.2,
+    "word": "Try"
+  },
+  {
+    "start": 35.2,
+    "end": 35.76,
+    "word": "MuscleMax."
+  }
+]

@@ -1,0 +1,2459 @@
+[
+  {
+    "startFrame": 0,
+    "endFrame": 103,
+    "text": "Clark can't actually transition from slouching desk reporter to",
+    "words": [
+      {
+        "text": "Clark",
+        "startFrame": 0,
+        "endFrame": 16,
+        "start": 0.0,
+        "end": 0.52
+      },
+      {
+        "text": "can't",
+        "startFrame": 16,
+        "endFrame": 26,
+        "start": 0.52,
+        "end": 0.86
+      },
+      {
+        "text": "actually",
+        "startFrame": 26,
+        "endFrame": 35,
+        "start": 0.86,
+        "end": 1.16
+      },
+      {
+        "text": "transition",
+        "startFrame": 35,
+        "endFrame": 50,
+        "start": 1.16,
+        "end": 1.68
+      },
+      {
+        "text": "from",
+        "startFrame": 50,
+        "endFrame": 58,
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "slouching",
+        "startFrame": 58,
+        "endFrame": 71,
+        "start": 1.92,
+        "end": 2.36
+      },
+      {
+        "text": "desk",
+        "startFrame": 71,
+        "endFrame": 77,
+        "start": 2.36,
+        "end": 2.58
+      },
+      {
+        "text": "reporter",
+        "startFrame": 77,
+        "endFrame": 91,
+        "start": 2.58,
+        "end": 3.04
+      },
+      {
+        "text": "to",
+        "startFrame": 91,
+        "endFrame": 97,
+        "start": 3.04,
+        "end": 3.24
+      }
+    ]
+  },
+  {
+    "startFrame": 97,
+    "endFrame": 152,
+    "text": "undisputed Greek god supermodel.",
+    "words": [
+      {
+        "text": "undisputed",
+        "startFrame": 97,
+        "endFrame": 114,
+        "start": 3.24,
+        "end": 3.8
+      },
+      {
+        "text": "Greek",
+        "startFrame": 114,
+        "endFrame": 120,
+        "start": 3.8,
+        "end": 4.0
+      },
+      {
+        "text": "god",
+        "startFrame": 120,
+        "endFrame": 127,
+        "start": 4.0,
+        "end": 4.22
+      },
+      {
+        "text": "supermodel.",
+        "startFrame": 127,
+        "endFrame": 146,
+        "start": 4.22,
+        "end": 4.88
+      }
+    ]
+  },
+  {
+    "startFrame": 157,
+    "endFrame": 187,
+    "text": "Right now look at him.",
+    "words": [
+      {
+        "text": "Right",
+        "startFrame": 157,
+        "endFrame": 161,
+        "start": 5.22,
+        "end": 5.36
+      },
+      {
+        "text": "now",
+        "startFrame": 161,
+        "endFrame": 166,
+        "start": 5.36,
+        "end": 5.54
+      },
+      {
+        "text": "look",
+        "startFrame": 166,
+        "endFrame": 173,
+        "start": 5.54,
+        "end": 5.78
+      },
+      {
+        "text": "at",
+        "startFrame": 173,
+        "endFrame": 177,
+        "start": 5.78,
+        "end": 5.9
+      },
+      {
+        "text": "him.",
+        "startFrame": 177,
+        "endFrame": 181,
+        "start": 5.9,
+        "end": 6.04
+      }
+    ]
+  },
+  {
+    "startFrame": 191,
+    "endFrame": 237,
+    "text": "He is sitting at a 2 in D tier.",
+    "words": [
+      {
+        "text": "He",
+        "startFrame": 191,
+        "endFrame": 195,
+        "start": 6.38,
+        "end": 6.5
+      },
+      {
+        "text": "is",
+        "startFrame": 195,
+        "endFrame": 198,
+        "start": 6.5,
+        "end": 6.6
+      },
+      {
+        "text": "sitting",
+        "startFrame": 198,
+        "endFrame": 202,
+        "start": 6.6,
+        "end": 6.74
+      },
+      {
+        "text": "at",
+        "startFrame": 202,
+        "endFrame": 207,
+        "start": 6.74,
+        "end": 6.9
+      },
+      {
+        "text": "a",
+        "startFrame": 207,
+        "endFrame": 209,
+        "start": 6.9,
+        "end": 6.98
+      },
+      {
+        "text": "2",
+        "startFrame": 209,
+        "endFrame": 217,
+        "start": 6.98,
+        "end": 7.22
+      },
+      {
+        "text": "in",
+        "startFrame": 217,
+        "endFrame": 220,
+        "start": 7.22,
+        "end": 7.34
+      },
+      {
+        "text": "D",
+        "startFrame": 220,
+        "endFrame": 226,
+        "start": 7.34,
+        "end": 7.52
+      },
+      {
+        "text": "tier.",
+        "startFrame": 226,
+        "endFrame": 231,
+        "start": 7.52,
+        "end": 7.7
+      }
+    ]
+  },
+  {
+    "startFrame": 246,
+    "endFrame": 314,
+    "text": "Heavy office desk slouch, reporter glasses,",
+    "words": [
+      {
+        "text": "Heavy",
+        "startFrame": 246,
+        "endFrame": 250,
+        "start": 8.2,
+        "end": 8.34
+      },
+      {
+        "text": "office",
+        "startFrame": 250,
+        "endFrame": 259,
+        "start": 8.34,
+        "end": 8.64
+      },
+      {
+        "text": "desk",
+        "startFrame": 259,
+        "endFrame": 268,
+        "start": 8.64,
+        "end": 8.92
+      },
+      {
+        "text": "slouch,",
+        "startFrame": 268,
+        "endFrame": 280,
+        "start": 8.92,
+        "end": 9.34
+      },
+      {
+        "text": "reporter",
+        "startFrame": 286,
+        "endFrame": 295,
+        "start": 9.54,
+        "end": 9.82
+      },
+      {
+        "text": "glasses,",
+        "startFrame": 295,
+        "endFrame": 308,
+        "start": 9.82,
+        "end": 10.26
+      }
+    ]
+  },
+  {
+    "startFrame": 313,
+    "endFrame": 405,
+    "text": "water retention, unruly messy hair and tired drooping prey",
+    "words": [
+      {
+        "text": "water",
+        "startFrame": 313,
+        "endFrame": 317,
+        "start": 10.44,
+        "end": 10.56
+      },
+      {
+        "text": "retention,",
+        "startFrame": 317,
+        "endFrame": 329,
+        "start": 10.56,
+        "end": 10.98
+      },
+      {
+        "text": "unruly",
+        "startFrame": 340,
+        "endFrame": 350,
+        "start": 11.32,
+        "end": 11.66
+      },
+      {
+        "text": "messy",
+        "startFrame": 350,
+        "endFrame": 356,
+        "start": 11.66,
+        "end": 11.88
+      },
+      {
+        "text": "hair",
+        "startFrame": 356,
+        "endFrame": 366,
+        "start": 11.88,
+        "end": 12.2
+      },
+      {
+        "text": "and",
+        "startFrame": 366,
+        "endFrame": 372,
+        "start": 12.2,
+        "end": 12.4
+      },
+      {
+        "text": "tired",
+        "startFrame": 372,
+        "endFrame": 380,
+        "start": 12.4,
+        "end": 12.66
+      },
+      {
+        "text": "drooping",
+        "startFrame": 380,
+        "endFrame": 391,
+        "start": 12.66,
+        "end": 13.04
+      },
+      {
+        "text": "prey",
+        "startFrame": 391,
+        "endFrame": 399,
+        "start": 13.04,
+        "end": 13.3
+      }
+    ]
+  },
+  {
+    "startFrame": 399,
+    "endFrame": 473,
+    "text": "eyes that look like he spent 72 hours staring",
+    "words": [
+      {
+        "text": "eyes",
+        "startFrame": 399,
+        "endFrame": 410,
+        "start": 13.3,
+        "end": 13.68
+      },
+      {
+        "text": "that",
+        "startFrame": 410,
+        "endFrame": 415,
+        "start": 13.68,
+        "end": 13.82
+      },
+      {
+        "text": "look",
+        "startFrame": 415,
+        "endFrame": 419,
+        "start": 13.82,
+        "end": 13.98
+      },
+      {
+        "text": "like",
+        "startFrame": 419,
+        "endFrame": 424,
+        "start": 13.98,
+        "end": 14.12
+      },
+      {
+        "text": "he",
+        "startFrame": 424,
+        "endFrame": 427,
+        "start": 14.12,
+        "end": 14.24
+      },
+      {
+        "text": "spent",
+        "startFrame": 427,
+        "endFrame": 431,
+        "start": 14.24,
+        "end": 14.38
+      },
+      {
+        "text": "72",
+        "startFrame": 431,
+        "endFrame": 444,
+        "start": 14.38,
+        "end": 14.8
+      },
+      {
+        "text": "hours",
+        "startFrame": 444,
+        "endFrame": 457,
+        "start": 14.8,
+        "end": 15.24
+      },
+      {
+        "text": "staring",
+        "startFrame": 457,
+        "endFrame": 467,
+        "start": 15.24,
+        "end": 15.56
+      }
+    ]
+  },
+  {
+    "startFrame": 467,
+    "endFrame": 500,
+    "text": "at a computer screen.",
+    "words": [
+      {
+        "text": "at",
+        "startFrame": 467,
+        "endFrame": 473,
+        "start": 15.56,
+        "end": 15.76
+      },
+      {
+        "text": "a",
+        "startFrame": 473,
+        "endFrame": 475,
+        "start": 15.76,
+        "end": 15.84
+      },
+      {
+        "text": "computer",
+        "startFrame": 475,
+        "endFrame": 482,
+        "start": 15.84,
+        "end": 16.08
+      },
+      {
+        "text": "screen.",
+        "startFrame": 482,
+        "endFrame": 494,
+        "start": 16.08,
+        "end": 16.46
+      }
+    ]
+  },
+  {
+    "startFrame": 509,
+    "endFrame": 584,
+    "text": "People on TikTok are saying he's hopelessly cooked.",
+    "words": [
+      {
+        "text": "People",
+        "startFrame": 509,
+        "endFrame": 516,
+        "start": 16.98,
+        "end": 17.2
+      },
+      {
+        "text": "on",
+        "startFrame": 516,
+        "endFrame": 522,
+        "start": 17.2,
+        "end": 17.4
+      },
+      {
+        "text": "TikTok",
+        "startFrame": 522,
+        "endFrame": 530,
+        "start": 17.4,
+        "end": 17.66
+      },
+      {
+        "text": "are",
+        "startFrame": 530,
+        "endFrame": 541,
+        "start": 17.66,
+        "end": 18.02
+      },
+      {
+        "text": "saying",
+        "startFrame": 541,
+        "endFrame": 547,
+        "start": 18.02,
+        "end": 18.24
+      },
+      {
+        "text": "he's",
+        "startFrame": 547,
+        "endFrame": 555,
+        "start": 18.24,
+        "end": 18.5
+      },
+      {
+        "text": "hopelessly",
+        "startFrame": 555,
+        "endFrame": 569,
+        "start": 18.5,
+        "end": 18.98
+      },
+      {
+        "text": "cooked.",
+        "startFrame": 569,
+        "endFrame": 578,
+        "start": 18.98,
+        "end": 19.26
+      }
+    ]
+  },
+  {
+    "startFrame": 590,
+    "endFrame": 641,
+    "text": "But is he cooked, or does he just need",
+    "words": [
+      {
+        "text": "But",
+        "startFrame": 590,
+        "endFrame": 595,
+        "start": 19.66,
+        "end": 19.82
+      },
+      {
+        "text": "is",
+        "startFrame": 595,
+        "endFrame": 598,
+        "start": 19.82,
+        "end": 19.92
+      },
+      {
+        "text": "he",
+        "startFrame": 598,
+        "endFrame": 601,
+        "start": 19.92,
+        "end": 20.02
+      },
+      {
+        "text": "cooked,",
+        "startFrame": 601,
+        "endFrame": 608,
+        "start": 20.02,
+        "end": 20.26
+      },
+      {
+        "text": "or",
+        "startFrame": 616,
+        "endFrame": 619,
+        "start": 20.52,
+        "end": 20.64
+      },
+      {
+        "text": "does",
+        "startFrame": 619,
+        "endFrame": 623,
+        "start": 20.64,
+        "end": 20.76
+      },
+      {
+        "text": "he",
+        "startFrame": 623,
+        "endFrame": 626,
+        "start": 20.76,
+        "end": 20.86
+      },
+      {
+        "text": "just",
+        "startFrame": 626,
+        "endFrame": 630,
+        "start": 20.86,
+        "end": 21.0
+      },
+      {
+        "text": "need",
+        "startFrame": 630,
+        "endFrame": 635,
+        "start": 21.0,
+        "end": 21.18
+      }
+    ]
+  },
+  {
+    "startFrame": 635,
+    "endFrame": 661,
+    "text": "to look smacks?",
+    "words": [
+      {
+        "text": "to",
+        "startFrame": 635,
+        "endFrame": 640,
+        "start": 21.18,
+        "end": 21.34
+      },
+      {
+        "text": "look",
+        "startFrame": 640,
+        "endFrame": 645,
+        "start": 21.34,
+        "end": 21.5
+      },
+      {
+        "text": "smacks?",
+        "startFrame": 645,
+        "endFrame": 655,
+        "start": 21.5,
+        "end": 21.82
+      }
+    ]
+  },
+  {
+    "startFrame": 675,
+    "endFrame": 730,
+    "text": "Let's fix one feature at a time,",
+    "words": [
+      {
+        "text": "Let's",
+        "startFrame": 675,
+        "endFrame": 689,
+        "start": 22.5,
+        "end": 22.98
+      },
+      {
+        "text": "fix",
+        "startFrame": 689,
+        "endFrame": 694,
+        "start": 22.98,
+        "end": 23.12
+      },
+      {
+        "text": "one",
+        "startFrame": 694,
+        "endFrame": 702,
+        "start": 23.12,
+        "end": 23.4
+      },
+      {
+        "text": "feature",
+        "startFrame": 702,
+        "endFrame": 709,
+        "start": 23.4,
+        "end": 23.64
+      },
+      {
+        "text": "at",
+        "startFrame": 709,
+        "endFrame": 715,
+        "start": 23.64,
+        "end": 23.82
+      },
+      {
+        "text": "a",
+        "startFrame": 715,
+        "endFrame": 717,
+        "start": 23.82,
+        "end": 23.9
+      },
+      {
+        "text": "time,",
+        "startFrame": 717,
+        "endFrame": 724,
+        "start": 23.9,
+        "end": 24.14
+      }
+    ]
+  },
+  {
+    "startFrame": 731,
+    "endFrame": 761,
+    "text": "and watch him ascend.",
+    "words": [
+      {
+        "text": "and",
+        "startFrame": 731,
+        "endFrame": 735,
+        "start": 24.38,
+        "end": 24.5
+      },
+      {
+        "text": "watch",
+        "startFrame": 735,
+        "endFrame": 742,
+        "start": 24.5,
+        "end": 24.72
+      },
+      {
+        "text": "him",
+        "startFrame": 742,
+        "endFrame": 746,
+        "start": 24.72,
+        "end": 24.86
+      },
+      {
+        "text": "ascend.",
+        "startFrame": 746,
+        "endFrame": 755,
+        "start": 24.86,
+        "end": 25.16
+      }
+    ]
+  },
+  {
+    "startFrame": 775,
+    "endFrame": 803,
+    "text": "Step 1.",
+    "words": [
+      {
+        "text": "Step",
+        "startFrame": 775,
+        "endFrame": 788,
+        "start": 25.84,
+        "end": 26.26
+      },
+      {
+        "text": "1.",
+        "startFrame": 788,
+        "endFrame": 797,
+        "start": 26.26,
+        "end": 26.56
+      }
+    ]
+  },
+  {
+    "startFrame": 806,
+    "endFrame": 859,
+    "text": "Skin barrier restoration and grooming.",
+    "words": [
+      {
+        "text": "Skin",
+        "startFrame": 806,
+        "endFrame": 809,
+        "start": 26.88,
+        "end": 26.98
+      },
+      {
+        "text": "barrier",
+        "startFrame": 809,
+        "endFrame": 820,
+        "start": 26.98,
+        "end": 27.32
+      },
+      {
+        "text": "restoration",
+        "startFrame": 820,
+        "endFrame": 836,
+        "start": 27.32,
+        "end": 27.86
+      },
+      {
+        "text": "and",
+        "startFrame": 836,
+        "endFrame": 845,
+        "start": 27.86,
+        "end": 28.18
+      },
+      {
+        "text": "grooming.",
+        "startFrame": 845,
+        "endFrame": 853,
+        "start": 28.18,
+        "end": 28.42
+      }
+    ]
+  },
+  {
+    "startFrame": 869,
+    "endFrame": 961,
+    "text": "Flushing out fluid retention and deep hydration eliminate the",
+    "words": [
+      {
+        "text": "Flushing",
+        "startFrame": 869,
+        "endFrame": 883,
+        "start": 28.98,
+        "end": 29.42
+      },
+      {
+        "text": "out",
+        "startFrame": 883,
+        "endFrame": 887,
+        "start": 29.42,
+        "end": 29.58
+      },
+      {
+        "text": "fluid",
+        "startFrame": 887,
+        "endFrame": 896,
+        "start": 29.58,
+        "end": 29.86
+      },
+      {
+        "text": "retention",
+        "startFrame": 896,
+        "endFrame": 910,
+        "start": 29.86,
+        "end": 30.32
+      },
+      {
+        "text": "and",
+        "startFrame": 910,
+        "endFrame": 917,
+        "start": 30.32,
+        "end": 30.56
+      },
+      {
+        "text": "deep",
+        "startFrame": 917,
+        "endFrame": 923,
+        "start": 30.56,
+        "end": 30.78
+      },
+      {
+        "text": "hydration",
+        "startFrame": 923,
+        "endFrame": 935,
+        "start": 30.78,
+        "end": 31.16
+      },
+      {
+        "text": "eliminate",
+        "startFrame": 935,
+        "endFrame": 947,
+        "start": 31.16,
+        "end": 31.56
+      },
+      {
+        "text": "the",
+        "startFrame": 947,
+        "endFrame": 955,
+        "start": 31.56,
+        "end": 31.84
+      }
+    ]
+  },
+  {
+    "startFrame": 955,
+    "endFrame": 1057,
+    "text": "desk puffiness, revealing clean radiant glass skin and a",
+    "words": [
+      {
+        "text": "desk",
+        "startFrame": 955,
+        "endFrame": 962,
+        "start": 31.84,
+        "end": 32.08
+      },
+      {
+        "text": "puffiness,",
+        "startFrame": 962,
+        "endFrame": 977,
+        "start": 32.08,
+        "end": 32.56
+      },
+      {
+        "text": "revealing",
+        "startFrame": 988,
+        "endFrame": 996,
+        "start": 32.92,
+        "end": 33.2
+      },
+      {
+        "text": "clean",
+        "startFrame": 996,
+        "endFrame": 1008,
+        "start": 33.2,
+        "end": 33.6
+      },
+      {
+        "text": "radiant",
+        "startFrame": 1008,
+        "endFrame": 1022,
+        "start": 33.6,
+        "end": 34.06
+      },
+      {
+        "text": "glass",
+        "startFrame": 1022,
+        "endFrame": 1031,
+        "start": 34.06,
+        "end": 34.38
+      },
+      {
+        "text": "skin",
+        "startFrame": 1031,
+        "endFrame": 1042,
+        "start": 34.38,
+        "end": 34.74
+      },
+      {
+        "text": "and",
+        "startFrame": 1042,
+        "endFrame": 1048,
+        "start": 34.74,
+        "end": 34.92
+      },
+      {
+        "text": "a",
+        "startFrame": 1048,
+        "endFrame": 1051,
+        "start": 34.92,
+        "end": 35.04
+      }
+    ]
+  },
+  {
+    "startFrame": 1051,
+    "endFrame": 1072,
+    "text": "neat haircut.",
+    "words": [
+      {
+        "text": "neat",
+        "startFrame": 1051,
+        "endFrame": 1055,
+        "start": 35.04,
+        "end": 35.16
+      },
+      {
+        "text": "haircut.",
+        "startFrame": 1055,
+        "endFrame": 1066,
+        "start": 35.16,
+        "end": 35.54
+      }
+    ]
+  },
+  {
+    "startFrame": 1083,
+    "endFrame": 1150,
+    "text": "He still got the bloated jaw and tired prey",
+    "words": [
+      {
+        "text": "He",
+        "startFrame": 1083,
+        "endFrame": 1087,
+        "start": 36.1,
+        "end": 36.24
+      },
+      {
+        "text": "still",
+        "startFrame": 1087,
+        "endFrame": 1094,
+        "start": 36.24,
+        "end": 36.46
+      },
+      {
+        "text": "got",
+        "startFrame": 1094,
+        "endFrame": 1098,
+        "start": 36.46,
+        "end": 36.6
+      },
+      {
+        "text": "the",
+        "startFrame": 1098,
+        "endFrame": 1102,
+        "start": 36.6,
+        "end": 36.74
+      },
+      {
+        "text": "bloated",
+        "startFrame": 1102,
+        "endFrame": 1111,
+        "start": 36.74,
+        "end": 37.02
+      },
+      {
+        "text": "jaw",
+        "startFrame": 1111,
+        "endFrame": 1120,
+        "start": 37.02,
+        "end": 37.34
+      },
+      {
+        "text": "and",
+        "startFrame": 1120,
+        "endFrame": 1127,
+        "start": 37.34,
+        "end": 37.56
+      },
+      {
+        "text": "tired",
+        "startFrame": 1127,
+        "endFrame": 1135,
+        "start": 37.56,
+        "end": 37.84
+      },
+      {
+        "text": "prey",
+        "startFrame": 1135,
+        "endFrame": 1144,
+        "start": 37.84,
+        "end": 38.12
+      }
+    ]
+  },
+  {
+    "startFrame": 1144,
+    "endFrame": 1231,
+    "text": "eyes, but his glowing clear skin jumps him straight",
+    "words": [
+      {
+        "text": "eyes,",
+        "startFrame": 1144,
+        "endFrame": 1156,
+        "start": 38.12,
+        "end": 38.54
+      },
+      {
+        "text": "but",
+        "startFrame": 1164,
+        "endFrame": 1169,
+        "start": 38.8,
+        "end": 38.96
+      },
+      {
+        "text": "his",
+        "startFrame": 1169,
+        "endFrame": 1173,
+        "start": 38.96,
+        "end": 39.1
+      },
+      {
+        "text": "glowing",
+        "startFrame": 1173,
+        "endFrame": 1182,
+        "start": 39.1,
+        "end": 39.4
+      },
+      {
+        "text": "clear",
+        "startFrame": 1182,
+        "endFrame": 1192,
+        "start": 39.4,
+        "end": 39.74
+      },
+      {
+        "text": "skin",
+        "startFrame": 1192,
+        "endFrame": 1203,
+        "start": 39.74,
+        "end": 40.1
+      },
+      {
+        "text": "jumps",
+        "startFrame": 1203,
+        "endFrame": 1212,
+        "start": 40.1,
+        "end": 40.4
+      },
+      {
+        "text": "him",
+        "startFrame": 1212,
+        "endFrame": 1217,
+        "start": 40.4,
+        "end": 40.56
+      },
+      {
+        "text": "straight",
+        "startFrame": 1217,
+        "endFrame": 1225,
+        "start": 40.56,
+        "end": 40.82
+      }
+    ]
+  },
+  {
+    "startFrame": 1225,
+    "endFrame": 1260,
+    "text": "to a 4 in C tier.",
+    "words": [
+      {
+        "text": "to",
+        "startFrame": 1225,
+        "endFrame": 1229,
+        "start": 40.82,
+        "end": 40.98
+      },
+      {
+        "text": "a",
+        "startFrame": 1229,
+        "endFrame": 1233,
+        "start": 40.98,
+        "end": 41.1
+      },
+      {
+        "text": "4",
+        "startFrame": 1233,
+        "endFrame": 1238,
+        "start": 41.1,
+        "end": 41.28
+      },
+      {
+        "text": "in",
+        "startFrame": 1238,
+        "endFrame": 1242,
+        "start": 41.28,
+        "end": 41.4
+      },
+      {
+        "text": "C",
+        "startFrame": 1242,
+        "endFrame": 1249,
+        "start": 41.4,
+        "end": 41.62
+      },
+      {
+        "text": "tier.",
+        "startFrame": 1249,
+        "endFrame": 1254,
+        "start": 41.62,
+        "end": 41.8
+      }
+    ]
+  },
+  {
+    "startFrame": 1282,
+    "endFrame": 1300,
+    "text": "Step 2.",
+    "words": [
+      {
+        "text": "Step",
+        "startFrame": 1282,
+        "endFrame": 1286,
+        "start": 42.74,
+        "end": 42.88
+      },
+      {
+        "text": "2.",
+        "startFrame": 1286,
+        "endFrame": 1294,
+        "start": 42.88,
+        "end": 43.14
+      }
+    ]
+  },
+  {
+    "startFrame": 1300,
+    "endFrame": 1356,
+    "text": "Forward jaw projection and neck training.",
+    "words": [
+      {
+        "text": "Forward",
+        "startFrame": 1300,
+        "endFrame": 1304,
+        "start": 43.34,
+        "end": 43.48
+      },
+      {
+        "text": "jaw",
+        "startFrame": 1304,
+        "endFrame": 1312,
+        "start": 43.48,
+        "end": 43.74
+      },
+      {
+        "text": "projection",
+        "startFrame": 1312,
+        "endFrame": 1324,
+        "start": 43.74,
+        "end": 44.14
+      },
+      {
+        "text": "and",
+        "startFrame": 1324,
+        "endFrame": 1333,
+        "start": 44.14,
+        "end": 44.42
+      },
+      {
+        "text": "neck",
+        "startFrame": 1333,
+        "endFrame": 1339,
+        "start": 44.42,
+        "end": 44.62
+      },
+      {
+        "text": "training.",
+        "startFrame": 1339,
+        "endFrame": 1350,
+        "start": 44.62,
+        "end": 45.0
+      }
+    ]
+  },
+  {
+    "startFrame": 1365,
+    "endFrame": 1459,
+    "text": "Proper tongue posture tightens the submental contour and exposes",
+    "words": [
+      {
+        "text": "Proper",
+        "startFrame": 1365,
+        "endFrame": 1371,
+        "start": 45.5,
+        "end": 45.7
+      },
+      {
+        "text": "tongue",
+        "startFrame": 1371,
+        "endFrame": 1378,
+        "start": 45.7,
+        "end": 45.94
+      },
+      {
+        "text": "posture",
+        "startFrame": 1378,
+        "endFrame": 1390,
+        "start": 45.94,
+        "end": 46.34
+      },
+      {
+        "text": "tightens",
+        "startFrame": 1390,
+        "endFrame": 1404,
+        "start": 46.34,
+        "end": 46.8
+      },
+      {
+        "text": "the",
+        "startFrame": 1404,
+        "endFrame": 1407,
+        "start": 46.8,
+        "end": 46.9
+      },
+      {
+        "text": "submental",
+        "startFrame": 1407,
+        "endFrame": 1417,
+        "start": 46.9,
+        "end": 47.24
+      },
+      {
+        "text": "contour",
+        "startFrame": 1417,
+        "endFrame": 1430,
+        "start": 47.24,
+        "end": 47.66
+      },
+      {
+        "text": "and",
+        "startFrame": 1430,
+        "endFrame": 1438,
+        "start": 47.66,
+        "end": 47.92
+      },
+      {
+        "text": "exposes",
+        "startFrame": 1438,
+        "endFrame": 1453,
+        "start": 47.92,
+        "end": 48.42
+      }
+    ]
+  },
+  {
+    "startFrame": 1453,
+    "endFrame": 1525,
+    "text": "that legendary square cleft chin jawline,",
+    "words": [
+      {
+        "text": "that",
+        "startFrame": 1453,
+        "endFrame": 1460,
+        "start": 48.42,
+        "end": 48.68
+      },
+      {
+        "text": "legendary",
+        "startFrame": 1460,
+        "endFrame": 1472,
+        "start": 48.68,
+        "end": 49.06
+      },
+      {
+        "text": "square",
+        "startFrame": 1472,
+        "endFrame": 1486,
+        "start": 49.06,
+        "end": 49.54
+      },
+      {
+        "text": "cleft",
+        "startFrame": 1486,
+        "endFrame": 1498,
+        "start": 49.54,
+        "end": 49.92
+      },
+      {
+        "text": "chin",
+        "startFrame": 1498,
+        "endFrame": 1504,
+        "start": 49.92,
+        "end": 50.12
+      },
+      {
+        "text": "jawline,",
+        "startFrame": 1504,
+        "endFrame": 1519,
+        "start": 50.12,
+        "end": 50.64
+      }
+    ]
+  },
+  {
+    "startFrame": 1533,
+    "endFrame": 1636,
+    "text": "double chin completely eliminated, no more weak desk slouch",
+    "words": [
+      {
+        "text": "double",
+        "startFrame": 1533,
+        "endFrame": 1539,
+        "start": 51.1,
+        "end": 51.3
+      },
+      {
+        "text": "chin",
+        "startFrame": 1539,
+        "endFrame": 1549,
+        "start": 51.3,
+        "end": 51.64
+      },
+      {
+        "text": "completely",
+        "startFrame": 1549,
+        "endFrame": 1564,
+        "start": 51.64,
+        "end": 52.12
+      },
+      {
+        "text": "eliminated,",
+        "startFrame": 1564,
+        "endFrame": 1581,
+        "start": 52.12,
+        "end": 52.7
+      },
+      {
+        "text": "no",
+        "startFrame": 1595,
+        "endFrame": 1598,
+        "start": 53.16,
+        "end": 53.28
+      },
+      {
+        "text": "more",
+        "startFrame": 1598,
+        "endFrame": 1604,
+        "start": 53.28,
+        "end": 53.46
+      },
+      {
+        "text": "weak",
+        "startFrame": 1604,
+        "endFrame": 1612,
+        "start": 53.46,
+        "end": 53.72
+      },
+      {
+        "text": "desk",
+        "startFrame": 1612,
+        "endFrame": 1619,
+        "start": 53.72,
+        "end": 53.98
+      },
+      {
+        "text": "slouch",
+        "startFrame": 1619,
+        "endFrame": 1630,
+        "start": 53.98,
+        "end": 54.34
+      }
+    ]
+  },
+  {
+    "startFrame": 1630,
+    "endFrame": 1648,
+    "text": "silhouette.",
+    "words": [
+      {
+        "text": "silhouette.",
+        "startFrame": 1630,
+        "endFrame": 1642,
+        "start": 54.34,
+        "end": 54.74
+      }
+    ]
+  },
+  {
+    "startFrame": 1657,
+    "endFrame": 1712,
+    "text": "Now he's locked in at a 6 in B",
+    "words": [
+      {
+        "text": "Now",
+        "startFrame": 1657,
+        "endFrame": 1665,
+        "start": 55.24,
+        "end": 55.5
+      },
+      {
+        "text": "he's",
+        "startFrame": 1665,
+        "endFrame": 1672,
+        "start": 55.5,
+        "end": 55.74
+      },
+      {
+        "text": "locked",
+        "startFrame": 1672,
+        "endFrame": 1679,
+        "start": 55.74,
+        "end": 55.96
+      },
+      {
+        "text": "in",
+        "startFrame": 1679,
+        "endFrame": 1684,
+        "start": 55.96,
+        "end": 56.14
+      },
+      {
+        "text": "at",
+        "startFrame": 1684,
+        "endFrame": 1687,
+        "start": 56.14,
+        "end": 56.22
+      },
+      {
+        "text": "a",
+        "startFrame": 1687,
+        "endFrame": 1689,
+        "start": 56.22,
+        "end": 56.3
+      },
+      {
+        "text": "6",
+        "startFrame": 1689,
+        "endFrame": 1696,
+        "start": 56.3,
+        "end": 56.52
+      },
+      {
+        "text": "in",
+        "startFrame": 1696,
+        "endFrame": 1702,
+        "start": 56.52,
+        "end": 56.72
+      },
+      {
+        "text": "B",
+        "startFrame": 1702,
+        "endFrame": 1706,
+        "start": 56.72,
+        "end": 56.88
+      }
+    ]
+  },
+  {
+    "startFrame": 1706,
+    "endFrame": 1718,
+    "text": "tier.",
+    "words": [
+      {
+        "text": "tier.",
+        "startFrame": 1706,
+        "endFrame": 1712,
+        "start": 56.88,
+        "end": 57.08
+      }
+    ]
+  },
+  {
+    "startFrame": 1736,
+    "endFrame": 1760,
+    "text": "Step 3.",
+    "words": [
+      {
+        "text": "Step",
+        "startFrame": 1736,
+        "endFrame": 1745,
+        "start": 57.86,
+        "end": 58.16
+      },
+      {
+        "text": "3.",
+        "startFrame": 1745,
+        "endFrame": 1754,
+        "start": 58.16,
+        "end": 58.46
+      }
+    ]
+  },
+  {
+    "startFrame": 1760,
+    "endFrame": 1784,
+    "text": "The eye area.",
+    "words": [
+      {
+        "text": "The",
+        "startFrame": 1760,
+        "endFrame": 1763,
+        "start": 58.68,
+        "end": 58.76
+      },
+      {
+        "text": "eye",
+        "startFrame": 1763,
+        "endFrame": 1769,
+        "start": 58.76,
+        "end": 58.96
+      },
+      {
+        "text": "area.",
+        "startFrame": 1769,
+        "endFrame": 1778,
+        "start": 58.96,
+        "end": 59.28
+      }
+    ]
+  },
+  {
+    "startFrame": 1791,
+    "endFrame": 1888,
+    "text": "Low straight horizontal brows, zero upper lid exposure and",
+    "words": [
+      {
+        "text": "Low",
+        "startFrame": 1791,
+        "endFrame": 1798,
+        "start": 59.7,
+        "end": 59.92
+      },
+      {
+        "text": "straight",
+        "startFrame": 1798,
+        "endFrame": 1806,
+        "start": 59.92,
+        "end": 60.2
+      },
+      {
+        "text": "horizontal",
+        "startFrame": 1806,
+        "endFrame": 1819,
+        "start": 60.2,
+        "end": 60.62
+      },
+      {
+        "text": "brows,",
+        "startFrame": 1819,
+        "endFrame": 1834,
+        "start": 60.62,
+        "end": 61.14
+      },
+      {
+        "text": "zero",
+        "startFrame": 1843,
+        "endFrame": 1847,
+        "start": 61.42,
+        "end": 61.58
+      },
+      {
+        "text": "upper",
+        "startFrame": 1847,
+        "endFrame": 1856,
+        "start": 61.58,
+        "end": 61.86
+      },
+      {
+        "text": "lid",
+        "startFrame": 1856,
+        "endFrame": 1861,
+        "start": 61.86,
+        "end": 62.04
+      },
+      {
+        "text": "exposure",
+        "startFrame": 1861,
+        "endFrame": 1871,
+        "start": 62.04,
+        "end": 62.38
+      },
+      {
+        "text": "and",
+        "startFrame": 1871,
+        "endFrame": 1882,
+        "start": 62.38,
+        "end": 62.72
+      }
+    ]
+  },
+  {
+    "startFrame": 1882,
+    "endFrame": 1967,
+    "text": "an intense positive canthal tilt with piercing steel blue",
+    "words": [
+      {
+        "text": "an",
+        "startFrame": 1882,
+        "endFrame": 1884,
+        "start": 62.72,
+        "end": 62.8
+      },
+      {
+        "text": "intense",
+        "startFrame": 1884,
+        "endFrame": 1893,
+        "start": 62.8,
+        "end": 63.1
+      },
+      {
+        "text": "positive",
+        "startFrame": 1893,
+        "endFrame": 1904,
+        "start": 63.1,
+        "end": 63.48
+      },
+      {
+        "text": "canthal",
+        "startFrame": 1904,
+        "endFrame": 1921,
+        "start": 63.48,
+        "end": 64.04
+      },
+      {
+        "text": "tilt",
+        "startFrame": 1921,
+        "endFrame": 1928,
+        "start": 64.04,
+        "end": 64.28
+      },
+      {
+        "text": "with",
+        "startFrame": 1928,
+        "endFrame": 1936,
+        "start": 64.28,
+        "end": 64.52
+      },
+      {
+        "text": "piercing",
+        "startFrame": 1936,
+        "endFrame": 1946,
+        "start": 64.52,
+        "end": 64.86
+      },
+      {
+        "text": "steel",
+        "startFrame": 1946,
+        "endFrame": 1955,
+        "start": 64.86,
+        "end": 65.18
+      },
+      {
+        "text": "blue",
+        "startFrame": 1955,
+        "endFrame": 1961,
+        "start": 65.18,
+        "end": 65.36
+      }
+    ]
+  },
+  {
+    "startFrame": 1961,
+    "endFrame": 1978,
+    "text": "eyes.",
+    "words": [
+      {
+        "text": "eyes.",
+        "startFrame": 1961,
+        "endFrame": 1972,
+        "start": 65.36,
+        "end": 65.74
+      }
+    ]
+  },
+  {
+    "startFrame": 1987,
+    "endFrame": 2069,
+    "text": "Those tired eyes are now piercing hooded hunter eyes,",
+    "words": [
+      {
+        "text": "Those",
+        "startFrame": 1987,
+        "endFrame": 1992,
+        "start": 66.24,
+        "end": 66.4
+      },
+      {
+        "text": "tired",
+        "startFrame": 1992,
+        "endFrame": 2002,
+        "start": 66.4,
+        "end": 66.72
+      },
+      {
+        "text": "eyes",
+        "startFrame": 2002,
+        "endFrame": 2012,
+        "start": 66.72,
+        "end": 67.06
+      },
+      {
+        "text": "are",
+        "startFrame": 2012,
+        "endFrame": 2017,
+        "start": 67.06,
+        "end": 67.24
+      },
+      {
+        "text": "now",
+        "startFrame": 2017,
+        "endFrame": 2022,
+        "start": 67.24,
+        "end": 67.4
+      },
+      {
+        "text": "piercing",
+        "startFrame": 2022,
+        "endFrame": 2032,
+        "start": 67.4,
+        "end": 67.72
+      },
+      {
+        "text": "hooded",
+        "startFrame": 2032,
+        "endFrame": 2043,
+        "start": 67.72,
+        "end": 68.1
+      },
+      {
+        "text": "hunter",
+        "startFrame": 2043,
+        "endFrame": 2049,
+        "start": 68.1,
+        "end": 68.3
+      },
+      {
+        "text": "eyes,",
+        "startFrame": 2049,
+        "endFrame": 2063,
+        "start": 68.3,
+        "end": 68.76
+      }
+    ]
+  },
+  {
+    "startFrame": 2073,
+    "endFrame": 2140,
+    "text": "hitting Henry Cavill's authentic handsome face.",
+    "words": [
+      {
+        "text": "hitting",
+        "startFrame": 2073,
+        "endFrame": 2078,
+        "start": 69.1,
+        "end": 69.26
+      },
+      {
+        "text": "Henry",
+        "startFrame": 2078,
+        "endFrame": 2087,
+        "start": 69.26,
+        "end": 69.56
+      },
+      {
+        "text": "Cavill's",
+        "startFrame": 2087,
+        "endFrame": 2101,
+        "start": 69.56,
+        "end": 70.04
+      },
+      {
+        "text": "authentic",
+        "startFrame": 2101,
+        "endFrame": 2113,
+        "start": 70.04,
+        "end": 70.44
+      },
+      {
+        "text": "handsome",
+        "startFrame": 2113,
+        "endFrame": 2123,
+        "start": 70.44,
+        "end": 70.78
+      },
+      {
+        "text": "face.",
+        "startFrame": 2123,
+        "endFrame": 2134,
+        "start": 70.78,
+        "end": 71.14
+      }
+    ]
+  },
+  {
+    "startFrame": 2151,
+    "endFrame": 2210,
+    "text": "That is an instant jump to an 8 in",
+    "words": [
+      {
+        "text": "That",
+        "startFrame": 2151,
+        "endFrame": 2157,
+        "start": 71.7,
+        "end": 71.9
+      },
+      {
+        "text": "is",
+        "startFrame": 2157,
+        "endFrame": 2162,
+        "start": 71.9,
+        "end": 72.06
+      },
+      {
+        "text": "an",
+        "startFrame": 2162,
+        "endFrame": 2165,
+        "start": 72.06,
+        "end": 72.16
+      },
+      {
+        "text": "instant",
+        "startFrame": 2165,
+        "endFrame": 2175,
+        "start": 72.16,
+        "end": 72.5
+      },
+      {
+        "text": "jump",
+        "startFrame": 2175,
+        "endFrame": 2185,
+        "start": 72.5,
+        "end": 72.82
+      },
+      {
+        "text": "to",
+        "startFrame": 2185,
+        "endFrame": 2191,
+        "start": 72.82,
+        "end": 73.02
+      },
+      {
+        "text": "an",
+        "startFrame": 2191,
+        "endFrame": 2194,
+        "start": 73.02,
+        "end": 73.12
+      },
+      {
+        "text": "8",
+        "startFrame": 2194,
+        "endFrame": 2200,
+        "start": 73.12,
+        "end": 73.32
+      },
+      {
+        "text": "in",
+        "startFrame": 2200,
+        "endFrame": 2204,
+        "start": 73.32,
+        "end": 73.48
+      }
+    ]
+  },
+  {
+    "startFrame": 2204,
+    "endFrame": 2220,
+    "text": "A tier.",
+    "words": [
+      {
+        "text": "A",
+        "startFrame": 2204,
+        "endFrame": 2210,
+        "start": 73.48,
+        "end": 73.66
+      },
+      {
+        "text": "tier.",
+        "startFrame": 2210,
+        "endFrame": 2214,
+        "start": 73.66,
+        "end": 73.8
+      }
+    ]
+  },
+  {
+    "startFrame": 2235,
+    "endFrame": 2287,
+    "text": "Finally the aesthetic synergy.",
+    "words": [
+      {
+        "text": "Finally",
+        "startFrame": 2235,
+        "endFrame": 2252,
+        "start": 74.5,
+        "end": 75.06
+      },
+      {
+        "text": "the",
+        "startFrame": 2252,
+        "endFrame": 2258,
+        "start": 75.06,
+        "end": 75.28
+      },
+      {
+        "text": "aesthetic",
+        "startFrame": 2258,
+        "endFrame": 2270,
+        "start": 75.28,
+        "end": 75.66
+      },
+      {
+        "text": "synergy.",
+        "startFrame": 2270,
+        "endFrame": 2281,
+        "start": 75.66,
+        "end": 76.02
+      }
+    ]
+  },
+  {
+    "startFrame": 2299,
+    "endFrame": 2376,
+    "text": "The iconic high volume textured Superman curl,",
+    "words": [
+      {
+        "text": "The",
+        "startFrame": 2299,
+        "endFrame": 2302,
+        "start": 76.62,
+        "end": 76.72
+      },
+      {
+        "text": "iconic",
+        "startFrame": 2302,
+        "endFrame": 2308,
+        "start": 76.72,
+        "end": 76.94
+      },
+      {
+        "text": "high",
+        "startFrame": 2308,
+        "endFrame": 2317,
+        "start": 76.94,
+        "end": 77.22
+      },
+      {
+        "text": "volume",
+        "startFrame": 2317,
+        "endFrame": 2326,
+        "start": 77.22,
+        "end": 77.54
+      },
+      {
+        "text": "textured",
+        "startFrame": 2326,
+        "endFrame": 2342,
+        "start": 77.54,
+        "end": 78.06
+      },
+      {
+        "text": "Superman",
+        "startFrame": 2342,
+        "endFrame": 2356,
+        "start": 78.06,
+        "end": 78.52
+      },
+      {
+        "text": "curl,",
+        "startFrame": 2356,
+        "endFrame": 2370,
+        "start": 78.52,
+        "end": 79.0
+      }
+    ]
+  },
+  {
+    "startFrame": 2381,
+    "endFrame": 2472,
+    "text": "deep hollow cheekbone shadows and supreme Greek god symmetry,",
+    "words": [
+      {
+        "text": "deep",
+        "startFrame": 2381,
+        "endFrame": 2385,
+        "start": 79.36,
+        "end": 79.5
+      },
+      {
+        "text": "hollow",
+        "startFrame": 2385,
+        "endFrame": 2393,
+        "start": 79.5,
+        "end": 79.78
+      },
+      {
+        "text": "cheekbone",
+        "startFrame": 2393,
+        "endFrame": 2409,
+        "start": 79.78,
+        "end": 80.3
+      },
+      {
+        "text": "shadows",
+        "startFrame": 2409,
+        "endFrame": 2420,
+        "start": 80.3,
+        "end": 80.68
+      },
+      {
+        "text": "and",
+        "startFrame": 2420,
+        "endFrame": 2429,
+        "start": 80.68,
+        "end": 80.96
+      },
+      {
+        "text": "supreme",
+        "startFrame": 2429,
+        "endFrame": 2438,
+        "start": 80.96,
+        "end": 81.26
+      },
+      {
+        "text": "Greek",
+        "startFrame": 2438,
+        "endFrame": 2448,
+        "start": 81.26,
+        "end": 81.6
+      },
+      {
+        "text": "god",
+        "startFrame": 2448,
+        "endFrame": 2456,
+        "start": 81.6,
+        "end": 81.86
+      },
+      {
+        "text": "symmetry,",
+        "startFrame": 2456,
+        "endFrame": 2466,
+        "start": 81.86,
+        "end": 82.2
+      }
+    ]
+  },
+  {
+    "startFrame": 2482,
+    "endFrame": 2541,
+    "text": "certified Kryptonian mager status.",
+    "words": [
+      {
+        "text": "certified",
+        "startFrame": 2482,
+        "endFrame": 2490,
+        "start": 82.72,
+        "end": 83.0
+      },
+      {
+        "text": "Kryptonian",
+        "startFrame": 2490,
+        "endFrame": 2513,
+        "start": 83.0,
+        "end": 83.76
+      },
+      {
+        "text": "mager",
+        "startFrame": 2513,
+        "endFrame": 2524,
+        "start": 83.76,
+        "end": 84.12
+      },
+      {
+        "text": "status.",
+        "startFrame": 2524,
+        "endFrame": 2535,
+        "start": 84.12,
+        "end": 84.5
+      }
+    ]
+  },
+  {
+    "startFrame": 2551,
+    "endFrame": 2608,
+    "text": "He is an undisputed 10 in S tier.",
+    "words": [
+      {
+        "text": "He",
+        "startFrame": 2551,
+        "endFrame": 2555,
+        "start": 85.02,
+        "end": 85.16
+      },
+      {
+        "text": "is",
+        "startFrame": 2555,
+        "endFrame": 2558,
+        "start": 85.16,
+        "end": 85.28
+      },
+      {
+        "text": "an",
+        "startFrame": 2558,
+        "endFrame": 2562,
+        "start": 85.28,
+        "end": 85.4
+      },
+      {
+        "text": "undisputed",
+        "startFrame": 2562,
+        "endFrame": 2578,
+        "start": 85.4,
+        "end": 85.94
+      },
+      {
+        "text": "10",
+        "startFrame": 2578,
+        "endFrame": 2587,
+        "start": 85.94,
+        "end": 86.22
+      },
+      {
+        "text": "in",
+        "startFrame": 2587,
+        "endFrame": 2592,
+        "start": 86.22,
+        "end": 86.4
+      },
+      {
+        "text": "S",
+        "startFrame": 2592,
+        "endFrame": 2597,
+        "start": 86.4,
+        "end": 86.58
+      },
+      {
+        "text": "tier.",
+        "startFrame": 2597,
+        "endFrame": 2602,
+        "start": 86.58,
+        "end": 86.74
+      }
+    ]
+  },
+  {
+    "startFrame": 2623,
+    "endFrame": 2679,
+    "text": "From a 2 in D tier to a perfect",
+    "words": [
+      {
+        "text": "From",
+        "startFrame": 2623,
+        "endFrame": 2635,
+        "start": 87.42,
+        "end": 87.82
+      },
+      {
+        "text": "a",
+        "startFrame": 2635,
+        "endFrame": 2638,
+        "start": 87.82,
+        "end": 87.94
+      },
+      {
+        "text": "2",
+        "startFrame": 2638,
+        "endFrame": 2645,
+        "start": 87.94,
+        "end": 88.16
+      },
+      {
+        "text": "in",
+        "startFrame": 2645,
+        "endFrame": 2649,
+        "start": 88.16,
+        "end": 88.3
+      },
+      {
+        "text": "D",
+        "startFrame": 2649,
+        "endFrame": 2654,
+        "start": 88.3,
+        "end": 88.48
+      },
+      {
+        "text": "tier",
+        "startFrame": 2654,
+        "endFrame": 2659,
+        "start": 88.48,
+        "end": 88.64
+      },
+      {
+        "text": "to",
+        "startFrame": 2659,
+        "endFrame": 2664,
+        "start": 88.64,
+        "end": 88.8
+      },
+      {
+        "text": "a",
+        "startFrame": 2664,
+        "endFrame": 2668,
+        "start": 88.8,
+        "end": 88.92
+      },
+      {
+        "text": "perfect",
+        "startFrame": 2668,
+        "endFrame": 2673,
+        "start": 88.92,
+        "end": 89.1
+      }
+    ]
+  },
+  {
+    "startFrame": 2673,
+    "endFrame": 2747,
+    "text": "10 in S tier, proof that you're never cooked",
+    "words": [
+      {
+        "text": "10",
+        "startFrame": 2673,
+        "endFrame": 2683,
+        "start": 89.1,
+        "end": 89.44
+      },
+      {
+        "text": "in",
+        "startFrame": 2683,
+        "endFrame": 2688,
+        "start": 89.44,
+        "end": 89.6
+      },
+      {
+        "text": "S",
+        "startFrame": 2688,
+        "endFrame": 2693,
+        "start": 89.6,
+        "end": 89.78
+      },
+      {
+        "text": "tier,",
+        "startFrame": 2693,
+        "endFrame": 2699,
+        "start": 89.78,
+        "end": 89.96
+      },
+      {
+        "text": "proof",
+        "startFrame": 2710,
+        "endFrame": 2716,
+        "start": 90.34,
+        "end": 90.52
+      },
+      {
+        "text": "that",
+        "startFrame": 2716,
+        "endFrame": 2722,
+        "start": 90.52,
+        "end": 90.72
+      },
+      {
+        "text": "you're",
+        "startFrame": 2722,
+        "endFrame": 2726,
+        "start": 90.72,
+        "end": 90.86
+      },
+      {
+        "text": "never",
+        "startFrame": 2726,
+        "endFrame": 2730,
+        "start": 90.86,
+        "end": 91.0
+      },
+      {
+        "text": "cooked",
+        "startFrame": 2730,
+        "endFrame": 2741,
+        "start": 91.0,
+        "end": 91.36
+      }
+    ]
+  },
+  {
+    "startFrame": 2741,
+    "endFrame": 2785,
+    "text": "you just need to look smacks.",
+    "words": [
+      {
+        "text": "you",
+        "startFrame": 2741,
+        "endFrame": 2747,
+        "start": 91.36,
+        "end": 91.56
+      },
+      {
+        "text": "just",
+        "startFrame": 2747,
+        "endFrame": 2752,
+        "start": 91.56,
+        "end": 91.74
+      },
+      {
+        "text": "need",
+        "startFrame": 2752,
+        "endFrame": 2757,
+        "start": 91.74,
+        "end": 91.9
+      },
+      {
+        "text": "to",
+        "startFrame": 2757,
+        "endFrame": 2762,
+        "start": 91.9,
+        "end": 92.08
+      },
+      {
+        "text": "look",
+        "startFrame": 2762,
+        "endFrame": 2767,
+        "start": 92.08,
+        "end": 92.22
+      },
+      {
+        "text": "smacks.",
+        "startFrame": 2767,
+        "endFrame": 2779,
+        "start": 92.22,
+        "end": 92.62
+      }
+    ]
+  },
+  {
+    "startFrame": 2798,
+    "endFrame": 2888,
+    "text": "Comment potential AI below to scan your facial rating",
+    "words": [
+      {
+        "text": "Comment",
+        "startFrame": 2798,
+        "endFrame": 2810,
+        "start": 93.28,
+        "end": 93.68
+      },
+      {
+        "text": "potential",
+        "startFrame": 2810,
+        "endFrame": 2821,
+        "start": 93.68,
+        "end": 94.04
+      },
+      {
+        "text": "AI",
+        "startFrame": 2821,
+        "endFrame": 2832,
+        "start": 94.04,
+        "end": 94.4
+      },
+      {
+        "text": "below",
+        "startFrame": 2832,
+        "endFrame": 2845,
+        "start": 94.4,
+        "end": 94.82
+      },
+      {
+        "text": "to",
+        "startFrame": 2845,
+        "endFrame": 2851,
+        "start": 94.82,
+        "end": 95.02
+      },
+      {
+        "text": "scan",
+        "startFrame": 2851,
+        "endFrame": 2857,
+        "start": 95.02,
+        "end": 95.24
+      },
+      {
+        "text": "your",
+        "startFrame": 2857,
+        "endFrame": 2862,
+        "start": 95.24,
+        "end": 95.4
+      },
+      {
+        "text": "facial",
+        "startFrame": 2862,
+        "endFrame": 2869,
+        "start": 95.4,
+        "end": 95.64
+      },
+      {
+        "text": "rating",
+        "startFrame": 2869,
+        "endFrame": 2882,
+        "start": 95.64,
+        "end": 96.06
+      }
+    ]
+  },
+  {
+    "startFrame": 2882,
+    "endFrame": 2953,
+    "text": "and see how high your features can score.",
+    "words": [
+      {
+        "text": "and",
+        "startFrame": 2882,
+        "endFrame": 2898,
+        "start": 96.06,
+        "end": 96.6
+      },
+      {
+        "text": "see",
+        "startFrame": 2898,
+        "endFrame": 2903,
+        "start": 96.6,
+        "end": 96.76
+      },
+      {
+        "text": "how",
+        "startFrame": 2903,
+        "endFrame": 2908,
+        "start": 96.76,
+        "end": 96.94
+      },
+      {
+        "text": "high",
+        "startFrame": 2908,
+        "endFrame": 2914,
+        "start": 96.94,
+        "end": 97.14
+      },
+      {
+        "text": "your",
+        "startFrame": 2914,
+        "endFrame": 2918,
+        "start": 97.14,
+        "end": 97.28
+      },
+      {
+        "text": "features",
+        "startFrame": 2918,
+        "endFrame": 2927,
+        "start": 97.28,
+        "end": 97.58
+      },
+      {
+        "text": "can",
+        "startFrame": 2927,
+        "endFrame": 2935,
+        "start": 97.58,
+        "end": 97.84
+      },
+      {
+        "text": "score.",
+        "startFrame": 2935,
+        "endFrame": 2947,
+        "start": 97.84,
+        "end": 98.22
+      }
+    ]
+  }
+]

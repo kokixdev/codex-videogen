@@ -1,0 +1,487 @@
+[
+  {
+    "text": "Before",
+    "start": 0.0,
+    "end": 0.26
+  },
+  {
+    "text": "you",
+    "start": 0.26,
+    "end": 0.52
+  },
+  {
+    "text": "grab",
+    "start": 0.52,
+    "end": 0.78
+  },
+  {
+    "text": "heavier",
+    "start": 0.78,
+    "end": 1.22
+  },
+  {
+    "text": "dumbbells,",
+    "start": 1.22,
+    "end": 1.86
+  },
+  {
+    "text": "try",
+    "start": 2.0,
+    "end": 2.3
+  },
+  {
+    "text": "controlling",
+    "start": 2.3,
+    "end": 2.94
+  },
+  {
+    "text": "the",
+    "start": 2.94,
+    "end": 3.18
+  },
+  {
+    "text": "way",
+    "start": 3.18,
+    "end": 3.36
+  },
+  {
+    "text": "down.",
+    "start": 3.36,
+    "end": 3.72
+  },
+  {
+    "text": "One,",
+    "start": 4.44,
+    "end": 4.7
+  },
+  {
+    "text": "standing",
+    "start": 5.18,
+    "end": 5.66
+  },
+  {
+    "text": "dumbbell",
+    "start": 5.66,
+    "end": 6.1
+  },
+  {
+    "text": "curl.",
+    "start": 6.1,
+    "end": 6.46
+  },
+  {
+    "text": "Keep",
+    "start": 7.12,
+    "end": 7.3
+  },
+  {
+    "text": "your",
+    "start": 7.3,
+    "end": 7.5
+  },
+  {
+    "text": "upper",
+    "start": 7.5,
+    "end": 7.74
+  },
+  {
+    "text": "arms",
+    "start": 7.74,
+    "end": 8.12
+  },
+  {
+    "text": "close",
+    "start": 8.12,
+    "end": 8.46
+  },
+  {
+    "text": "to",
+    "start": 8.46,
+    "end": 8.7
+  },
+  {
+    "text": "your",
+    "start": 8.7,
+    "end": 8.78
+  },
+  {
+    "text": "sides,",
+    "start": 8.78,
+    "end": 9.16
+  },
+  {
+    "text": "curl",
+    "start": 9.54,
+    "end": 9.78
+  },
+  {
+    "text": "up,",
+    "start": 9.78,
+    "end": 10.08
+  },
+  {
+    "text": "then",
+    "start": 10.48,
+    "end": 10.64
+  },
+  {
+    "text": "lower",
+    "start": 10.64,
+    "end": 11.0
+  },
+  {
+    "text": "slowly.",
+    "start": 11.0,
+    "end": 11.46
+  },
+  {
+    "text": "Three",
+    "start": 12.12,
+    "end": 12.3
+  },
+  {
+    "text": "sets",
+    "start": 12.3,
+    "end": 12.6
+  },
+  {
+    "text": "of",
+    "start": 12.6,
+    "end": 12.92
+  },
+  {
+    "text": "eight",
+    "start": 12.92,
+    "end": 13.14
+  },
+  {
+    "text": "to",
+    "start": 13.14,
+    "end": 13.32
+  },
+  {
+    "text": "12.",
+    "start": 13.32,
+    "end": 13.6
+  },
+  {
+    "text": "Two,",
+    "start": 14.32,
+    "end": 14.64
+  },
+  {
+    "text": "seated",
+    "start": 15.26,
+    "end": 15.42
+  },
+  {
+    "text": "dumbbell",
+    "start": 15.42,
+    "end": 15.86
+  },
+  {
+    "text": "curl.",
+    "start": 15.86,
+    "end": 16.24
+  },
+  {
+    "text": "Sit",
+    "start": 16.82,
+    "end": 17.08
+  },
+  {
+    "text": "tall,",
+    "start": 17.08,
+    "end": 17.42
+  },
+  {
+    "text": "keep",
+    "start": 17.8,
+    "end": 17.98
+  },
+  {
+    "text": "your",
+    "start": 17.98,
+    "end": 18.16
+  },
+  {
+    "text": "torso",
+    "start": 18.16,
+    "end": 18.38
+  },
+  {
+    "text": "steady,",
+    "start": 18.38,
+    "end": 18.82
+  },
+  {
+    "text": "and",
+    "start": 19.22,
+    "end": 19.42
+  },
+  {
+    "text": "lower",
+    "start": 19.42,
+    "end": 19.72
+  },
+  {
+    "text": "the",
+    "start": 19.72,
+    "end": 19.9
+  },
+  {
+    "text": "weights",
+    "start": 19.9,
+    "end": 20.16
+  },
+  {
+    "text": "with",
+    "start": 20.16,
+    "end": 20.38
+  },
+  {
+    "text": "control.",
+    "start": 20.38,
+    "end": 20.78
+  },
+  {
+    "text": "Three",
+    "start": 21.36,
+    "end": 21.62
+  },
+  {
+    "text": "sets",
+    "start": 21.62,
+    "end": 21.9
+  },
+  {
+    "text": "of",
+    "start": 21.9,
+    "end": 22.2
+  },
+  {
+    "text": "10",
+    "start": 22.2,
+    "end": 22.46
+  },
+  {
+    "text": "to",
+    "start": 22.46,
+    "end": 22.58
+  },
+  {
+    "text": "12.",
+    "start": 22.58,
+    "end": 22.9
+  },
+  {
+    "text": "Three,",
+    "start": 23.48,
+    "end": 23.82
+  },
+  {
+    "text": "concentration",
+    "start": 24.36,
+    "end": 24.78
+  },
+  {
+    "text": "curl.",
+    "start": 24.78,
+    "end": 25.36
+  },
+  {
+    "text": "Rest",
+    "start": 25.94,
+    "end": 26.16
+  },
+  {
+    "text": "your",
+    "start": 26.16,
+    "end": 26.36
+  },
+  {
+    "text": "upper",
+    "start": 26.36,
+    "end": 26.62
+  },
+  {
+    "text": "arm",
+    "start": 26.62,
+    "end": 27.0
+  },
+  {
+    "text": "against",
+    "start": 27.0,
+    "end": 27.28
+  },
+  {
+    "text": "your",
+    "start": 27.28,
+    "end": 27.52
+  },
+  {
+    "text": "inner",
+    "start": 27.52,
+    "end": 27.76
+  },
+  {
+    "text": "thigh.",
+    "start": 27.76,
+    "end": 28.12
+  },
+  {
+    "text": "Curl",
+    "start": 28.12,
+    "end": 28.84
+  },
+  {
+    "text": "toward",
+    "start": 28.84,
+    "end": 29.02
+  },
+  {
+    "text": "your",
+    "start": 29.02,
+    "end": 29.26
+  },
+  {
+    "text": "shoulder,",
+    "start": 29.26,
+    "end": 29.58
+  },
+  {
+    "text": "then",
+    "start": 29.9,
+    "end": 30.14
+  },
+  {
+    "text": "lower",
+    "start": 30.14,
+    "end": 30.5
+  },
+  {
+    "text": "slowly.",
+    "start": 30.5,
+    "end": 30.96
+  },
+  {
+    "text": "Two",
+    "start": 31.5,
+    "end": 31.72
+  },
+  {
+    "text": "sets",
+    "start": 31.72,
+    "end": 32.0
+  },
+  {
+    "text": "of",
+    "start": 32.0,
+    "end": 32.18
+  },
+  {
+    "text": "10",
+    "start": 32.18,
+    "end": 32.42
+  },
+  {
+    "text": "to",
+    "start": 32.42,
+    "end": 32.52
+  },
+  {
+    "text": "12",
+    "start": 32.52,
+    "end": 32.86
+  },
+  {
+    "text": "on",
+    "start": 32.86,
+    "end": 33.12
+  },
+  {
+    "text": "each",
+    "start": 33.12,
+    "end": 33.44
+  },
+  {
+    "text": "arm.",
+    "start": 33.44,
+    "end": 33.7
+  },
+  {
+    "text": "Save",
+    "start": 34.12,
+    "end": 34.36
+  },
+  {
+    "text": "this",
+    "start": 34.36,
+    "end": 34.62
+  },
+  {
+    "text": "for",
+    "start": 34.62,
+    "end": 34.82
+  },
+  {
+    "text": "your",
+    "start": 34.82,
+    "end": 34.9
+  },
+  {
+    "text": "next",
+    "start": 34.9,
+    "end": 35.12
+  },
+  {
+    "text": "arm",
+    "start": 35.12,
+    "end": 35.36
+  },
+  {
+    "text": "day.",
+    "start": 35.36,
+    "end": 35.58
+  },
+  {
+    "text": "Comment",
+    "start": 35.92,
+    "end": 36.24
+  },
+  {
+    "text": "muscle",
+    "start": 36.24,
+    "end": 36.72
+  },
+  {
+    "text": "max",
+    "start": 36.72,
+    "end": 37.0
+  },
+  {
+    "text": "if",
+    "start": 37.0,
+    "end": 37.34
+  },
+  {
+    "text": "you",
+    "start": 37.34,
+    "end": 37.44
+  },
+  {
+    "text": "want",
+    "start": 37.44,
+    "end": 37.6
+  },
+  {
+    "text": "the",
+    "start": 37.6,
+    "end": 37.72
+  },
+  {
+    "text": "routine.",
+    "start": 37.72,
+    "end": 38.0
+  }
+]

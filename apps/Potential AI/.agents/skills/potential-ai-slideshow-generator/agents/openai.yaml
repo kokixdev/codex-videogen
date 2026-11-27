@@ -1,0 +1,4 @@
+interface:
+  display_name: "Potential AI Slide Show Generator"
+  short_description: "Create Potential AI carousels from reference slides."
+  default_prompt: "Recreate this inspiration as Potential AI slides."

@@ -1,0 +1,81 @@
+{
+  "title": "Potential AI Ranking Video Timing Schema Example",
+  "fps": 30,
+  "totalFrames": 1753,
+  "scenes": [
+    {
+      "id": "hook",
+      "subject": "curly-shag.png",
+      "startFrame": 0,
+      "endFrame": 149,
+      "activeTier": null
+    },
+    {
+      "id": "item_tier_d",
+      "subject": "skin-fade.png",
+      "prevSubject": "curly-shag.png",
+      "startFrame": 149,
+      "endFrame": 428,
+      "wipe": {
+        "start": 145,
+        "end": 163
+      },
+      "cardDrop": {
+        "tier": "D",
+        "start": 397,
+        "end": 415
+      },
+      "callouts": [
+        {
+          "text": "SIDES DOWN\nTO SKIN",
+          "target": {
+            "x": 740,
+            "y": 560
+          },
+          "label": {
+            "x": 660,
+            "y": 220
+          },
+          "start": 161,
+          "end": 391
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 1519,
+      "endFrame": 1596,
+      "glidingTierList": {
+        "startLeft": 48,
+        "endLeft": 270,
+        "startScale": 1.0,
+        "endScale": 1.35
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 1596,
+      "endFrame": 1753,
+      "ctaText": "Comment POTENTIAL AI",
+      "commentsCard": true
+    }
+  ],
+  "subtitles": [
+    {
+      "text": "A skin fade takes his sides down to skin,",
+      "startFrame": 155,
+      "endFrame": 240,
+      "words": [
+        { "word": "A", "start": 155, "end": 162 },
+        { "word": "skin", "start": 163, "end": 175 },
+        { "word": "fade", "start": 176, "end": 190 },
+        { "word": "takes", "start": 191, "end": 204 },
+        { "word": "his", "start": 205, "end": 214 },
+        { "word": "sides", "start": 215, "end": 228 },
+        { "word": "down", "start": 229, "end": 234 },
+        { "word": "to", "start": 235, "end": 237 },
+        { "word": "skin,", "start": 238, "end": 240 }
+      ]
+    }
+  ]
+}

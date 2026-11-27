@@ -1,0 +1,237 @@
+{
+  "audio": "megamind-ranking/audio.mp3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2884,
+  "durationSec": 96.13,
+  "scenes": [
+    {
+      "id": "hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 581,
+      "activeTier": "D",
+      "activeScore": "2.0",
+      "callouts": [
+        {
+          "text": "CRANIAL BULB BLOAT",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 30,
+          "end": 571
+        },
+        {
+          "text": "DOWNWARD PREY EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 60,
+          "end": 571
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 581,
+      "endFrame": 1042,
+      "activeTier": "C",
+      "activeScore": "4.5",
+      "wipe": {
+        "start": 577,
+        "end": 599
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 626,
+        "end": 646
+      },
+      "callouts": [
+        {
+          "text": "SAPPHIRE GLASS SKIN",
+          "target": {
+            "x": 540,
+            "y": 890
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 606,
+          "end": 1032
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1042,
+      "endFrame": 1447,
+      "activeTier": "B",
+      "activeScore": "6.5",
+      "wipe": {
+        "start": 1038,
+        "end": 1060
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1087,
+        "end": 1107
+      },
+      "callouts": [
+        {
+          "text": "SHARP SQUARE JAW",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 1067,
+          "end": 1437
+        },
+        {
+          "text": "TAILORED GOATEE",
+          "target": {
+            "x": 540,
+            "y": 1200
+          },
+          "label": {
+            "x": 780,
+            "y": 1160
+          },
+          "start": 1097,
+          "end": 1437
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1447,
+      "endFrame": 1956,
+      "activeTier": "A",
+      "activeScore": "8.0",
+      "wipe": {
+        "start": 1443,
+        "end": 1465
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1492,
+        "end": 1512
+      },
+      "callouts": [
+        {
+          "text": "MASTERMIND HUNTER",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 1472,
+          "end": 1946
+        },
+        {
+          "text": "POSITIVE CANTHAL",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 1502,
+          "end": 1946
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1956,
+      "endFrame": 2454,
+      "activeTier": "S",
+      "activeScore": "9.8",
+      "wipe": {
+        "start": 1952,
+        "end": 1974
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2001,
+        "end": 2021
+      },
+      "callouts": [
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 1981,
+          "end": 2444
+        },
+        {
+          "text": "COSMIC MOGGER",
+          "target": {
+            "x": 540,
+            "y": 880
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 2011,
+          "end": 2444
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 2454,
+      "endFrame": 2623,
+      "summaryBoard": {
+        "start": 2454,
+        "glideStart": 2456,
+        "glideEnd": 2484
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 2623,
+      "endFrame": 2884,
+      "outroCTA": {
+        "start": 2623,
+        "badgeBounce": 2628,
+        "commentStagger": 15
+      }
+    }
+  ]
+}

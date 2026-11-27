@@ -1,0 +1,237 @@
+{
+  "audio": "sonic-ranking/audio.mp3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2781,
+  "durationSec": 92.7,
+  "scenes": [
+    {
+      "id": "hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 595,
+      "activeTier": "D",
+      "activeScore": "2.0",
+      "callouts": [
+        {
+          "text": "CHILI-DOG SODIUM BLOAT",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 30,
+          "end": 585
+        },
+        {
+          "text": "WIDE PREY EYE FATIGUE",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 60,
+          "end": 585
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 595,
+      "endFrame": 1082,
+      "activeTier": "C",
+      "activeScore": "4.5",
+      "wipe": {
+        "start": 591,
+        "end": 613
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 640,
+        "end": 660
+      },
+      "callouts": [
+        {
+          "text": "ELECTRIC GLASS FUR",
+          "target": {
+            "x": 540,
+            "y": 890
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 620,
+          "end": 1072
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1082,
+      "endFrame": 1570,
+      "activeTier": "B",
+      "activeScore": "6.5",
+      "wipe": {
+        "start": 1078,
+        "end": 1100
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1127,
+        "end": 1147
+      },
+      "callouts": [
+        {
+          "text": "ATHLETIC RAZOR JAW",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 1107,
+          "end": 1560
+        },
+        {
+          "text": "TAUT MUZZLE TAPER",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 1137,
+          "end": 1560
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1570,
+      "endFrame": 1899,
+      "activeTier": "A",
+      "activeScore": "8.0",
+      "wipe": {
+        "start": 1566,
+        "end": 1588
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1615,
+        "end": 1635
+      },
+      "callouts": [
+        {
+          "text": "EMERALD HUNTER EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 1595,
+          "end": 1889
+        },
+        {
+          "text": "POSITIVE CANTHAL",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 1625,
+          "end": 1889
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1899,
+      "endFrame": 2348,
+      "activeTier": "S",
+      "activeScore": "9.8",
+      "wipe": {
+        "start": 1895,
+        "end": 1917
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 1944,
+        "end": 1964
+      },
+      "callouts": [
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 1924,
+          "end": 2338
+        },
+        {
+          "text": "HYPERSONIC SYMMETRY",
+          "target": {
+            "x": 540,
+            "y": 880
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 1954,
+          "end": 2338
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 2348,
+      "endFrame": 2520,
+      "summaryBoard": {
+        "start": 2348,
+        "glideStart": 2350,
+        "glideEnd": 2378
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 2520,
+      "endFrame": 2781,
+      "outroCTA": {
+        "start": 2520,
+        "badgeBounce": 2525,
+        "commentStagger": 15
+      }
+    }
+  ]
+}

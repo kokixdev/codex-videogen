@@ -1,0 +1,236 @@
+{
+    "fps":  30,
+    "totalFrames":  2589,
+    "audioDuration":  83.80533333333334,
+    "scenes":  [
+                   {
+                       "id":  "hook",
+                       "image":  "tier_d.png",
+                       "startFrame":  0,
+                       "endFrame":  575,
+                       "activeTier":  "D",
+                       "activeScore":  "2",
+                       "callouts":  [
+                                        {
+                                            "text":  "DINER BLOAT\nPUFFINESS",
+                                            "target":  {
+                                                           "x":  630,
+                                                           "y":  920
+                                                       },
+                                            "label":  {
+                                                          "x":  700,
+                                                          "y":  800
+                                                      },
+                                            "start":  45,
+                                            "end":  560
+                                        },
+                                        {
+                                            "text":  "DROOPING\nPREY EYES",
+                                            "target":  {
+                                                           "x":  470,
+                                                           "y":  620
+                                                       },
+                                            "label":  {
+                                                          "x":  700,
+                                                          "y":  500
+                                                      },
+                                            "start":  90,
+                                            "end":  560
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "item_tier_c",
+                       "image":  "tier_c.png",
+                       "prevImage":  "tier_d.png",
+                       "startFrame":  575,
+                       "endFrame":  1009,
+                       "activeTier":  "C",
+                       "activeScore":  "4",
+                       "wipe":  {
+                                    "start":  571,
+                                    "end":  593
+                                },
+                       "cardDrop":  {
+                                        "tier":  "C",
+                                        "start":  870,
+                                        "end":  890
+                                    },
+                       "callouts":  [
+                                        {
+                                            "text":  "COLD COMPRESSION\nGLASS SKIN",
+                                            "target":  {
+                                                           "x":  630,
+                                                           "y":  840
+                                                       },
+                                            "label":  {
+                                                          "x":  680,
+                                                          "y":  740
+                                                      },
+                                            "start":  600,
+                                            "end":  994
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "item_tier_b",
+                       "image":  "tier_b.png",
+                       "prevImage":  "tier_c.png",
+                       "startFrame":  1009,
+                       "endFrame":  1385,
+                       "activeTier":  "B",
+                       "activeScore":  "6",
+                       "wipe":  {
+                                    "start":  1005,
+                                    "end":  1027
+                                },
+                       "cardDrop":  {
+                                        "tier":  "B",
+                                        "start":  1279,
+                                        "end":  1299
+                                    },
+                       "callouts":  [
+                                        {
+                                            "text":  "FORWARD JAW\nGROWTH",
+                                            "target":  {
+                                                           "x":  540,
+                                                           "y":  960
+                                                       },
+                                            "label":  {
+                                                          "x":  680,
+                                                          "y":  900
+                                                      },
+                                            "start":  1034,
+                                            "end":  1370
+                                        },
+                                        {
+                                            "text":  "SHARP CHIN\nCLEFT",
+                                            "target":  {
+                                                           "x":  500,
+                                                           "y":  990
+                                                       },
+                                            "label":  {
+                                                          "x":  80,
+                                                          "y":  940
+                                                      },
+                                            "start":  1064,
+                                            "end":  1370
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "item_tier_a",
+                       "image":  "tier_a.png",
+                       "prevImage":  "tier_b.png",
+                       "startFrame":  1385,
+                       "endFrame":  1825,
+                       "activeTier":  "A",
+                       "activeScore":  "8",
+                       "wipe":  {
+                                    "start":  1381,
+                                    "end":  1403
+                                },
+                       "cardDrop":  {
+                                        "tier":  "A",
+                                        "start":  1715,
+                                        "end":  1735
+                                    },
+                       "callouts":  [
+                                        {
+                                            "text":  "SYNTHWAVE\nHUNTER EYES",
+                                            "target":  {
+                                                           "x":  550,
+                                                           "y":  560
+                                                       },
+                                            "label":  {
+                                                          "x":  700,
+                                                          "y":  400
+                                                      },
+                                            "start":  1410,
+                                            "end":  1810
+                                        },
+                                        {
+                                            "text":  "POSITIVE\nCANTHAL TILT",
+                                            "target":  {
+                                                           "x":  450,
+                                                           "y":  560
+                                                       },
+                                            "label":  {
+                                                          "x":  700,
+                                                          "y":  600
+                                                      },
+                                            "start":  1440,
+                                            "end":  1810
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "item_tier_s",
+                       "image":  "tier_s.png",
+                       "prevImage":  "tier_a.png",
+                       "startFrame":  1825,
+                       "endFrame":  2282,
+                       "activeTier":  "S",
+                       "activeScore":  "10",
+                       "wipe":  {
+                                    "start":  1821,
+                                    "end":  1843
+                                },
+                       "cardDrop":  {
+                                        "tier":  "S",
+                                        "start":  2167,
+                                        "end":  2187
+                                    },
+                       "callouts":  [
+                                        {
+                                            "text":  "LITERALLY ME\nMOGGER STATUS",
+                                            "target":  {
+                                                           "x":  500,
+                                                           "y":  380
+                                                       },
+                                            "label":  {
+                                                          "x":  700,
+                                                          "y":  360
+                                                      },
+                                            "start":  1850,
+                                            "end":  2267
+                                        },
+                                        {
+                                            "text":  "SCULPTED HOLLOW\nCHEEKBONES",
+                                            "target":  {
+                                                           "x":  640,
+                                                           "y":  760
+                                                       },
+                                            "label":  {
+                                                          "x":  700,
+                                                          "y":  720
+                                                      },
+                                            "start":  1880,
+                                            "end":  2267
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "summary",
+                       "startFrame":  2282,
+                       "endFrame":  2367,
+                       "summaryBoard":  {
+                                            "start":  2282,
+                                            "glideStart":  2284,
+                                            "glideEnd":  2312,
+                                            "shimmerStart":  2317,
+                                            "shimmerEnd":  2377
+                                        }
+                   },
+                   {
+                       "id":  "cta",
+                       "startFrame":  2367,
+                       "endFrame":  2589,
+                       "outroCTA":  {
+                                        "start":  2367,
+                                        "badgeBounce":  2372,
+                                        "commentStagger":  15
+                                    }
+                   }
+               ]
+}

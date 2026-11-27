@@ -1,0 +1,214 @@
+{
+  "fps": 30,
+  "totalFrames": 2300,
+  "durationSec": 76.68,
+  "audio": "bruce-banner-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 562,
+      "startFrame": 0,
+      "endFrame": 562,
+      "callouts": [
+        {
+          "text": "GAMMA FATIGUE",
+          "target": {
+            "x": 560,
+            "y": 620
+          },
+          "label": {
+            "x": 780,
+            "y": 600
+          },
+          "start": 30,
+          "end": 542
+        },
+        {
+          "text": "LAB BLOAT",
+          "target": {
+            "x": 620,
+            "y": 780
+          },
+          "label": {
+            "x": 780,
+            "y": 780
+          },
+          "start": 45,
+          "end": 542
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 562,
+      "end": 896,
+      "startFrame": 562,
+      "endFrame": 896,
+      "wipe": {
+        "start": 562,
+        "end": 590,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "HYDRATION RESET",
+          "target": {
+            "x": 620,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 680
+          },
+          "start": 587,
+          "end": 876
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 CHISELED JAW",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 896,
+      "end": 1277,
+      "startFrame": 896,
+      "endFrame": 1277,
+      "wipe": {
+        "start": 896,
+        "end": 924,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "SQUARE MANDIBLE",
+          "target": {
+            "x": 640,
+            "y": 800
+          },
+          "label": {
+            "x": 780,
+            "y": 800
+          },
+          "start": 921,
+          "end": 1257
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 HUNTER GAZE",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1277,
+      "end": 1681,
+      "startFrame": 1277,
+      "endFrame": 1681,
+      "wipe": {
+        "start": 1277,
+        "end": 1305,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "POSITIVE CANTHAL",
+          "target": {
+            "x": 560,
+            "y": 590
+          },
+          "label": {
+            "x": 780,
+            "y": 590
+          },
+          "start": 1302,
+          "end": 1661
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 GAMMA MOGGER",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 1681,
+      "end": 2009,
+      "startFrame": 1681,
+      "endFrame": 2009,
+      "wipe": {
+        "start": 1681,
+        "end": 1709,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 610,
+            "y": 700
+          },
+          "label": {
+            "x": 780,
+            "y": 700
+          },
+          "start": 1706,
+          "end": 1989
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "tier": "S",
+      "score": "10",
+      "label": "THE ASCENSION",
+      "image": "tier_s.png",
+      "start": 2009,
+      "end": 2160,
+      "startFrame": 2009,
+      "endFrame": 2160
+    },
+    {
+      "id": "outro_cta",
+      "tier": "S",
+      "score": "10",
+      "label": "POTENTIAL AI",
+      "image": "tier_s.png",
+      "start": 2160,
+      "end": 2300,
+      "startFrame": 2160,
+      "endFrame": 2300
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "audio": "mario-ranking/audio.mp3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2827,
+  "durationSec": 94.23,
+  "scenes": [
+    {
+      "id": "hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 562,
+      "activeTier": "D",
+      "activeScore": "2.0",
+      "callouts": [
+        {
+          "text": "PASTA SODIUM BLOAT",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 30,
+          "end": 552
+        },
+        {
+          "text": "WIDE PREY EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 60,
+          "end": 552
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 562,
+      "endFrame": 995,
+      "activeTier": "C",
+      "activeScore": "4.5",
+      "wipe": {
+        "start": 558,
+        "end": 580
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 607,
+        "end": 627
+      },
+      "callouts": [
+        {
+          "text": "MEDITERRANEAN GLASS",
+          "target": {
+            "x": 540,
+            "y": 890
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 587,
+          "end": 985
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 995,
+      "endFrame": 1396,
+      "activeTier": "B",
+      "activeScore": "6.5",
+      "wipe": {
+        "start": 991,
+        "end": 1013
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1040,
+        "end": 1060
+      },
+      "callouts": [
+        {
+          "text": "RENAISSANCE SQUARE JAW",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 1020,
+          "end": 1386
+        },
+        {
+          "text": "TAILORED MUSTACHE",
+          "target": {
+            "x": 540,
+            "y": 1200
+          },
+          "label": {
+            "x": 780,
+            "y": 1160
+          },
+          "start": 1050,
+          "end": 1386
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1396,
+      "endFrame": 1904,
+      "activeTier": "A",
+      "activeScore": "8.0",
+      "wipe": {
+        "start": 1392,
+        "end": 1414
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1441,
+        "end": 1461
+      },
+      "callouts": [
+        {
+          "text": "SAPPHIRE HUNTER EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 1421,
+          "end": 1894
+        },
+        {
+          "text": "POSITIVE CANTHAL",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 1451,
+          "end": 1894
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1904,
+      "endFrame": 2398,
+      "activeTier": "S",
+      "activeScore": "9.8",
+      "wipe": {
+        "start": 1900,
+        "end": 1922
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 1949,
+        "end": 1969
+      },
+      "callouts": [
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 1929,
+          "end": 2388
+        },
+        {
+          "text": "ITALIAN MOGGER",
+          "target": {
+            "x": 540,
+            "y": 880
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 1959,
+          "end": 2388
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 2398,
+      "endFrame": 2566,
+      "summaryBoard": {
+        "start": 2398,
+        "glideStart": 2400,
+        "glideEnd": 2428
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 2566,
+      "endFrame": 2827,
+      "outroCTA": {
+        "start": 2566,
+        "badgeBounce": 2571,
+        "commentStagger": 15
+      }
+    }
+  ]
+}

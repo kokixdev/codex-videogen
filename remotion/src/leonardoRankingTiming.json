@@ -1,0 +1,235 @@
+{
+  "fps": 30,
+  "totalFrames": 2516,
+  "scenes": [
+    {
+      "id": "hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 499,
+      "activeTier": "D",
+      "activeScore": "2.0",
+      "callouts": [
+        {
+          "text": "BLOATED\nMIDFACE",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 45,
+          "end": 484
+        },
+        {
+          "text": "TIRED PREY\nEYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 90,
+          "end": 484
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 499,
+      "endFrame": 882,
+      "activeTier": "C",
+      "activeScore": "4.5",
+      "wipe": {
+        "start": 495,
+        "end": 517
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 759,
+        "end": 779
+      },
+      "callouts": [
+        {
+          "text": "CLEAN SHAVED\nGLASS SKIN",
+          "target": {
+            "x": 540,
+            "y": 890
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 524,
+          "end": 867
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 882,
+      "endFrame": 1237,
+      "activeTier": "B",
+      "activeScore": "6.5",
+      "wipe": {
+        "start": 878,
+        "end": 900
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1137,
+        "end": 1157
+      },
+      "callouts": [
+        {
+          "text": "FORWARD GROWTH\nJAWLINE",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 907,
+          "end": 1222
+        },
+        {
+          "text": "CHISELED NECK\nCONTOUR",
+          "target": {
+            "x": 540,
+            "y": 1290
+          },
+          "label": {
+            "x": 780,
+            "y": 1240
+          },
+          "start": 937,
+          "end": 1222
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1237,
+      "endFrame": 1664,
+      "activeTier": "A",
+      "activeScore": "8.0",
+      "wipe": {
+        "start": 1233,
+        "end": 1255
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1557,
+        "end": 1577
+      },
+      "callouts": [
+        {
+          "text": "POSITIVE\nCANTHAL TILT",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 1262,
+          "end": 1649
+        },
+        {
+          "text": "HOODED HUNTER\nGAZE",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 1292,
+          "end": 1649
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1664,
+      "endFrame": 2111,
+      "activeTier": "S",
+      "activeScore": "9.8",
+      "wipe": {
+        "start": 1660,
+        "end": 1682
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 1999,
+        "end": 2019
+      },
+      "callouts": [
+        {
+          "text": "90S CURTAIN\nFLOW",
+          "target": {
+            "x": 520,
+            "y": 480
+          },
+          "label": {
+            "x": 780,
+            "y": 440
+          },
+          "start": 1689,
+          "end": 2096
+        },
+        {
+          "text": "HOLLOW CHEEK\nSHADOWS",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 940
+          },
+          "start": 1719,
+          "end": 2096
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 2111,
+      "endFrame": 2292,
+      "summaryBoard": {
+        "start": 2111,
+        "glideStart": 2113,
+        "glideEnd": 2141,
+        "shimmerStart": 2146,
+        "shimmerEnd": 2206
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 2292,
+      "endFrame": 2516,
+      "outroCTA": {
+        "start": 2292,
+        "badgeBounce": 2297,
+        "commentStagger": 15
+      }
+    }
+  ]
+}

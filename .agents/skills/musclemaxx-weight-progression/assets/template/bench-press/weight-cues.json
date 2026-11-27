@@ -1,0 +1,55 @@
+{
+  "fps": 30,
+  "sampleRate": 44100,
+  "cueSyncOffsetSeconds": 0.01199546485260771,
+  "events": [
+    {
+      "month": 2,
+      "weightKg": 45,
+      "approachFrame": 23,
+      "approachSourceSeconds": 0.761723,
+      "contactFrame": 31,
+      "contactSourceSeconds": 1.046871
+    },
+    {
+      "month": 3,
+      "weightKg": 50,
+      "approachFrame": 71,
+      "approachSourceSeconds": 2.367891,
+      "contactFrame": 80,
+      "contactSourceSeconds": 2.653832
+    },
+    {
+      "month": 4,
+      "weightKg": 55,
+      "approachFrame": 113,
+      "approachSourceSeconds": 3.769002,
+      "contactFrame": 122,
+      "contactSourceSeconds": 4.051995
+    },
+    {
+      "month": 5,
+      "weightKg": 60,
+      "approachFrame": 155,
+      "approachSourceSeconds": 5.167324,
+      "contactFrame": 163,
+      "contactSourceSeconds": 5.447959
+    },
+    {
+      "month": 6,
+      "weightKg": 65,
+      "approachFrame": 197,
+      "approachSourceSeconds": 6.567324,
+      "contactFrame": 206,
+      "contactSourceSeconds": 6.852404
+    },
+    {
+      "month": 7,
+      "weightKg": 70,
+      "approachFrame": 239,
+      "approachSourceSeconds": 7.970023,
+      "contactFrame": 247,
+      "contactSourceSeconds": 8.249637
+    }
+  ]
+}

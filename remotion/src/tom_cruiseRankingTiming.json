@@ -1,0 +1,265 @@
+{
+  "audio": "tom-cruise-ranking/audio.mp3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2422,
+  "durationSec": 80.74,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2.0",
+      "badge": "2.0",
+      "label": "2.0 UNTUNED",
+      "start": 0,
+      "end": 527,
+      "activeScore": "2.0",
+      "activeTier": "D",
+      "callouts": [
+        {
+          "text": "FACIAL BLOAT",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 30,
+          "end": 512
+        },
+        {
+          "text": "TIRED PREY EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 45,
+          "end": 512
+        }
+      ],
+      "startFrame": 0,
+      "endFrame": 527,
+      "image": "tier_d.png"
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4.5",
+      "badge": "4.5",
+      "label": "4.5 GLASS SKIN",
+      "start": 527,
+      "end": 917,
+      "activeScore": "4.5",
+      "activeTier": "C",
+      "wipe": {
+        "start": 527,
+        "end": 551
+      },
+      "callouts": [
+        {
+          "text": "DEBLOATED GLASS SKIN",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 545,
+          "end": 902
+        }
+      ],
+      "startFrame": 527,
+      "endFrame": 917,
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "cardDrop": {
+        "tier": "C",
+        "start": 548,
+        "end": 572
+      }
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6.5",
+      "badge": "6.5",
+      "label": "6.5 CHISELED JAW",
+      "start": 917,
+      "end": 1272,
+      "activeScore": "6.5",
+      "activeTier": "B",
+      "wipe": {
+        "start": 917,
+        "end": 941
+      },
+      "callouts": [
+        {
+          "text": "FORWARD JAW GROWTH",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 935,
+          "end": 1257
+        },
+        {
+          "text": "TAUT NECK CONTOUR",
+          "target": {
+            "x": 540,
+            "y": 1290
+          },
+          "label": {
+            "x": 780,
+            "y": 1240
+          },
+          "start": 941,
+          "end": 1257
+        }
+      ],
+      "startFrame": 917,
+      "endFrame": 1272,
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "cardDrop": {
+        "tier": "B",
+        "start": 938,
+        "end": 962
+      }
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8.0",
+      "badge": "8.0",
+      "label": "8.0 HUNTER EYES",
+      "start": 1272,
+      "end": 1659,
+      "activeScore": "8.0",
+      "activeTier": "A",
+      "wipe": {
+        "start": 1272,
+        "end": 1296
+      },
+      "callouts": [
+        {
+          "text": "POSITIVE CANTHAL TILT",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 1290,
+          "end": 1644
+        },
+        {
+          "text": "HOODED HUNTER GAZE",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 1296,
+          "end": 1644
+        }
+      ],
+      "startFrame": 1272,
+      "endFrame": 1659,
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "cardDrop": {
+        "tier": "A",
+        "start": 1293,
+        "end": 1317
+      }
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "9.8",
+      "badge": "9.8",
+      "label": "9.8 PEAK MOGGER",
+      "start": 1659,
+      "end": 2092,
+      "activeScore": "9.8",
+      "activeTier": "S",
+      "wipe": {
+        "start": 1659,
+        "end": 1683
+      },
+      "callouts": [
+        {
+          "text": "HAIR AESTHETIC FLOW",
+          "target": {
+            "x": 520,
+            "y": 480
+          },
+          "label": {
+            "x": 780,
+            "y": 440
+          },
+          "start": 1677,
+          "end": 2077
+        },
+        {
+          "text": "HOLLOW CHEEK SHADOWS",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 940
+          },
+          "start": 1683,
+          "end": 2077
+        }
+      ],
+      "startFrame": 1659,
+      "endFrame": 2092,
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "cardDrop": {
+        "tier": "S",
+        "start": 1680,
+        "end": 1704
+      }
+    },
+    {
+      "id": "summary",
+      "start": 2092,
+      "end": 2267,
+      "activeScore": "9.8",
+      "activeTier": "S",
+      "startFrame": 2092,
+      "endFrame": 2267
+    },
+    {
+      "id": "cta",
+      "start": 2267,
+      "end": 2422,
+      "activeScore": "9.8",
+      "activeTier": "S",
+      "startFrame": 2267,
+      "endFrame": 2422
+    }
+  ]
+}

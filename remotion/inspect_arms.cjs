@@ -1,0 +1,11 @@
+const fs = require('fs');
+const content = fs.readFileSync('C:/Users/myoun/Desktop/codex-videogen/remotion/src/glowup30days/CharacterMarlon.tsx', 'utf8');
+const startIdx = content.indexOf('<g id="arms-group"');
+const restArm = content.indexOf('id="right-arm-resting"');
+const endIdx = content.indexOf('</g>', content.indexOf('</g>', restArm) + 5);
+console.log('arms-group starts:', startIdx);
+console.log('arms-group ends:', endIdx);
+console.log('Length:', endIdx - startIdx);
+const sub = content.substring(startIdx, endIdx + 4);
+console.log('First 200 chars:\n', sub.substring(0, 200));
+console.log('Last 200 chars:\n', sub.substring(sub.length - 200));

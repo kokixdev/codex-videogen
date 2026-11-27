@@ -1,0 +1,249 @@
+{
+  "totalFrames": 2652,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 530,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "multiverse fatigue",
+          "target": {
+            "x": 540,
+            "y": 620
+          },
+          "label": {
+            "x": 220,
+            "y": 590
+          },
+          "start": 30,
+          "end": 530
+        },
+        {
+          "text": "heavy dark bags",
+          "target": {
+            "x": 510,
+            "y": 670
+          },
+          "label": {
+            "x": 820,
+            "y": 660
+          },
+          "start": 45,
+          "end": 530
+        },
+        {
+          "text": "temporal puffiness",
+          "target": {
+            "x": 540,
+            "y": 860
+          },
+          "label": {
+            "x": 240,
+            "y": 880
+          },
+          "start": 60,
+          "end": 530
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 530,
+      "endFrame": 1061,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 530,
+        "end": 550
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 1009,
+        "end": 1027
+      },
+      "callouts": [
+        {
+          "text": "ice debloating reset",
+          "target": {
+            "x": 540,
+            "y": 660
+          },
+          "label": {
+            "x": 220,
+            "y": 640
+          },
+          "start": 545,
+          "end": 1061
+        },
+        {
+          "text": "glass skin barrier",
+          "target": {
+            "x": 580,
+            "y": 700
+          },
+          "label": {
+            "x": 820,
+            "y": 720
+          },
+          "start": 565,
+          "end": 1061
+        }
+      ]
+    },
+    {
+      "id": "scene3_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1061,
+      "endFrame": 1591,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 1061,
+        "end": 1081
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1411,
+        "end": 1429
+      },
+      "callouts": [
+        {
+          "text": "sorcerer mandible",
+          "target": {
+            "x": 540,
+            "y": 860
+          },
+          "label": {
+            "x": 230,
+            "y": 870
+          },
+          "start": 1076,
+          "end": 1591
+        },
+        {
+          "text": "taut neck contour",
+          "target": {
+            "x": 540,
+            "y": 920
+          },
+          "label": {
+            "x": 830,
+            "y": 920
+          },
+          "start": 1096,
+          "end": 1591
+        }
+      ]
+    },
+    {
+      "id": "scene4_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1591,
+      "endFrame": 1954,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1591,
+        "end": 1611
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1894,
+        "end": 1912
+      },
+      "callouts": [
+        {
+          "text": "eye of agamotto gaze",
+          "target": {
+            "x": 520,
+            "y": 620
+          },
+          "label": {
+            "x": 220,
+            "y": 600
+          },
+          "start": 1606,
+          "end": 1954
+        },
+        {
+          "text": "positive canthal tilt",
+          "target": {
+            "x": 560,
+            "y": 620
+          },
+          "label": {
+            "x": 820,
+            "y": 630
+          },
+          "start": 1626,
+          "end": 1954
+        }
+      ]
+    },
+    {
+      "id": "scene5_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1954,
+      "endFrame": 2387,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1954,
+        "end": 1974
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2334,
+        "end": 2352
+      },
+      "callouts": [
+        {
+          "text": "hollow cheekbones",
+          "target": {
+            "x": 480,
+            "y": 740
+          },
+          "label": {
+            "x": 210,
+            "y": 740
+          },
+          "start": 1969,
+          "end": 2387
+        },
+        {
+          "text": "supreme symmetry",
+          "target": {
+            "x": 540,
+            "y": 600
+          },
+          "label": {
+            "x": 820,
+            "y": 600
+          },
+          "start": 1989,
+          "end": 2387
+        }
+      ]
+    },
+    {
+      "id": "scene6_summary",
+      "startFrame": 2387,
+      "endFrame": 2493
+    },
+    {
+      "id": "scene7_outro",
+      "startFrame": 2493,
+      "endFrame": 2652
+    }
+  ]
+}

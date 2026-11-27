@@ -1,0 +1,1518 @@
+{
+  "duration": 65.548,
+  "totalFrames": 1966,
+  "fps": 30,
+  "subtitles": [
+    {
+      "text": "Day twenty-eight. Ninety-eight percent of you voted for deodorant. The remaining two percent were clinically deceased from the fumes. Marlon gave his armpit a quick test sniff. His nervous system immediately initiated shutdown procedures. Even his single surviving pet fly looked dizzy. He dug under the sink and unearthed a relic from the Obama administration. An uncapped stick of Old Spice so dried out it qualifies as drywall. This isn't hygiene. It's geological excavation. He applied the chalk. The sensation was immediate",
+      "startFrame": 0,
+      "endFrame": 894,
+      "start": 0.0,
+      "end": 29.8
+    },
+    {
+      "text": "chemical hypothermia. The petrified timber hit his pores like dry ice on fresh mozzarella. The fly didn't make it. Rest in peace, soldier. Miracle of miracles. The biohazard has been neutralized. He doesn't smell like a GQ model, but he no longer violates international peace treaties. Glow-up, seven percent. And right on cue, Maya texts. A compliment wrapped in a hazard warning. God bless her. He showered. He's scented. But his face still looks like an unmapped wilderness. Tomorrow, do we pluck the unibrow, or TRIM the neckbeard?",
+      "startFrame": 894,
+      "endFrame": 1793,
+      "start": 29.8,
+      "end": 59.78
+    },
+    {
+      "text": "Comment one word below, pluck or TRIM. Top voted comment decides day 27.",
+      "startFrame": 1794,
+      "endFrame": 1960,
+      "start": 59.8,
+      "end": 65.34
+    }
+  ],
+  "words": [
+    {
+      "word": "Day",
+      "start": 0.0,
+      "end": 0.12,
+      "startFrame": 0,
+      "endFrame": 4,
+      "probability": 0.7319873571395874
+    },
+    {
+      "word": "twenty",
+      "start": 0.12,
+      "end": 0.38,
+      "startFrame": 4,
+      "endFrame": 11,
+      "probability": 0.01060152892023325
+    },
+    {
+      "word": "-eight.",
+      "start": 0.38,
+      "end": 0.76,
+      "startFrame": 11,
+      "endFrame": 23,
+      "probability": 0.7792404890060425
+    },
+    {
+      "word": "Ninety",
+      "start": 1.04,
+      "end": 1.42,
+      "startFrame": 31,
+      "endFrame": 43,
+      "probability": 0.8920396566390991
+    },
+    {
+      "word": "-eight",
+      "start": 1.42,
+      "end": 1.64,
+      "startFrame": 43,
+      "endFrame": 49,
+      "probability": 0.9198026657104492
+    },
+    {
+      "word": "percent",
+      "start": 1.64,
+      "end": 1.92,
+      "startFrame": 49,
+      "endFrame": 58,
+      "probability": 0.957797646522522
+    },
+    {
+      "word": "of",
+      "start": 1.92,
+      "end": 2.1,
+      "startFrame": 58,
+      "endFrame": 63,
+      "probability": 0.9817071557044983
+    },
+    {
+      "word": "you",
+      "start": 2.1,
+      "end": 2.18,
+      "startFrame": 63,
+      "endFrame": 65,
+      "probability": 0.9944403767585754
+    },
+    {
+      "word": "voted",
+      "start": 2.18,
+      "end": 2.38,
+      "startFrame": 65,
+      "endFrame": 71,
+      "probability": 0.9974690675735474
+    },
+    {
+      "word": "for",
+      "start": 2.38,
+      "end": 2.66,
+      "startFrame": 71,
+      "endFrame": 80,
+      "probability": 0.9979420304298401
+    },
+    {
+      "word": "deodorant.",
+      "start": 2.66,
+      "end": 3.28,
+      "startFrame": 80,
+      "endFrame": 98,
+      "probability": 0.9775973558425903
+    },
+    {
+      "word": "The",
+      "start": 3.6,
+      "end": 3.7,
+      "startFrame": 108,
+      "endFrame": 111,
+      "probability": 0.9949662089347839
+    },
+    {
+      "word": "remaining",
+      "start": 3.7,
+      "end": 3.9,
+      "startFrame": 111,
+      "endFrame": 117,
+      "probability": 0.9994288086891174
+    },
+    {
+      "word": "two",
+      "start": 3.9,
+      "end": 4.2,
+      "startFrame": 117,
+      "endFrame": 126,
+      "probability": 0.9504246115684509
+    },
+    {
+      "word": "percent",
+      "start": 4.2,
+      "end": 4.54,
+      "startFrame": 126,
+      "endFrame": 136,
+      "probability": 0.9937049746513367
+    },
+    {
+      "word": "were",
+      "start": 4.54,
+      "end": 4.7,
+      "startFrame": 136,
+      "endFrame": 141,
+      "probability": 0.9918171763420105
+    },
+    {
+      "word": "clinically",
+      "start": 4.7,
+      "end": 4.92,
+      "startFrame": 141,
+      "endFrame": 148,
+      "probability": 0.9985904097557068
+    },
+    {
+      "word": "deceased",
+      "start": 4.92,
+      "end": 5.38,
+      "startFrame": 148,
+      "endFrame": 161,
+      "probability": 0.9853866100311279
+    },
+    {
+      "word": "from",
+      "start": 5.38,
+      "end": 5.72,
+      "startFrame": 161,
+      "endFrame": 172,
+      "probability": 0.9936698079109192
+    },
+    {
+      "word": "the",
+      "start": 5.72,
+      "end": 5.84,
+      "startFrame": 172,
+      "endFrame": 175,
+      "probability": 0.9946238994598389
+    },
+    {
+      "word": "fumes.",
+      "start": 5.84,
+      "end": 6.04,
+      "startFrame": 175,
+      "endFrame": 181,
+      "probability": 0.995293915271759
+    },
+    {
+      "word": "Marlon",
+      "start": 6.82,
+      "end": 7.16,
+      "startFrame": 205,
+      "endFrame": 215,
+      "probability": 0.9179660975933075
+    },
+    {
+      "word": "gave",
+      "start": 7.16,
+      "end": 7.42,
+      "startFrame": 215,
+      "endFrame": 223,
+      "probability": 0.9961662292480469
+    },
+    {
+      "word": "his",
+      "start": 7.42,
+      "end": 7.6,
+      "startFrame": 223,
+      "endFrame": 228,
+      "probability": 0.996566891670227
+    },
+    {
+      "word": "armpit",
+      "start": 7.6,
+      "end": 7.98,
+      "startFrame": 228,
+      "endFrame": 239,
+      "probability": 0.9748491843541464
+    },
+    {
+      "word": "a",
+      "start": 7.98,
+      "end": 8.04,
+      "startFrame": 239,
+      "endFrame": 241,
+      "probability": 0.9949874877929688
+    },
+    {
+      "word": "quick",
+      "start": 8.04,
+      "end": 8.22,
+      "startFrame": 241,
+      "endFrame": 247,
+      "probability": 0.9834811091423035
+    },
+    {
+      "word": "test",
+      "start": 8.22,
+      "end": 8.44,
+      "startFrame": 247,
+      "endFrame": 253,
+      "probability": 0.8526514768600464
+    },
+    {
+      "word": "sniff.",
+      "start": 8.44,
+      "end": 8.76,
+      "startFrame": 253,
+      "endFrame": 263,
+      "probability": 0.9508081674575806
+    },
+    {
+      "word": "His",
+      "start": 9.36,
+      "end": 9.44,
+      "startFrame": 281,
+      "endFrame": 283,
+      "probability": 0.9942441582679749
+    },
+    {
+      "word": "nervous",
+      "start": 9.44,
+      "end": 9.66,
+      "startFrame": 283,
+      "endFrame": 290,
+      "probability": 0.9988747239112854
+    },
+    {
+      "word": "system",
+      "start": 9.66,
+      "end": 10.14,
+      "startFrame": 290,
+      "endFrame": 304,
+      "probability": 0.9989553689956665
+    },
+    {
+      "word": "immediately",
+      "start": 10.14,
+      "end": 10.46,
+      "startFrame": 304,
+      "endFrame": 314,
+      "probability": 0.9971621632575989
+    },
+    {
+      "word": "initiated",
+      "start": 10.46,
+      "end": 11.3,
+      "startFrame": 314,
+      "endFrame": 339,
+      "probability": 0.9985193610191345
+    },
+    {
+      "word": "shutdown",
+      "start": 11.3,
+      "end": 11.62,
+      "startFrame": 339,
+      "endFrame": 349,
+      "probability": 0.7470835447311401
+    },
+    {
+      "word": "procedures.",
+      "start": 11.62,
+      "end": 12.12,
+      "startFrame": 349,
+      "endFrame": 364,
+      "probability": 0.9988698363304138
+    },
+    {
+      "word": "Even",
+      "start": 12.96,
+      "end": 13.1,
+      "startFrame": 389,
+      "endFrame": 393,
+      "probability": 0.9957759976387024
+    },
+    {
+      "word": "his",
+      "start": 13.1,
+      "end": 13.26,
+      "startFrame": 393,
+      "endFrame": 398,
+      "probability": 0.9946222305297852
+    },
+    {
+      "word": "single",
+      "start": 13.26,
+      "end": 13.5,
+      "startFrame": 398,
+      "endFrame": 405,
+      "probability": 0.9987290501594543
+    },
+    {
+      "word": "surviving",
+      "start": 13.5,
+      "end": 14.04,
+      "startFrame": 405,
+      "endFrame": 421,
+      "probability": 0.9578282237052917
+    },
+    {
+      "word": "pet",
+      "start": 14.04,
+      "end": 14.36,
+      "startFrame": 421,
+      "endFrame": 431,
+      "probability": 0.9547646641731262
+    },
+    {
+      "word": "fly",
+      "start": 14.36,
+      "end": 14.64,
+      "startFrame": 431,
+      "endFrame": 439,
+      "probability": 0.9895109534263611
+    },
+    {
+      "word": "looked",
+      "start": 14.64,
+      "end": 14.96,
+      "startFrame": 439,
+      "endFrame": 449,
+      "probability": 0.9563031196594238
+    },
+    {
+      "word": "dizzy.",
+      "start": 14.96,
+      "end": 15.52,
+      "startFrame": 449,
+      "endFrame": 466,
+      "probability": 0.9964599311351776
+    },
+    {
+      "word": "He",
+      "start": 15.92,
+      "end": 15.98,
+      "startFrame": 478,
+      "endFrame": 479,
+      "probability": 0.992852509021759
+    },
+    {
+      "word": "dug",
+      "start": 15.98,
+      "end": 16.12,
+      "startFrame": 479,
+      "endFrame": 484,
+      "probability": 0.9978677034378052
+    },
+    {
+      "word": "under",
+      "start": 16.12,
+      "end": 16.3,
+      "startFrame": 484,
+      "endFrame": 489,
+      "probability": 0.9432811737060547
+    },
+    {
+      "word": "the",
+      "start": 16.3,
+      "end": 16.44,
+      "startFrame": 489,
+      "endFrame": 493,
+      "probability": 0.9951974749565125
+    },
+    {
+      "word": "sink",
+      "start": 16.44,
+      "end": 16.64,
+      "startFrame": 493,
+      "endFrame": 499,
+      "probability": 0.9983811378479004
+    },
+    {
+      "word": "and",
+      "start": 16.64,
+      "end": 16.84,
+      "startFrame": 499,
+      "endFrame": 505,
+      "probability": 0.8787944316864014
+    },
+    {
+      "word": "unearthed",
+      "start": 16.84,
+      "end": 17.08,
+      "startFrame": 505,
+      "endFrame": 512,
+      "probability": 0.9239148497581482
+    },
+    {
+      "word": "a",
+      "start": 17.08,
+      "end": 17.28,
+      "startFrame": 512,
+      "endFrame": 518,
+      "probability": 0.6673881411552429
+    },
+    {
+      "word": "relic",
+      "start": 17.28,
+      "end": 17.52,
+      "startFrame": 518,
+      "endFrame": 526,
+      "probability": 0.9967194199562073
+    },
+    {
+      "word": "from",
+      "start": 17.52,
+      "end": 17.76,
+      "startFrame": 526,
+      "endFrame": 533,
+      "probability": 0.9970700740814209
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.9,
+      "startFrame": 533,
+      "endFrame": 537,
+      "probability": 0.9963836669921875
+    },
+    {
+      "word": "Obama",
+      "start": 17.9,
+      "end": 18.2,
+      "startFrame": 537,
+      "endFrame": 546,
+      "probability": 0.9933943152427673
+    },
+    {
+      "word": "administration.",
+      "start": 18.2,
+      "end": 18.82,
+      "startFrame": 546,
+      "endFrame": 565,
+      "probability": 0.8779886960983276
+    },
+    {
+      "word": "An",
+      "start": 19.62,
+      "end": 19.7,
+      "startFrame": 589,
+      "endFrame": 591,
+      "probability": 0.9843636155128479
+    },
+    {
+      "word": "uncapped",
+      "start": 19.7,
+      "end": 20.04,
+      "startFrame": 591,
+      "endFrame": 601,
+      "probability": 0.9818797409534454
+    },
+    {
+      "word": "stick",
+      "start": 20.04,
+      "end": 20.36,
+      "startFrame": 601,
+      "endFrame": 611,
+      "probability": 0.9890929460525513
+    },
+    {
+      "word": "of",
+      "start": 20.36,
+      "end": 20.5,
+      "startFrame": 611,
+      "endFrame": 615,
+      "probability": 0.9980003237724304
+    },
+    {
+      "word": "Old",
+      "start": 20.5,
+      "end": 20.66,
+      "startFrame": 615,
+      "endFrame": 620,
+      "probability": 0.0029875473119318485
+    },
+    {
+      "word": "Spice",
+      "start": 20.66,
+      "end": 20.98,
+      "startFrame": 620,
+      "endFrame": 629,
+      "probability": 0.9671845436096191
+    },
+    {
+      "word": "so",
+      "start": 20.98,
+      "end": 21.44,
+      "startFrame": 629,
+      "endFrame": 643,
+      "probability": 0.7336812615394592
+    },
+    {
+      "word": "dried",
+      "start": 21.44,
+      "end": 21.66,
+      "startFrame": 643,
+      "endFrame": 650,
+      "probability": 0.9882849454879761
+    },
+    {
+      "word": "out",
+      "start": 21.66,
+      "end": 22.02,
+      "startFrame": 650,
+      "endFrame": 661,
+      "probability": 0.9869703054428101
+    },
+    {
+      "word": "it",
+      "start": 22.02,
+      "end": 22.12,
+      "startFrame": 661,
+      "endFrame": 664,
+      "probability": 0.9216090440750122
+    },
+    {
+      "word": "qualifies",
+      "start": 22.12,
+      "end": 22.34,
+      "startFrame": 664,
+      "endFrame": 670,
+      "probability": 0.9924730062484741
+    },
+    {
+      "word": "as",
+      "start": 22.34,
+      "end": 22.88,
+      "startFrame": 670,
+      "endFrame": 686,
+      "probability": 0.9969632029533386
+    },
+    {
+      "word": "drywall.",
+      "start": 22.88,
+      "end": 23.4,
+      "startFrame": 686,
+      "endFrame": 702,
+      "probability": 0.9052703380584717
+    },
+    {
+      "word": "This",
+      "start": 23.98,
+      "end": 24.16,
+      "startFrame": 719,
+      "endFrame": 725,
+      "probability": 0.9567830562591553
+    },
+    {
+      "word": "isn't",
+      "start": 24.16,
+      "end": 24.46,
+      "startFrame": 725,
+      "endFrame": 734,
+      "probability": 0.9876800775527954
+    },
+    {
+      "word": "hygiene.",
+      "start": 24.46,
+      "end": 24.68,
+      "startFrame": 734,
+      "endFrame": 740,
+      "probability": 0.9793123006820679
+    },
+    {
+      "word": "It's",
+      "start": 25.32,
+      "end": 25.46,
+      "startFrame": 760,
+      "endFrame": 764,
+      "probability": 0.9770634472370148
+    },
+    {
+      "word": "geological",
+      "start": 25.46,
+      "end": 25.66,
+      "startFrame": 764,
+      "endFrame": 770,
+      "probability": 0.9890095591545105
+    },
+    {
+      "word": "excavation.",
+      "start": 25.66,
+      "end": 26.52,
+      "startFrame": 770,
+      "endFrame": 796,
+      "probability": 0.9960711002349854
+    },
+    {
+      "word": "He",
+      "start": 27.42,
+      "end": 27.5,
+      "startFrame": 823,
+      "endFrame": 825,
+      "probability": 0.9696275591850281
+    },
+    {
+      "word": "applied",
+      "start": 27.5,
+      "end": 27.68,
+      "startFrame": 825,
+      "endFrame": 830,
+      "probability": 0.9956426620483398
+    },
+    {
+      "word": "the",
+      "start": 27.68,
+      "end": 27.94,
+      "startFrame": 830,
+      "endFrame": 838,
+      "probability": 0.9932107329368591
+    },
+    {
+      "word": "chalk.",
+      "start": 27.94,
+      "end": 28.12,
+      "startFrame": 838,
+      "endFrame": 844,
+      "probability": 0.985146701335907
+    },
+    {
+      "word": "The",
+      "start": 28.64,
+      "end": 28.72,
+      "startFrame": 859,
+      "endFrame": 862,
+      "probability": 0.9930398464202881
+    },
+    {
+      "word": "sensation",
+      "start": 28.72,
+      "end": 28.9,
+      "startFrame": 862,
+      "endFrame": 867,
+      "probability": 0.9989904761314392
+    },
+    {
+      "word": "was",
+      "start": 28.9,
+      "end": 29.4,
+      "startFrame": 867,
+      "endFrame": 882,
+      "probability": 0.9974609613418579
+    },
+    {
+      "word": "immediate",
+      "start": 29.4,
+      "end": 29.8,
+      "startFrame": 882,
+      "endFrame": 894,
+      "probability": 0.9712348580360413
+    },
+    {
+      "word": "chemical",
+      "start": 29.8,
+      "end": 30.22,
+      "startFrame": 894,
+      "endFrame": 907,
+      "probability": 0.0007938620983622968
+    },
+    {
+      "word": "hypothermia.",
+      "start": 30.22,
+      "end": 31.14,
+      "startFrame": 907,
+      "endFrame": 934,
+      "probability": 0.9928342501322428
+    },
+    {
+      "word": "The",
+      "start": 31.54,
+      "end": 31.58,
+      "startFrame": 946,
+      "endFrame": 947,
+      "probability": 0.951904833316803
+    },
+    {
+      "word": "petrified",
+      "start": 31.58,
+      "end": 32.04,
+      "startFrame": 947,
+      "endFrame": 961,
+      "probability": 0.981643408536911
+    },
+    {
+      "word": "timber",
+      "start": 32.04,
+      "end": 32.36,
+      "startFrame": 961,
+      "endFrame": 971,
+      "probability": 0.9696957468986511
+    },
+    {
+      "word": "hit",
+      "start": 32.36,
+      "end": 32.68,
+      "startFrame": 971,
+      "endFrame": 980,
+      "probability": 0.8384198546409607
+    },
+    {
+      "word": "his",
+      "start": 32.68,
+      "end": 32.8,
+      "startFrame": 980,
+      "endFrame": 984,
+      "probability": 0.9879685640335083
+    },
+    {
+      "word": "pores",
+      "start": 32.8,
+      "end": 33.06,
+      "startFrame": 984,
+      "endFrame": 992,
+      "probability": 0.9703917503356934
+    },
+    {
+      "word": "like",
+      "start": 33.06,
+      "end": 33.42,
+      "startFrame": 992,
+      "endFrame": 1003,
+      "probability": 0.9357786178588867
+    },
+    {
+      "word": "dry",
+      "start": 33.42,
+      "end": 33.66,
+      "startFrame": 1003,
+      "endFrame": 1010,
+      "probability": 0.9911602139472961
+    },
+    {
+      "word": "ice",
+      "start": 33.66,
+      "end": 34.06,
+      "startFrame": 1010,
+      "endFrame": 1022,
+      "probability": 0.9816762208938599
+    },
+    {
+      "word": "on",
+      "start": 34.06,
+      "end": 34.26,
+      "startFrame": 1022,
+      "endFrame": 1028,
+      "probability": 0.9978468418121338
+    },
+    {
+      "word": "fresh",
+      "start": 34.26,
+      "end": 34.48,
+      "startFrame": 1028,
+      "endFrame": 1034,
+      "probability": 0.9697775840759277
+    },
+    {
+      "word": "mozzarella.",
+      "start": 34.48,
+      "end": 35.04,
+      "startFrame": 1034,
+      "endFrame": 1051,
+      "probability": 0.9384455680847168
+    },
+    {
+      "word": "The",
+      "start": 35.56,
+      "end": 35.66,
+      "startFrame": 1067,
+      "endFrame": 1070,
+      "probability": 0.936003565788269
+    },
+    {
+      "word": "fly",
+      "start": 35.66,
+      "end": 35.86,
+      "startFrame": 1070,
+      "endFrame": 1076,
+      "probability": 0.9950247406959534
+    },
+    {
+      "word": "didn't",
+      "start": 35.86,
+      "end": 36.28,
+      "startFrame": 1076,
+      "endFrame": 1088,
+      "probability": 0.9959403574466705
+    },
+    {
+      "word": "make",
+      "start": 36.28,
+      "end": 36.46,
+      "startFrame": 1088,
+      "endFrame": 1094,
+      "probability": 0.9985314607620239
+    },
+    {
+      "word": "it.",
+      "start": 36.46,
+      "end": 36.64,
+      "startFrame": 1094,
+      "endFrame": 1099,
+      "probability": 0.9988723397254944
+    },
+    {
+      "word": "Rest",
+      "start": 36.98,
+      "end": 37.08,
+      "startFrame": 1109,
+      "endFrame": 1112,
+      "probability": 0.9834112524986267
+    },
+    {
+      "word": "in",
+      "start": 37.08,
+      "end": 37.3,
+      "startFrame": 1112,
+      "endFrame": 1119,
+      "probability": 0.9689375758171082
+    },
+    {
+      "word": "peace,",
+      "start": 37.3,
+      "end": 37.5,
+      "startFrame": 1119,
+      "endFrame": 1125,
+      "probability": 0.975529670715332
+    },
+    {
+      "word": "soldier.",
+      "start": 37.66,
+      "end": 38.08,
+      "startFrame": 1130,
+      "endFrame": 1142,
+      "probability": 0.9690885543823242
+    },
+    {
+      "word": "Miracle",
+      "start": 38.66,
+      "end": 38.88,
+      "startFrame": 1160,
+      "endFrame": 1166,
+      "probability": 0.7941752672195435
+    },
+    {
+      "word": "of",
+      "start": 38.88,
+      "end": 39.16,
+      "startFrame": 1166,
+      "endFrame": 1175,
+      "probability": 0.9971146583557129
+    },
+    {
+      "word": "miracles.",
+      "start": 39.16,
+      "end": 39.38,
+      "startFrame": 1175,
+      "endFrame": 1181,
+      "probability": 0.9327084422111511
+    },
+    {
+      "word": "The",
+      "start": 39.96,
+      "end": 40.04,
+      "startFrame": 1199,
+      "endFrame": 1201,
+      "probability": 0.9883471131324768
+    },
+    {
+      "word": "biohazard",
+      "start": 40.04,
+      "end": 40.6,
+      "startFrame": 1201,
+      "endFrame": 1218,
+      "probability": 0.9115684926509857
+    },
+    {
+      "word": "has",
+      "start": 40.6,
+      "end": 40.9,
+      "startFrame": 1218,
+      "endFrame": 1227,
+      "probability": 0.9949157238006592
+    },
+    {
+      "word": "been",
+      "start": 40.9,
+      "end": 41.08,
+      "startFrame": 1227,
+      "endFrame": 1232,
+      "probability": 0.9976959824562073
+    },
+    {
+      "word": "neutralized.",
+      "start": 41.08,
+      "end": 41.76,
+      "startFrame": 1232,
+      "endFrame": 1253,
+      "probability": 0.9906149804592133
+    },
+    {
+      "word": "He",
+      "start": 42.1,
+      "end": 42.2,
+      "startFrame": 1263,
+      "endFrame": 1266,
+      "probability": 0.9947298765182495
+    },
+    {
+      "word": "doesn't",
+      "start": 42.2,
+      "end": 42.44,
+      "startFrame": 1266,
+      "endFrame": 1273,
+      "probability": 0.9988082945346832
+    },
+    {
+      "word": "smell",
+      "start": 42.44,
+      "end": 42.64,
+      "startFrame": 1273,
+      "endFrame": 1279,
+      "probability": 0.9992541670799255
+    },
+    {
+      "word": "like",
+      "start": 42.64,
+      "end": 42.92,
+      "startFrame": 1279,
+      "endFrame": 1288,
+      "probability": 0.998699426651001
+    },
+    {
+      "word": "a",
+      "start": 42.92,
+      "end": 43.02,
+      "startFrame": 1288,
+      "endFrame": 1291,
+      "probability": 0.9978614449501038
+    },
+    {
+      "word": "GQ",
+      "start": 43.02,
+      "end": 43.3,
+      "startFrame": 1291,
+      "endFrame": 1299,
+      "probability": 0.9089339673519135
+    },
+    {
+      "word": "model,",
+      "start": 43.3,
+      "end": 43.56,
+      "startFrame": 1299,
+      "endFrame": 1307,
+      "probability": 0.9853111505508423
+    },
+    {
+      "word": "but",
+      "start": 43.64,
+      "end": 43.86,
+      "startFrame": 1309,
+      "endFrame": 1316,
+      "probability": 0.998350977897644
+    },
+    {
+      "word": "he",
+      "start": 43.86,
+      "end": 43.96,
+      "startFrame": 1316,
+      "endFrame": 1319,
+      "probability": 0.9943239688873291
+    },
+    {
+      "word": "no",
+      "start": 43.96,
+      "end": 44.12,
+      "startFrame": 1319,
+      "endFrame": 1324,
+      "probability": 0.9981489181518555
+    },
+    {
+      "word": "longer",
+      "start": 44.12,
+      "end": 44.44,
+      "startFrame": 1324,
+      "endFrame": 1333,
+      "probability": 0.9993983507156372
+    },
+    {
+      "word": "violates",
+      "start": 44.44,
+      "end": 44.72,
+      "startFrame": 1333,
+      "endFrame": 1342,
+      "probability": 0.9912740588188171
+    },
+    {
+      "word": "international",
+      "start": 44.72,
+      "end": 45.24,
+      "startFrame": 1342,
+      "endFrame": 1357,
+      "probability": 0.9096682667732239
+    },
+    {
+      "word": "peace",
+      "start": 45.24,
+      "end": 45.76,
+      "startFrame": 1357,
+      "endFrame": 1373,
+      "probability": 0.9978557229042053
+    },
+    {
+      "word": "treaties.",
+      "start": 45.76,
+      "end": 46.1,
+      "startFrame": 1373,
+      "endFrame": 1383,
+      "probability": 0.99516761302948
+    },
+    {
+      "word": "Glow",
+      "start": 46.8,
+      "end": 46.98,
+      "startFrame": 1404,
+      "endFrame": 1409,
+      "probability": 0.7171518206596375
+    },
+    {
+      "word": "-up,",
+      "start": 46.98,
+      "end": 47.26,
+      "startFrame": 1409,
+      "endFrame": 1418,
+      "probability": 0.4920414984226227
+    },
+    {
+      "word": "seven",
+      "start": 47.44,
+      "end": 47.82,
+      "startFrame": 1423,
+      "endFrame": 1435,
+      "probability": 0.2884722054004669
+    },
+    {
+      "word": "percent.",
+      "start": 47.82,
+      "end": 48.2,
+      "startFrame": 1435,
+      "endFrame": 1446,
+      "probability": 0.9713022112846375
+    },
+    {
+      "word": "And",
+      "start": 48.92,
+      "end": 49.0,
+      "startFrame": 1468,
+      "endFrame": 1470,
+      "probability": 0.930330216884613
+    },
+    {
+      "word": "right",
+      "start": 49.0,
+      "end": 49.12,
+      "startFrame": 1470,
+      "endFrame": 1474,
+      "probability": 0.7603017687797546
+    },
+    {
+      "word": "on",
+      "start": 49.12,
+      "end": 49.3,
+      "startFrame": 1474,
+      "endFrame": 1479,
+      "probability": 0.998129665851593
+    },
+    {
+      "word": "cue,",
+      "start": 49.3,
+      "end": 49.54,
+      "startFrame": 1479,
+      "endFrame": 1486,
+      "probability": 0.4513084888458252
+    },
+    {
+      "word": "Maya",
+      "start": 49.68,
+      "end": 49.8,
+      "startFrame": 1490,
+      "endFrame": 1494,
+      "probability": 0.1503351926803589
+    },
+    {
+      "word": "texts.",
+      "start": 49.8,
+      "end": 50.06,
+      "startFrame": 1494,
+      "endFrame": 1502,
+      "probability": 0.8265776038169861
+    },
+    {
+      "word": "A",
+      "start": 50.6,
+      "end": 50.64,
+      "startFrame": 1518,
+      "endFrame": 1519,
+      "probability": 0.7858645915985107
+    },
+    {
+      "word": "compliment",
+      "start": 50.64,
+      "end": 50.94,
+      "startFrame": 1519,
+      "endFrame": 1528,
+      "probability": 0.8651490211486816
+    },
+    {
+      "word": "wrapped",
+      "start": 50.94,
+      "end": 51.26,
+      "startFrame": 1528,
+      "endFrame": 1538,
+      "probability": 0.9846407175064087
+    },
+    {
+      "word": "in",
+      "start": 51.26,
+      "end": 51.5,
+      "startFrame": 1538,
+      "endFrame": 1545,
+      "probability": 0.9985098242759705
+    },
+    {
+      "word": "a",
+      "start": 51.5,
+      "end": 51.56,
+      "startFrame": 1545,
+      "endFrame": 1547,
+      "probability": 0.9963787198066711
+    },
+    {
+      "word": "hazard",
+      "start": 51.56,
+      "end": 51.8,
+      "startFrame": 1547,
+      "endFrame": 1554,
+      "probability": 0.9647438526153564
+    },
+    {
+      "word": "warning.",
+      "start": 51.8,
+      "end": 52.16,
+      "startFrame": 1554,
+      "endFrame": 1565,
+      "probability": 0.9821059703826904
+    },
+    {
+      "word": "God",
+      "start": 52.54,
+      "end": 52.64,
+      "startFrame": 1576,
+      "endFrame": 1579,
+      "probability": 0.9692478179931641
+    },
+    {
+      "word": "bless",
+      "start": 52.64,
+      "end": 52.96,
+      "startFrame": 1579,
+      "endFrame": 1589,
+      "probability": 0.9893265962600708
+    },
+    {
+      "word": "her.",
+      "start": 52.96,
+      "end": 53.22,
+      "startFrame": 1589,
+      "endFrame": 1597,
+      "probability": 0.9956770539283752
+    },
+    {
+      "word": "He",
+      "start": 53.8,
+      "end": 53.84,
+      "startFrame": 1614,
+      "endFrame": 1615,
+      "probability": 0.8450058698654175
+    },
+    {
+      "word": "showered.",
+      "start": 53.84,
+      "end": 54.26,
+      "startFrame": 1615,
+      "endFrame": 1628,
+      "probability": 0.9728186726570129
+    },
+    {
+      "word": "He's",
+      "start": 54.44,
+      "end": 54.54,
+      "startFrame": 1633,
+      "endFrame": 1636,
+      "probability": 0.6072612479329109
+    },
+    {
+      "word": "scented.",
+      "start": 54.54,
+      "end": 54.76,
+      "startFrame": 1636,
+      "endFrame": 1643,
+      "probability": 0.8311319351196289
+    },
+    {
+      "word": "But",
+      "start": 55.14,
+      "end": 55.22,
+      "startFrame": 1654,
+      "endFrame": 1657,
+      "probability": 0.9930166006088257
+    },
+    {
+      "word": "his",
+      "start": 55.22,
+      "end": 55.32,
+      "startFrame": 1657,
+      "endFrame": 1660,
+      "probability": 0.9941872358322144
+    },
+    {
+      "word": "face",
+      "start": 55.32,
+      "end": 55.54,
+      "startFrame": 1660,
+      "endFrame": 1666,
+      "probability": 0.9988791346549988
+    },
+    {
+      "word": "still",
+      "start": 55.54,
+      "end": 55.82,
+      "startFrame": 1666,
+      "endFrame": 1675,
+      "probability": 0.9956873059272766
+    },
+    {
+      "word": "looks",
+      "start": 55.82,
+      "end": 56.08,
+      "startFrame": 1675,
+      "endFrame": 1682,
+      "probability": 0.9949211478233337
+    },
+    {
+      "word": "like",
+      "start": 56.08,
+      "end": 56.26,
+      "startFrame": 1682,
+      "endFrame": 1688,
+      "probability": 0.9985600113868713
+    },
+    {
+      "word": "an",
+      "start": 56.26,
+      "end": 56.36,
+      "startFrame": 1688,
+      "endFrame": 1691,
+      "probability": 0.9937617182731628
+    },
+    {
+      "word": "unmapped",
+      "start": 56.36,
+      "end": 56.74,
+      "startFrame": 1691,
+      "endFrame": 1702,
+      "probability": 0.8482170104980469
+    },
+    {
+      "word": "wilderness.",
+      "start": 56.74,
+      "end": 56.98,
+      "startFrame": 1702,
+      "endFrame": 1709,
+      "probability": 0.9957078695297241
+    },
+    {
+      "word": "Tomorrow,",
+      "start": 57.56,
+      "end": 57.94,
+      "startFrame": 1727,
+      "endFrame": 1738,
+      "probability": 0.9595140218734741
+    },
+    {
+      "word": "do",
+      "start": 58.04,
+      "end": 58.3,
+      "startFrame": 1741,
+      "endFrame": 1749,
+      "probability": 0.99043208360672
+    },
+    {
+      "word": "we",
+      "start": 58.3,
+      "end": 58.42,
+      "startFrame": 1749,
+      "endFrame": 1753,
+      "probability": 0.9958040118217468
+    },
+    {
+      "word": "pluck",
+      "start": 58.42,
+      "end": 58.66,
+      "startFrame": 1753,
+      "endFrame": 1760,
+      "probability": 0.917774885892868
+    },
+    {
+      "word": "the",
+      "start": 58.66,
+      "end": 58.8,
+      "startFrame": 1760,
+      "endFrame": 1764,
+      "probability": 0.9942513704299927
+    },
+    {
+      "word": "unibrow,",
+      "start": 58.8,
+      "end": 59.2,
+      "startFrame": 1764,
+      "endFrame": 1776,
+      "probability": 0.8010757764180502
+    },
+    {
+      "word": "or",
+      "start": 59.42,
+      "end": 59.46,
+      "startFrame": 1783,
+      "endFrame": 1784,
+      "probability": 0.9952203631401062
+    },
+    {
+      "word": "TRIM",
+      "start": 59.46,
+      "end": 59.72,
+      "startFrame": 1784,
+      "endFrame": 1792,
+      "probability": 0.42293079103546916
+    },
+    {
+      "word": "the",
+      "start": 59.72,
+      "end": 59.78,
+      "startFrame": 1792,
+      "endFrame": 1793,
+      "probability": 0.027962006628513336
+    },
+    {
+      "word": "neckbeard?",
+      "start": 59.78,
+      "end": 59.78,
+      "startFrame": 1793,
+      "endFrame": 1793,
+      "probability": 4.851516152371005e-05
+    },
+    {
+      "word": "Comment",
+      "start": 59.8,
+      "end": 60.1,
+      "startFrame": 1794,
+      "endFrame": 1803,
+      "probability": 5.502774456545012e-06
+    },
+    {
+      "word": "one",
+      "start": 60.1,
+      "end": 61.22,
+      "startFrame": 1803,
+      "endFrame": 1837,
+      "probability": 0.3278804123401642
+    },
+    {
+      "word": "word",
+      "start": 61.22,
+      "end": 61.5,
+      "startFrame": 1837,
+      "endFrame": 1845,
+      "probability": 0.9888759255409241
+    },
+    {
+      "word": "below,",
+      "start": 61.5,
+      "end": 61.78,
+      "startFrame": 1845,
+      "endFrame": 1853,
+      "probability": 0.9942010045051575
+    },
+    {
+      "word": "pluck",
+      "start": 62.0,
+      "end": 62.2,
+      "startFrame": 1860,
+      "endFrame": 1866,
+      "probability": 0.9413605630397797
+    },
+    {
+      "word": "or",
+      "start": 62.2,
+      "end": 62.38,
+      "startFrame": 1866,
+      "endFrame": 1871,
+      "probability": 0.9837485551834106
+    },
+    {
+      "word": "TRIM.",
+      "start": 62.38,
+      "end": 62.72,
+      "startFrame": 1871,
+      "endFrame": 1882,
+      "probability": 0.4183070891740499
+    },
+    {
+      "word": "Top",
+      "start": 63.04,
+      "end": 63.28,
+      "startFrame": 1891,
+      "endFrame": 1898,
+      "probability": 0.9327232837677002
+    },
+    {
+      "word": "voted",
+      "start": 63.28,
+      "end": 63.56,
+      "startFrame": 1898,
+      "endFrame": 1907,
+      "probability": 0.7838622331619263
+    },
+    {
+      "word": "comment",
+      "start": 63.56,
+      "end": 64.02,
+      "startFrame": 1907,
+      "endFrame": 1921,
+      "probability": 0.9774070978164673
+    },
+    {
+      "word": "decides",
+      "start": 64.02,
+      "end": 64.3,
+      "startFrame": 1921,
+      "endFrame": 1929,
+      "probability": 0.9228760004043579
+    },
+    {
+      "word": "day",
+      "start": 64.3,
+      "end": 64.66,
+      "startFrame": 1929,
+      "endFrame": 1940,
+      "probability": 0.6223377585411072
+    },
+    {
+      "word": "27.",
+      "start": 64.66,
+      "end": 65.34,
+      "startFrame": 1940,
+      "endFrame": 1960,
+      "probability": 0.9694817066192627
+    }
+  ]
+}

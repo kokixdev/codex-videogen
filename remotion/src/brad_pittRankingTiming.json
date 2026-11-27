@@ -1,0 +1,185 @@
+{
+  "fps": 30,
+  "totalFrames": 2467,
+  "audioDuration": 82.24533333333333,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 493,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "WEATHERED LEATHERY SKIN\nSUN-DAMAGE CREASES",
+          "target": {
+            "x": 500,
+            "y": 550
+          },
+          "label": {
+            "x": 780,
+            "y": 530
+          },
+          "start": 30,
+          "end": 493
+        },
+        {
+          "text": "ASYMMETRICAL CROOKED\nNOSE BRIDGE",
+          "target": {
+            "x": 535,
+            "y": 690
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 50,
+          "end": 493
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 493,
+      "endFrame": 987,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 493,
+        "end": 513
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 864,
+        "end": 882
+      },
+      "callouts": [
+        {
+          "text": "NICOTINAMIDE BARRIER RESET\nHYDRATED GLASS SKIN",
+          "target": {
+            "x": 540,
+            "y": 640
+          },
+          "label": {
+            "x": 780,
+            "y": 620
+          },
+          "start": 508,
+          "end": 987
+        }
+      ]
+    },
+    {
+      "id": "scene3_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 987,
+      "endFrame": 1480,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 987,
+        "end": 1007
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1357,
+        "end": 1375
+      },
+      "callouts": [
+        {
+          "text": "CHISELED MANDIBLE TAPER\nFADED DESIGNER STUBBLE",
+          "target": {
+            "x": 550,
+            "y": 840
+          },
+          "label": {
+            "x": 780,
+            "y": 820
+          },
+          "start": 1002,
+          "end": 1480
+        }
+      ]
+    },
+    {
+      "id": "scene4_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1480,
+      "endFrame": 1751,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1480,
+        "end": 1500
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1801,
+        "end": 1819
+      },
+      "callouts": [
+        {
+          "text": "SYMMETRICAL HUNTER GAZE\nSTRAIGHTENED NOSE",
+          "target": {
+            "x": 510,
+            "y": 550
+          },
+          "label": {
+            "x": 780,
+            "y": 530
+          },
+          "start": 1495,
+          "end": 1751
+        }
+      ]
+    },
+    {
+      "id": "scene5_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1751,
+      "endFrame": 2221,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1751,
+        "end": 1771
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2171,
+        "end": 2189
+      },
+      "callouts": [
+        {
+          "text": "PRIME 90S SUPREME MOGGER\nGOLDEN ERA SYMMETRY",
+          "target": {
+            "x": 530,
+            "y": 530
+          },
+          "label": {
+            "x": 780,
+            "y": 510
+          },
+          "start": 1766,
+          "end": 2221
+        }
+      ]
+    },
+    {
+      "id": "scene6_summary",
+      "startFrame": 2221,
+      "endFrame": 2321
+    },
+    {
+      "id": "scene7_outro",
+      "startFrame": 2321,
+      "endFrame": 2467
+    }
+  ]
+}

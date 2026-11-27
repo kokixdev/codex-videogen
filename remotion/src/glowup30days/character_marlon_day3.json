@@ -1,0 +1,85 @@
+{
+  "character": "Marlon",
+  "episode": 3,
+  "storyDay": 28,
+  "title": "The Deodorant",
+  "glowUpPercent": 6,
+  "stats": {
+    "hygiene": 45,
+    "confidence": 18,
+    "hair": 5,
+    "style": 8,
+    "physique": 10
+  },
+  "visualState": {
+    "outfit": "towel",
+    "showTowel": true,
+    "socksOn": true,
+    "socksCondition": "dirty_tube_socks_with_crusty_brown_patches_non_negotiable",
+    "skinTone": "#F5CCA6",
+    "skinCleanness": "post_shower_rosy_tint",
+    "acneLevel": "mild_reduced",
+    "stinkCloud": {
+      "visible": false,
+      "suppression": "100% neutralized by petrified Old Spice chalk barrier",
+      "frostRadius": "sub-zero armpit zone"
+    },
+    "flies": 0,
+    "flyStatus": "single surviving pet fly frozen solid in mid-air",
+    "facialHair": "unibrow_thick",
+    "teeth": "crooked_yellow_gold_plaque",
+    "glasses": "taped_bridge_black_rim"
+  },
+  "anatomy": {
+    "rigging": "3-Joint Articulated FK Hierarchical System (ArticulatedArm.tsx)",
+    "joints": {
+      "shoulder": {
+        "leftPivot": [200, 410],
+        "rightPivot": [440, 410],
+        "deltoidRadius": 42
+      },
+      "elbow": {
+        "upperArmLength": 118,
+        "elbowDiscRadius": 38,
+        "bicepWidth": 84
+      },
+      "wrist": {
+        "forearmLength": 108,
+        "wristDiscRadius": 33,
+        "forearmWidth": 80
+      }
+    },
+    "hands": {
+      "goldRings": "3 cylindrical metallic gold bands wrapping around index, middle, ring fingers (#FACC15 with #B45309 rim and #FEF08A specular glint)",
+      "poses": ["fist", "pinch", "reach", "hold_deodorant", "point", "open", "scratch"]
+    },
+    "layering": "Foreground arms group rendered after head-group for face/neck interactions"
+  },
+  "environment": {
+    "setting": "porcelain_bathroom_vanity",
+    "toiletSuite": {
+      "x": [10, 200],
+      "porcelainTank": true,
+      "chromeFlushHandle": true,
+      "waterPool": true,
+      "toiletPaperDispenser": true
+    },
+    "vanitySink": {
+      "marbleCounter": "Carrara marble slab with beveled shine line",
+      "undermountBasin": "porcelain with pop-up stopper",
+      "gooseneckFaucet": "chrome with dual hot/cold cross-handles",
+      "openCabinet": "swung-wide mahogany doors with chrome P-trap and braided water supply lines"
+    },
+    "floor": "slate tiles with perspective convergence",
+    "bathMat": "navy blue memory foam with ribbed stitch lines"
+  },
+  "nextEpisodeRecommendations": {
+    "day": 4,
+    "storyDay": 27,
+    "options": [
+      "Option A: The Unibrow Tweezing Exorcism",
+      "Option B: Extreme Receding Hairline & Barber Save",
+      "Option C: First Tuxedo Fitting (Emergency Spanx & Heavy Ratchet Straps)"
+    ]
+  }
+}

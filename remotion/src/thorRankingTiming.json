@@ -1,0 +1,265 @@
+{
+  "fps": 30,
+  "totalFrames": 2723,
+  "durationSec": 88.97,
+  "audio": "thor-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-SERUM",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 671,
+      "startFrame": 0,
+      "endFrame": 671,
+      "callouts": [
+        {
+          "text": "TIRED PREY EYES",
+          "target": {
+            "x": 605,
+            "y": 595
+          },
+          "label": {
+            "x": 780,
+            "y": 570
+          },
+          "start": 35,
+          "end": 656
+        },
+        {
+          "text": "FACIAL BLOAT",
+          "target": {
+            "x": 660,
+            "y": 760
+          },
+          "label": {
+            "x": 780,
+            "y": 740
+          },
+          "start": 50,
+          "end": 656
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 671,
+      "end": 1071,
+      "startFrame": 671,
+      "endFrame": 1071,
+      "wipe": {
+        "start": 671,
+        "end": 695
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 692,
+        "end": 716
+      },
+      "callouts": [
+        {
+          "text": "DEBLOATED GLASS SKIN",
+          "target": {
+            "x": 640,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 725
+          },
+          "start": 691,
+          "end": 1056
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 NORSE JAW",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 1071,
+      "end": 1490,
+      "startFrame": 1071,
+      "endFrame": 1490,
+      "wipe": {
+        "start": 1071,
+        "end": 1095
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1092,
+        "end": 1116
+      },
+      "callouts": [
+        {
+          "text": "FORWARD JAW GROWTH",
+          "target": {
+            "x": 650,
+            "y": 830
+          },
+          "label": {
+            "x": 780,
+            "y": 800
+          },
+          "start": 1091,
+          "end": 1475
+        },
+        {
+          "text": "SHARP NECK CONTOUR",
+          "target": {
+            "x": 580,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 920
+          },
+          "start": 1097,
+          "end": 1475
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 BLUE HUNTER EYES",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1490,
+      "end": 1994,
+      "startFrame": 1490,
+      "endFrame": 1994,
+      "wipe": {
+        "start": 1490,
+        "end": 1514
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1511,
+        "end": 1535
+      },
+      "callouts": [
+        {
+          "text": "POSITIVE CANTHAL TILT",
+          "target": {
+            "x": 615,
+            "y": 500
+          },
+          "label": {
+            "x": 780,
+            "y": 475
+          },
+          "start": 1510,
+          "end": 1979
+        },
+        {
+          "text": "HOODED HUNTER GAZE",
+          "target": {
+            "x": 570,
+            "y": 490
+          },
+          "label": {
+            "x": 780,
+            "y": 550
+          },
+          "start": 1516,
+          "end": 1979
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 ASGARDIAN MOGGER",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 1994,
+      "end": 2295,
+      "startFrame": 1994,
+      "endFrame": 2295,
+      "wipe": {
+        "start": 1994,
+        "end": 2018
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2015,
+        "end": 2039
+      },
+      "callouts": [
+        {
+          "text": "GOLDEN FLOW HAIR",
+          "target": {
+            "x": 500,
+            "y": 240
+          },
+          "label": {
+            "x": 780,
+            "y": 160
+          },
+          "start": 2014,
+          "end": 2280
+        },
+        {
+          "text": "HOLLOW CHEEK SHADOWS",
+          "target": {
+            "x": 655,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 2020,
+          "end": 2280
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "start": 2295,
+      "end": 2509,
+      "startFrame": 2295,
+      "endFrame": 2509,
+      "activeScore": "10",
+      "activeTier": "S"
+    },
+    {
+      "id": "cta",
+      "start": 2509,
+      "end": 2723,
+      "startFrame": 2509,
+      "endFrame": 2723,
+      "activeScore": "10",
+      "activeTier": "S"
+    }
+  ]
+}

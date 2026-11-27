@@ -1,0 +1,265 @@
+{
+  "fps": 30,
+  "totalFrames": 2837,
+  "durationSec": 94.58,
+  "audio": "thomas-shelby-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 670,
+      "startFrame": 0,
+      "endFrame": 670,
+      "callouts": [
+        {
+          "text": "TIRED PREY EYES",
+          "target": {
+            "x": 590,
+            "y": 580
+          },
+          "label": {
+            "x": 780,
+            "y": 560
+          },
+          "start": 35,
+          "end": 650
+        },
+        {
+          "text": "WHISKEY BLOAT",
+          "target": {
+            "x": 630,
+            "y": 760
+          },
+          "label": {
+            "x": 780,
+            "y": 740
+          },
+          "start": 50,
+          "end": 650
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 670,
+      "end": 1162,
+      "startFrame": 670,
+      "endFrame": 1162,
+      "wipe": {
+        "start": 670,
+        "end": 694
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 691,
+        "end": 715
+      },
+      "callouts": [
+        {
+          "text": "PORCELAIN GLASS SKIN",
+          "target": {
+            "x": 620,
+            "y": 740
+          },
+          "label": {
+            "x": 780,
+            "y": 720
+          },
+          "start": 690,
+          "end": 1145
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 RAZOR JAWLINE",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 1162,
+      "end": 1617,
+      "startFrame": 1162,
+      "endFrame": 1617,
+      "wipe": {
+        "start": 1162,
+        "end": 1186
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1183,
+        "end": 1207
+      },
+      "callouts": [
+        {
+          "text": "RAZOR JAWLINE",
+          "target": {
+            "x": 630,
+            "y": 810
+          },
+          "label": {
+            "x": 780,
+            "y": 790
+          },
+          "start": 1182,
+          "end": 1595
+        },
+        {
+          "text": "SHARP NECK CONTOUR",
+          "target": {
+            "x": 570,
+            "y": 920
+          },
+          "label": {
+            "x": 780,
+            "y": 900
+          },
+          "start": 1188,
+          "end": 1595
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 ICY HUNTER EYES",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1617,
+      "end": 2119,
+      "startFrame": 1617,
+      "endFrame": 2119,
+      "wipe": {
+        "start": 1617,
+        "end": 1641
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1638,
+        "end": 1662
+      },
+      "callouts": [
+        {
+          "text": "ICY BLUE HUNTER EYES",
+          "target": {
+            "x": 580,
+            "y": 490
+          },
+          "label": {
+            "x": 780,
+            "y": 470
+          },
+          "start": 1637,
+          "end": 2100
+        },
+        {
+          "text": "POSITIVE CANTHAL TILT",
+          "target": {
+            "x": 620,
+            "y": 500
+          },
+          "label": {
+            "x": 780,
+            "y": 550
+          },
+          "start": 1643,
+          "end": 2100
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 PEAKY MOGGER",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 2119,
+      "end": 2491,
+      "startFrame": 2119,
+      "endFrame": 2491,
+      "wipe": {
+        "start": 2119,
+        "end": 2143
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2140,
+        "end": 2164
+      },
+      "callouts": [
+        {
+          "text": "RAZOR CROP FADE",
+          "target": {
+            "x": 500,
+            "y": 240
+          },
+          "label": {
+            "x": 780,
+            "y": 160
+          },
+          "start": 2139,
+          "end": 2470
+        },
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 640,
+            "y": 690
+          },
+          "label": {
+            "x": 780,
+            "y": 670
+          },
+          "start": 2145,
+          "end": 2470
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "start": 2491,
+      "end": 2668,
+      "startFrame": 2491,
+      "endFrame": 2668,
+      "activeScore": "10",
+      "activeTier": "S"
+    },
+    {
+      "id": "cta",
+      "start": 2668,
+      "end": 2837,
+      "startFrame": 2668,
+      "endFrame": 2837,
+      "activeScore": "10",
+      "activeTier": "S"
+    }
+  ]
+}

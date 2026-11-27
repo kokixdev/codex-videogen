@@ -1,0 +1,2511 @@
+[
+  {
+    "text": "COULD THE GRINCH STOP",
+    "start": 0.0,
+    "end": 0.7,
+    "startFrame": 0,
+    "endFrame": 21,
+    "words": [
+      {
+        "word": "COULD",
+        "start": 0.0,
+        "end": 0.1,
+        "startFrame": 0,
+        "endFrame": 3
+      },
+      {
+        "word": "THE",
+        "start": 0.1,
+        "end": 0.18,
+        "startFrame": 3,
+        "endFrame": 5
+      },
+      {
+        "word": "GRINCH",
+        "start": 0.18,
+        "end": 0.44,
+        "startFrame": 5,
+        "endFrame": 13
+      },
+      {
+        "word": "STOP",
+        "start": 0.44,
+        "end": 0.7,
+        "startFrame": 13,
+        "endFrame": 21
+      }
+    ]
+  },
+  {
+    "text": "STEALING CHRISTMAS AND ACTUALLY",
+    "start": 0.7,
+    "end": 2.38,
+    "startFrame": 21,
+    "endFrame": 71,
+    "words": [
+      {
+        "word": "STEALING",
+        "start": 0.7,
+        "end": 1.04,
+        "startFrame": 21,
+        "endFrame": 31
+      },
+      {
+        "word": "CHRISTMAS",
+        "start": 1.04,
+        "end": 1.38,
+        "startFrame": 31,
+        "endFrame": 41
+      },
+      {
+        "word": "AND",
+        "start": 1.38,
+        "end": 2.08,
+        "startFrame": 41,
+        "endFrame": 62
+      },
+      {
+        "word": "ACTUALLY",
+        "start": 2.08,
+        "end": 2.38,
+        "startFrame": 62,
+        "endFrame": 71
+      }
+    ]
+  },
+  {
+    "text": "START STEALING EVERYONE'S HEARTS",
+    "start": 2.38,
+    "end": 3.88,
+    "startFrame": 71,
+    "endFrame": 116,
+    "words": [
+      {
+        "word": "START",
+        "start": 2.38,
+        "end": 2.74,
+        "startFrame": 71,
+        "endFrame": 82
+      },
+      {
+        "word": "STEALING",
+        "start": 2.74,
+        "end": 3.08,
+        "startFrame": 82,
+        "endFrame": 92
+      },
+      {
+        "word": "EVERYONE'S",
+        "start": 3.08,
+        "end": 3.7,
+        "startFrame": 92,
+        "endFrame": 111
+      },
+      {
+        "word": "HEARTS",
+        "start": 3.7,
+        "end": 3.88,
+        "startFrame": 111,
+        "endFrame": 116
+      }
+    ]
+  },
+  {
+    "text": "WITH GOD -TIER FACIAL",
+    "start": 3.88,
+    "end": 4.98,
+    "startFrame": 116,
+    "endFrame": 149,
+    "words": [
+      {
+        "word": "WITH",
+        "start": 3.88,
+        "end": 4.18,
+        "startFrame": 116,
+        "endFrame": 125
+      },
+      {
+        "word": "GOD",
+        "start": 4.18,
+        "end": 4.4,
+        "startFrame": 125,
+        "endFrame": 132
+      },
+      {
+        "word": "-TIER",
+        "start": 4.4,
+        "end": 4.76,
+        "startFrame": 132,
+        "endFrame": 143
+      },
+      {
+        "word": "FACIAL",
+        "start": 4.76,
+        "end": 4.98,
+        "startFrame": 143,
+        "endFrame": 149
+      }
+    ]
+  },
+  {
+    "text": "SYMMETRY? RIGHT NOW THE",
+    "start": 4.98,
+    "end": 6.52,
+    "startFrame": 149,
+    "endFrame": 196,
+    "words": [
+      {
+        "word": "SYMMETRY?",
+        "start": 4.98,
+        "end": 5.4,
+        "startFrame": 149,
+        "endFrame": 162
+      },
+      {
+        "word": "RIGHT",
+        "start": 6.0,
+        "end": 6.16,
+        "startFrame": 180,
+        "endFrame": 185
+      },
+      {
+        "word": "NOW",
+        "start": 6.16,
+        "end": 6.36,
+        "startFrame": 185,
+        "endFrame": 191
+      },
+      {
+        "word": "THE",
+        "start": 6.36,
+        "end": 6.52,
+        "startFrame": 191,
+        "endFrame": 196
+      }
+    ]
+  },
+  {
+    "text": "GRINCH IS SITTING AT",
+    "start": 6.52,
+    "end": 7.18,
+    "startFrame": 196,
+    "endFrame": 215,
+    "words": [
+      {
+        "word": "GRINCH",
+        "start": 6.52,
+        "end": 6.76,
+        "startFrame": 196,
+        "endFrame": 203
+      },
+      {
+        "word": "IS",
+        "start": 6.76,
+        "end": 6.84,
+        "startFrame": 203,
+        "endFrame": 205
+      },
+      {
+        "word": "SITTING",
+        "start": 6.84,
+        "end": 7.02,
+        "startFrame": 205,
+        "endFrame": 211
+      },
+      {
+        "word": "AT",
+        "start": 7.02,
+        "end": 7.18,
+        "startFrame": 211,
+        "endFrame": 215
+      }
+    ]
+  },
+  {
+    "text": "A TWO, ZERO IN",
+    "start": 7.18,
+    "end": 8.3,
+    "startFrame": 215,
+    "endFrame": 249,
+    "words": [
+      {
+        "word": "A",
+        "start": 7.18,
+        "end": 7.22,
+        "startFrame": 215,
+        "endFrame": 217
+      },
+      {
+        "word": "TWO,",
+        "start": 7.22,
+        "end": 7.44,
+        "startFrame": 217,
+        "endFrame": 223
+      },
+      {
+        "word": "ZERO",
+        "start": 7.8,
+        "end": 8.08,
+        "startFrame": 234,
+        "endFrame": 242
+      },
+      {
+        "word": "IN",
+        "start": 8.08,
+        "end": 8.3,
+        "startFrame": 242,
+        "endFrame": 249
+      }
+    ]
+  },
+  {
+    "text": "D -TIER. MOUNT CRUMPET",
+    "start": 8.3,
+    "end": 9.7,
+    "startFrame": 249,
+    "endFrame": 291,
+    "words": [
+      {
+        "word": "D",
+        "start": 8.3,
+        "end": 8.42,
+        "startFrame": 249,
+        "endFrame": 253
+      },
+      {
+        "word": "-TIER.",
+        "start": 8.42,
+        "end": 8.64,
+        "startFrame": 253,
+        "endFrame": 259
+      },
+      {
+        "word": "MOUNT",
+        "start": 9.14,
+        "end": 9.3,
+        "startFrame": 274,
+        "endFrame": 279
+      },
+      {
+        "word": "CRUMPET",
+        "start": 9.3,
+        "end": 9.7,
+        "startFrame": 279,
+        "endFrame": 291
+      }
+    ]
+  },
+  {
+    "text": "GARBAGE BLOAT, MATTED GREEN",
+    "start": 9.7,
+    "end": 11.14,
+    "startFrame": 291,
+    "endFrame": 334,
+    "words": [
+      {
+        "word": "GARBAGE",
+        "start": 9.7,
+        "end": 10.04,
+        "startFrame": 291,
+        "endFrame": 301
+      },
+      {
+        "word": "BLOAT,",
+        "start": 10.04,
+        "end": 10.38,
+        "startFrame": 301,
+        "endFrame": 311
+      },
+      {
+        "word": "MATTED",
+        "start": 10.72,
+        "end": 10.94,
+        "startFrame": 322,
+        "endFrame": 328
+      },
+      {
+        "word": "GREEN",
+        "start": 10.94,
+        "end": 11.14,
+        "startFrame": 328,
+        "endFrame": 334
+      }
+    ]
+  },
+  {
+    "text": "FACIAL FUR AND BITTER",
+    "start": 11.14,
+    "end": 12.46,
+    "startFrame": 334,
+    "endFrame": 374,
+    "words": [
+      {
+        "word": "FACIAL",
+        "start": 11.14,
+        "end": 11.52,
+        "startFrame": 334,
+        "endFrame": 346
+      },
+      {
+        "word": "FUR",
+        "start": 11.52,
+        "end": 11.88,
+        "startFrame": 346,
+        "endFrame": 356
+      },
+      {
+        "word": "AND",
+        "start": 11.88,
+        "end": 12.32,
+        "startFrame": 356,
+        "endFrame": 370
+      },
+      {
+        "word": "BITTER",
+        "start": 12.32,
+        "end": 12.46,
+        "startFrame": 370,
+        "endFrame": 374
+      }
+    ]
+  },
+  {
+    "text": "DOWNWARD SLOPING PREY EYES.",
+    "start": 12.46,
+    "end": 13.92,
+    "startFrame": 374,
+    "endFrame": 418,
+    "words": [
+      {
+        "word": "DOWNWARD",
+        "start": 12.46,
+        "end": 12.86,
+        "startFrame": 374,
+        "endFrame": 386
+      },
+      {
+        "word": "SLOPING",
+        "start": 12.86,
+        "end": 13.4,
+        "startFrame": 386,
+        "endFrame": 402
+      },
+      {
+        "word": "PREY",
+        "start": 13.4,
+        "end": 13.56,
+        "startFrame": 402,
+        "endFrame": 407
+      },
+      {
+        "word": "EYES.",
+        "start": 13.56,
+        "end": 13.92,
+        "startFrame": 407,
+        "endFrame": 418
+      }
+    ]
+  },
+  {
+    "text": "HE IS COMPLETELY COOKED",
+    "start": 14.54,
+    "end": 15.4,
+    "startFrame": 436,
+    "endFrame": 462,
+    "words": [
+      {
+        "word": "HE",
+        "start": 14.54,
+        "end": 14.6,
+        "startFrame": 436,
+        "endFrame": 438
+      },
+      {
+        "word": "IS",
+        "start": 14.6,
+        "end": 14.7,
+        "startFrame": 438,
+        "endFrame": 441
+      },
+      {
+        "word": "COMPLETELY",
+        "start": 14.7,
+        "end": 15.02,
+        "startFrame": 441,
+        "endFrame": 451
+      },
+      {
+        "word": "COOKED",
+        "start": 15.02,
+        "end": 15.4,
+        "startFrame": 451,
+        "endFrame": 462
+      }
+    ]
+  },
+  {
+    "text": "OR IS HE JUST",
+    "start": 15.4,
+    "end": 16.24,
+    "startFrame": 462,
+    "endFrame": 487,
+    "words": [
+      {
+        "word": "OR",
+        "start": 15.4,
+        "end": 15.84,
+        "startFrame": 462,
+        "endFrame": 475
+      },
+      {
+        "word": "IS",
+        "start": 15.84,
+        "end": 15.98,
+        "startFrame": 475,
+        "endFrame": 479
+      },
+      {
+        "word": "HE",
+        "start": 15.98,
+        "end": 16.04,
+        "startFrame": 479,
+        "endFrame": 481
+      },
+      {
+        "word": "JUST",
+        "start": 16.04,
+        "end": 16.24,
+        "startFrame": 481,
+        "endFrame": 487
+      }
+    ]
+  },
+  {
+    "text": "UNTUNED? LET'S FIX ONE",
+    "start": 16.24,
+    "end": 17.82,
+    "startFrame": 487,
+    "endFrame": 535,
+    "words": [
+      {
+        "word": "UNTUNED?",
+        "start": 16.24,
+        "end": 16.68,
+        "startFrame": 487,
+        "endFrame": 500
+      },
+      {
+        "word": "LET'S",
+        "start": 17.34,
+        "end": 17.44,
+        "startFrame": 520,
+        "endFrame": 523
+      },
+      {
+        "word": "FIX",
+        "start": 17.44,
+        "end": 17.56,
+        "startFrame": 523,
+        "endFrame": 527
+      },
+      {
+        "word": "ONE",
+        "start": 17.56,
+        "end": 17.82,
+        "startFrame": 527,
+        "endFrame": 535
+      }
+    ]
+  },
+  {
+    "text": "FLOOR AT A TIME",
+    "start": 17.82,
+    "end": 18.62,
+    "startFrame": 535,
+    "endFrame": 559,
+    "words": [
+      {
+        "word": "FLOOR",
+        "start": 17.82,
+        "end": 18.02,
+        "startFrame": 535,
+        "endFrame": 541
+      },
+      {
+        "word": "AT",
+        "start": 18.02,
+        "end": 18.24,
+        "startFrame": 541,
+        "endFrame": 547
+      },
+      {
+        "word": "A",
+        "start": 18.24,
+        "end": 18.3,
+        "startFrame": 547,
+        "endFrame": 549
+      },
+      {
+        "word": "TIME",
+        "start": 18.3,
+        "end": 18.62,
+        "startFrame": 549,
+        "endFrame": 559
+      }
+    ]
+  },
+  {
+    "text": "AND SEE HOW FAR",
+    "start": 18.62,
+    "end": 19.48,
+    "startFrame": 559,
+    "endFrame": 584,
+    "words": [
+      {
+        "word": "AND",
+        "start": 18.62,
+        "end": 18.94,
+        "startFrame": 559,
+        "endFrame": 568
+      },
+      {
+        "word": "SEE",
+        "start": 18.94,
+        "end": 19.06,
+        "startFrame": 568,
+        "endFrame": 572
+      },
+      {
+        "word": "HOW",
+        "start": 19.06,
+        "end": 19.28,
+        "startFrame": 572,
+        "endFrame": 578
+      },
+      {
+        "word": "FAR",
+        "start": 19.28,
+        "end": 19.48,
+        "startFrame": 578,
+        "endFrame": 584
+      }
+    ]
+  },
+  {
+    "text": "HE ASCENDS. STEP ONE,",
+    "start": 19.48,
+    "end": 20.8,
+    "startFrame": 584,
+    "endFrame": 624,
+    "words": [
+      {
+        "word": "HE",
+        "start": 19.48,
+        "end": 19.64,
+        "startFrame": 584,
+        "endFrame": 589
+      },
+      {
+        "word": "ASCENDS.",
+        "start": 19.64,
+        "end": 19.96,
+        "startFrame": 589,
+        "endFrame": 599
+      },
+      {
+        "word": "STEP",
+        "start": 20.56,
+        "end": 20.6,
+        "startFrame": 617,
+        "endFrame": 618
+      },
+      {
+        "word": "ONE,",
+        "start": 20.6,
+        "end": 20.8,
+        "startFrame": 618,
+        "endFrame": 624
+      }
+    ]
+  },
+  {
+    "text": "DEEP STEAM DETOXIFICATION AND",
+    "start": 21.28,
+    "end": 22.8,
+    "startFrame": 638,
+    "endFrame": 684,
+    "words": [
+      {
+        "word": "DEEP",
+        "start": 21.28,
+        "end": 21.28,
+        "startFrame": 638,
+        "endFrame": 638
+      },
+      {
+        "word": "STEAM",
+        "start": 21.28,
+        "end": 21.58,
+        "startFrame": 638,
+        "endFrame": 647
+      },
+      {
+        "word": "DETOXIFICATION",
+        "start": 21.58,
+        "end": 22.3,
+        "startFrame": 647,
+        "endFrame": 669
+      },
+      {
+        "word": "AND",
+        "start": 22.3,
+        "end": 22.8,
+        "startFrame": 669,
+        "endFrame": 684
+      }
+    ]
+  },
+  {
+    "text": "COLD COMPRESSION TO FLUSH",
+    "start": 22.8,
+    "end": 24.02,
+    "startFrame": 684,
+    "endFrame": 721,
+    "words": [
+      {
+        "word": "COLD",
+        "start": 22.8,
+        "end": 23.02,
+        "startFrame": 684,
+        "endFrame": 691
+      },
+      {
+        "word": "COMPRESSION",
+        "start": 23.02,
+        "end": 23.42,
+        "startFrame": 691,
+        "endFrame": 703
+      },
+      {
+        "word": "TO",
+        "start": 23.42,
+        "end": 23.84,
+        "startFrame": 703,
+        "endFrame": 715
+      },
+      {
+        "word": "FLUSH",
+        "start": 23.84,
+        "end": 24.02,
+        "startFrame": 715,
+        "endFrame": 721
+      }
+    ]
+  },
+  {
+    "text": "OUT THE CAVE'S SOOT.",
+    "start": 24.02,
+    "end": 24.94,
+    "startFrame": 721,
+    "endFrame": 748,
+    "words": [
+      {
+        "word": "OUT",
+        "start": 24.02,
+        "end": 24.28,
+        "startFrame": 721,
+        "endFrame": 728
+      },
+      {
+        "word": "THE",
+        "start": 24.28,
+        "end": 24.4,
+        "startFrame": 728,
+        "endFrame": 732
+      },
+      {
+        "word": "CAVE'S",
+        "start": 24.4,
+        "end": 24.74,
+        "startFrame": 732,
+        "endFrame": 742
+      },
+      {
+        "word": "SOOT.",
+        "start": 24.74,
+        "end": 24.94,
+        "startFrame": 742,
+        "endFrame": 748
+      }
+    ]
+  },
+  {
+    "text": "PUFFINESS VANISHES, UNLOCKING LUSTROUS,",
+    "start": 25.36,
+    "end": 27.36,
+    "startFrame": 761,
+    "endFrame": 821,
+    "words": [
+      {
+        "word": "PUFFINESS",
+        "start": 25.36,
+        "end": 25.6,
+        "startFrame": 761,
+        "endFrame": 768
+      },
+      {
+        "word": "VANISHES,",
+        "start": 25.6,
+        "end": 26.02,
+        "startFrame": 768,
+        "endFrame": 781
+      },
+      {
+        "word": "UNLOCKING",
+        "start": 26.54,
+        "end": 26.76,
+        "startFrame": 796,
+        "endFrame": 803
+      },
+      {
+        "word": "LUSTROUS,",
+        "start": 26.76,
+        "end": 27.36,
+        "startFrame": 803,
+        "endFrame": 821
+      }
+    ]
+  },
+  {
+    "text": "CLEAN, VIBRANT EMERALD GLASS",
+    "start": 27.36,
+    "end": 28.82,
+    "startFrame": 821,
+    "endFrame": 865,
+    "words": [
+      {
+        "word": "CLEAN,",
+        "start": 27.36,
+        "end": 27.66,
+        "startFrame": 821,
+        "endFrame": 830
+      },
+      {
+        "word": "VIBRANT",
+        "start": 27.92,
+        "end": 28.2,
+        "startFrame": 838,
+        "endFrame": 846
+      },
+      {
+        "word": "EMERALD",
+        "start": 28.2,
+        "end": 28.64,
+        "startFrame": 846,
+        "endFrame": 859
+      },
+      {
+        "word": "GLASS",
+        "start": 28.64,
+        "end": 28.82,
+        "startFrame": 859,
+        "endFrame": 865
+      }
+    ]
+  },
+  {
+    "text": "FUR. HIS ARISTOCRATIC FELINE",
+    "start": 28.82,
+    "end": 30.72,
+    "startFrame": 865,
+    "endFrame": 922,
+    "words": [
+      {
+        "word": "FUR.",
+        "start": 28.82,
+        "end": 29.14,
+        "startFrame": 865,
+        "endFrame": 874
+      },
+      {
+        "word": "HIS",
+        "start": 29.14,
+        "end": 29.72,
+        "startFrame": 874,
+        "endFrame": 892
+      },
+      {
+        "word": "ARISTOCRATIC",
+        "start": 29.72,
+        "end": 30.3,
+        "startFrame": 892,
+        "endFrame": 909
+      },
+      {
+        "word": "FELINE",
+        "start": 30.3,
+        "end": 30.72,
+        "startFrame": 909,
+        "endFrame": 922
+      }
+    ]
+  },
+  {
+    "text": "BONE STRUCTURE AWAKENS, JUMPING",
+    "start": 30.72,
+    "end": 32.36,
+    "startFrame": 922,
+    "endFrame": 971,
+    "words": [
+      {
+        "word": "BONE",
+        "start": 30.72,
+        "end": 30.98,
+        "startFrame": 922,
+        "endFrame": 929
+      },
+      {
+        "word": "STRUCTURE",
+        "start": 30.98,
+        "end": 31.32,
+        "startFrame": 929,
+        "endFrame": 940
+      },
+      {
+        "word": "AWAKENS,",
+        "start": 31.32,
+        "end": 31.94,
+        "startFrame": 940,
+        "endFrame": 958
+      },
+      {
+        "word": "JUMPING",
+        "start": 32.2,
+        "end": 32.36,
+        "startFrame": 966,
+        "endFrame": 971
+      }
+    ]
+  },
+  {
+    "text": "HIM STRAIGHT TO A",
+    "start": 32.36,
+    "end": 33.1,
+    "startFrame": 971,
+    "endFrame": 993,
+    "words": [
+      {
+        "word": "HIM",
+        "start": 32.36,
+        "end": 32.6,
+        "startFrame": 971,
+        "endFrame": 978
+      },
+      {
+        "word": "STRAIGHT",
+        "start": 32.6,
+        "end": 32.82,
+        "startFrame": 978,
+        "endFrame": 985
+      },
+      {
+        "word": "TO",
+        "start": 32.82,
+        "end": 33.04,
+        "startFrame": 985,
+        "endFrame": 991
+      },
+      {
+        "word": "A",
+        "start": 33.04,
+        "end": 33.1,
+        "startFrame": 991,
+        "endFrame": 993
+      }
+    ]
+  },
+  {
+    "text": "FOUR. FIVE IN C",
+    "start": 33.1,
+    "end": 34.64,
+    "startFrame": 993,
+    "endFrame": 1039,
+    "words": [
+      {
+        "word": "FOUR.",
+        "start": 33.1,
+        "end": 33.3,
+        "startFrame": 993,
+        "endFrame": 999
+      },
+      {
+        "word": "FIVE",
+        "start": 33.82,
+        "end": 34.24,
+        "startFrame": 1015,
+        "endFrame": 1027
+      },
+      {
+        "word": "IN",
+        "start": 34.24,
+        "end": 34.44,
+        "startFrame": 1027,
+        "endFrame": 1033
+      },
+      {
+        "word": "C",
+        "start": 34.44,
+        "end": 34.64,
+        "startFrame": 1033,
+        "endFrame": 1039
+      }
+    ]
+  },
+  {
+    "text": "-TIER. STEP TWO, THE",
+    "start": 34.64,
+    "end": 36.08,
+    "startFrame": 1039,
+    "endFrame": 1082,
+    "words": [
+      {
+        "word": "-TIER.",
+        "start": 34.64,
+        "end": 34.98,
+        "startFrame": 1039,
+        "endFrame": 1049
+      },
+      {
+        "word": "STEP",
+        "start": 35.42,
+        "end": 35.56,
+        "startFrame": 1063,
+        "endFrame": 1067
+      },
+      {
+        "word": "TWO,",
+        "start": 35.56,
+        "end": 35.82,
+        "startFrame": 1067,
+        "endFrame": 1075
+      },
+      {
+        "word": "THE",
+        "start": 35.98,
+        "end": 36.08,
+        "startFrame": 1079,
+        "endFrame": 1082
+      }
+    ]
+  },
+  {
+    "text": "HOVEL -CONQUERING MANDIBLE. TONGUE",
+    "start": 36.08,
+    "end": 37.92,
+    "startFrame": 1082,
+    "endFrame": 1138,
+    "words": [
+      {
+        "word": "HOVEL",
+        "start": 36.08,
+        "end": 36.4,
+        "startFrame": 1082,
+        "endFrame": 1092
+      },
+      {
+        "word": "-CONQUERING",
+        "start": 36.4,
+        "end": 36.84,
+        "startFrame": 1092,
+        "endFrame": 1105
+      },
+      {
+        "word": "MANDIBLE.",
+        "start": 36.84,
+        "end": 37.28,
+        "startFrame": 1105,
+        "endFrame": 1118
+      },
+      {
+        "word": "TONGUE",
+        "start": 37.68,
+        "end": 37.92,
+        "startFrame": 1130,
+        "endFrame": 1138
+      }
+    ]
+  },
+  {
+    "text": "POSTURE AND FORWARD FACIAL",
+    "start": 37.92,
+    "end": 39.0,
+    "startFrame": 1138,
+    "endFrame": 1170,
+    "words": [
+      {
+        "word": "POSTURE",
+        "start": 37.92,
+        "end": 38.2,
+        "startFrame": 1138,
+        "endFrame": 1146
+      },
+      {
+        "word": "AND",
+        "start": 38.2,
+        "end": 38.44,
+        "startFrame": 1146,
+        "endFrame": 1153
+      },
+      {
+        "word": "FORWARD",
+        "start": 38.44,
+        "end": 38.64,
+        "startFrame": 1153,
+        "endFrame": 1159
+      },
+      {
+        "word": "FACIAL",
+        "start": 38.64,
+        "end": 39.0,
+        "startFrame": 1159,
+        "endFrame": 1170
+      }
+    ]
+  },
+  {
+    "text": "GROWTH, SCULPT A RAZOR",
+    "start": 39.0,
+    "end": 40.36,
+    "startFrame": 1170,
+    "endFrame": 1211,
+    "words": [
+      {
+        "word": "GROWTH,",
+        "start": 39.0,
+        "end": 39.44,
+        "startFrame": 1170,
+        "endFrame": 1183
+      },
+      {
+        "word": "SCULPT",
+        "start": 39.8,
+        "end": 40.02,
+        "startFrame": 1194,
+        "endFrame": 1201
+      },
+      {
+        "word": "A",
+        "start": 40.02,
+        "end": 40.24,
+        "startFrame": 1201,
+        "endFrame": 1207
+      },
+      {
+        "word": "RAZOR",
+        "start": 40.24,
+        "end": 40.36,
+        "startFrame": 1207,
+        "endFrame": 1211
+      }
+    ]
+  },
+  {
+    "text": "-SHARP SQUARE JAW AND",
+    "start": 40.36,
+    "end": 41.76,
+    "startFrame": 1211,
+    "endFrame": 1253,
+    "words": [
+      {
+        "word": "-SHARP",
+        "start": 40.36,
+        "end": 40.78,
+        "startFrame": 1211,
+        "endFrame": 1223
+      },
+      {
+        "word": "SQUARE",
+        "start": 40.78,
+        "end": 41.06,
+        "startFrame": 1223,
+        "endFrame": 1232
+      },
+      {
+        "word": "JAW",
+        "start": 41.06,
+        "end": 41.36,
+        "startFrame": 1232,
+        "endFrame": 1241
+      },
+      {
+        "word": "AND",
+        "start": 41.36,
+        "end": 41.76,
+        "startFrame": 1241,
+        "endFrame": 1253
+      }
+    ]
+  },
+  {
+    "text": "CLEAN MASCULINE CHIN TAPER.",
+    "start": 41.76,
+    "end": 43.32,
+    "startFrame": 1253,
+    "endFrame": 1300,
+    "words": [
+      {
+        "word": "CLEAN",
+        "start": 41.76,
+        "end": 41.96,
+        "startFrame": 1253,
+        "endFrame": 1259
+      },
+      {
+        "word": "MASCULINE",
+        "start": 41.96,
+        "end": 42.5,
+        "startFrame": 1259,
+        "endFrame": 1275
+      },
+      {
+        "word": "CHIN",
+        "start": 42.5,
+        "end": 42.84,
+        "startFrame": 1275,
+        "endFrame": 1285
+      },
+      {
+        "word": "TAPER.",
+        "start": 42.84,
+        "end": 43.32,
+        "startFrame": 1285,
+        "endFrame": 1300
+      }
+    ]
+  },
+  {
+    "text": "ZERO SUBMENTAL SOFTNESS LEFT.",
+    "start": 43.76,
+    "end": 45.2,
+    "startFrame": 1313,
+    "endFrame": 1356,
+    "words": [
+      {
+        "word": "ZERO",
+        "start": 43.76,
+        "end": 43.96,
+        "startFrame": 1313,
+        "endFrame": 1319
+      },
+      {
+        "word": "SUBMENTAL",
+        "start": 43.96,
+        "end": 44.4,
+        "startFrame": 1319,
+        "endFrame": 1332
+      },
+      {
+        "word": "SOFTNESS",
+        "start": 44.4,
+        "end": 45.0,
+        "startFrame": 1332,
+        "endFrame": 1350
+      },
+      {
+        "word": "LEFT.",
+        "start": 45.0,
+        "end": 45.2,
+        "startFrame": 1350,
+        "endFrame": 1356
+      }
+    ]
+  },
+  {
+    "text": "NOW HE IS LOCKED",
+    "start": 45.74,
+    "end": 46.28,
+    "startFrame": 1372,
+    "endFrame": 1388,
+    "words": [
+      {
+        "word": "NOW",
+        "start": 45.74,
+        "end": 45.8,
+        "startFrame": 1372,
+        "endFrame": 1374
+      },
+      {
+        "word": "HE",
+        "start": 45.8,
+        "end": 45.96,
+        "startFrame": 1374,
+        "endFrame": 1379
+      },
+      {
+        "word": "IS",
+        "start": 45.96,
+        "end": 46.06,
+        "startFrame": 1379,
+        "endFrame": 1382
+      },
+      {
+        "word": "LOCKED",
+        "start": 46.06,
+        "end": 46.28,
+        "startFrame": 1382,
+        "endFrame": 1388
+      }
+    ]
+  },
+  {
+    "text": "IN AT A SIX,",
+    "start": 46.28,
+    "end": 46.84,
+    "startFrame": 1388,
+    "endFrame": 1405,
+    "words": [
+      {
+        "word": "IN",
+        "start": 46.28,
+        "end": 46.5,
+        "startFrame": 1388,
+        "endFrame": 1395
+      },
+      {
+        "word": "AT",
+        "start": 46.5,
+        "end": 46.58,
+        "startFrame": 1395,
+        "endFrame": 1397
+      },
+      {
+        "word": "A",
+        "start": 46.58,
+        "end": 46.64,
+        "startFrame": 1397,
+        "endFrame": 1399
+      },
+      {
+        "word": "SIX,",
+        "start": 46.64,
+        "end": 46.84,
+        "startFrame": 1399,
+        "endFrame": 1405
+      }
+    ]
+  },
+  {
+    "text": "FIVE IN B -TIER.",
+    "start": 47.2,
+    "end": 48.02,
+    "startFrame": 1416,
+    "endFrame": 1441,
+    "words": [
+      {
+        "word": "FIVE",
+        "start": 47.2,
+        "end": 47.46,
+        "startFrame": 1416,
+        "endFrame": 1424
+      },
+      {
+        "word": "IN",
+        "start": 47.46,
+        "end": 47.68,
+        "startFrame": 1424,
+        "endFrame": 1430
+      },
+      {
+        "word": "B",
+        "start": 47.68,
+        "end": 47.84,
+        "startFrame": 1430,
+        "endFrame": 1435
+      },
+      {
+        "word": "-TIER.",
+        "start": 47.84,
+        "end": 48.02,
+        "startFrame": 1435,
+        "endFrame": 1441
+      }
+    ]
+  },
+  {
+    "text": "STEP THREE, THE HOLIDAY",
+    "start": 48.66,
+    "end": 49.56,
+    "startFrame": 1460,
+    "endFrame": 1487,
+    "words": [
+      {
+        "word": "STEP",
+        "start": 48.66,
+        "end": 48.76,
+        "startFrame": 1460,
+        "endFrame": 1463
+      },
+      {
+        "word": "THREE,",
+        "start": 48.76,
+        "end": 49.06,
+        "startFrame": 1463,
+        "endFrame": 1472
+      },
+      {
+        "word": "THE",
+        "start": 49.2,
+        "end": 49.3,
+        "startFrame": 1476,
+        "endFrame": 1479
+      },
+      {
+        "word": "HOLIDAY",
+        "start": 49.3,
+        "end": 49.56,
+        "startFrame": 1479,
+        "endFrame": 1487
+      }
+    ]
+  },
+  {
+    "text": "HUNTER GAZE. WE DROP",
+    "start": 49.56,
+    "end": 51.08,
+    "startFrame": 1487,
+    "endFrame": 1532,
+    "words": [
+      {
+        "word": "HUNTER",
+        "start": 49.56,
+        "end": 49.92,
+        "startFrame": 1487,
+        "endFrame": 1498
+      },
+      {
+        "word": "GAZE.",
+        "start": 49.92,
+        "end": 50.24,
+        "startFrame": 1498,
+        "endFrame": 1507
+      },
+      {
+        "word": "WE",
+        "start": 50.88,
+        "end": 50.94,
+        "startFrame": 1526,
+        "endFrame": 1528
+      },
+      {
+        "word": "DROP",
+        "start": 50.94,
+        "end": 51.08,
+        "startFrame": 1528,
+        "endFrame": 1532
+      }
+    ]
+  },
+  {
+    "text": "THE BROW RIDGE, ELIMINATE",
+    "start": 51.08,
+    "end": 52.46,
+    "startFrame": 1532,
+    "endFrame": 1574,
+    "words": [
+      {
+        "word": "THE",
+        "start": 51.08,
+        "end": 51.28,
+        "startFrame": 1532,
+        "endFrame": 1538
+      },
+      {
+        "word": "BROW",
+        "start": 51.28,
+        "end": 51.44,
+        "startFrame": 1538,
+        "endFrame": 1543
+      },
+      {
+        "word": "RIDGE,",
+        "start": 51.44,
+        "end": 51.84,
+        "startFrame": 1543,
+        "endFrame": 1555
+      },
+      {
+        "word": "ELIMINATE",
+        "start": 52.28,
+        "end": 52.46,
+        "startFrame": 1568,
+        "endFrame": 1574
+      }
+    ]
+  },
+  {
+    "text": "UPPER EYELID EXPOSURE AND",
+    "start": 52.46,
+    "end": 54.06,
+    "startFrame": 1574,
+    "endFrame": 1622,
+    "words": [
+      {
+        "word": "UPPER",
+        "start": 52.46,
+        "end": 52.82,
+        "startFrame": 1574,
+        "endFrame": 1585
+      },
+      {
+        "word": "EYELID",
+        "start": 52.82,
+        "end": 53.24,
+        "startFrame": 1585,
+        "endFrame": 1597
+      },
+      {
+        "word": "EXPOSURE",
+        "start": 53.24,
+        "end": 53.5,
+        "startFrame": 1597,
+        "endFrame": 1605
+      },
+      {
+        "word": "AND",
+        "start": 53.5,
+        "end": 54.06,
+        "startFrame": 1605,
+        "endFrame": 1622
+      }
+    ]
+  },
+  {
+    "text": "LOCK IN AN INTENSE",
+    "start": 54.06,
+    "end": 54.8,
+    "startFrame": 1622,
+    "endFrame": 1644,
+    "words": [
+      {
+        "word": "LOCK",
+        "start": 54.06,
+        "end": 54.26,
+        "startFrame": 1622,
+        "endFrame": 1628
+      },
+      {
+        "word": "IN",
+        "start": 54.26,
+        "end": 54.48,
+        "startFrame": 1628,
+        "endFrame": 1634
+      },
+      {
+        "word": "AN",
+        "start": 54.48,
+        "end": 54.56,
+        "startFrame": 1634,
+        "endFrame": 1637
+      },
+      {
+        "word": "INTENSE",
+        "start": 54.56,
+        "end": 54.8,
+        "startFrame": 1637,
+        "endFrame": 1644
+      }
+    ]
+  },
+  {
+    "text": "POSITIVE CANDLE TILT. THOSE",
+    "start": 54.8,
+    "end": 56.8,
+    "startFrame": 1644,
+    "endFrame": 1704,
+    "words": [
+      {
+        "word": "POSITIVE",
+        "start": 54.8,
+        "end": 55.4,
+        "startFrame": 1644,
+        "endFrame": 1662
+      },
+      {
+        "word": "CANDLE",
+        "start": 55.4,
+        "end": 55.82,
+        "startFrame": 1662,
+        "endFrame": 1675
+      },
+      {
+        "word": "TILT.",
+        "start": 55.82,
+        "end": 56.1,
+        "startFrame": 1675,
+        "endFrame": 1683
+      },
+      {
+        "word": "THOSE",
+        "start": 56.6,
+        "end": 56.8,
+        "startFrame": 1698,
+        "endFrame": 1704
+      }
+    ]
+  },
+  {
+    "text": "BITTER PREY EYES ARE",
+    "start": 56.8,
+    "end": 57.88,
+    "startFrame": 1704,
+    "endFrame": 1736,
+    "words": [
+      {
+        "word": "BITTER",
+        "start": 56.8,
+        "end": 57.0,
+        "startFrame": 1704,
+        "endFrame": 1710
+      },
+      {
+        "word": "PREY",
+        "start": 57.0,
+        "end": 57.24,
+        "startFrame": 1710,
+        "endFrame": 1717
+      },
+      {
+        "word": "EYES",
+        "start": 57.24,
+        "end": 57.7,
+        "startFrame": 1717,
+        "endFrame": 1731
+      },
+      {
+        "word": "ARE",
+        "start": 57.7,
+        "end": 57.88,
+        "startFrame": 1731,
+        "endFrame": 1736
+      }
+    ]
+  },
+  {
+    "text": "NOW PIERCING YELLOW HOODED",
+    "start": 57.88,
+    "end": 59.22,
+    "startFrame": 1736,
+    "endFrame": 1777,
+    "words": [
+      {
+        "word": "NOW",
+        "start": 57.88,
+        "end": 58.06,
+        "startFrame": 1736,
+        "endFrame": 1742
+      },
+      {
+        "word": "PIERCING",
+        "start": 58.06,
+        "end": 58.34,
+        "startFrame": 1742,
+        "endFrame": 1750
+      },
+      {
+        "word": "YELLOW",
+        "start": 58.34,
+        "end": 58.8,
+        "startFrame": 1750,
+        "endFrame": 1764
+      },
+      {
+        "word": "HOODED",
+        "start": 58.8,
+        "end": 59.22,
+        "startFrame": 1764,
+        "endFrame": 1777
+      }
+    ]
+  },
+  {
+    "text": "HUNTER EYES WITH AN",
+    "start": 59.22,
+    "end": 60.42,
+    "startFrame": 1777,
+    "endFrame": 1813,
+    "words": [
+      {
+        "word": "HUNTER",
+        "start": 59.22,
+        "end": 59.38,
+        "startFrame": 1777,
+        "endFrame": 1781
+      },
+      {
+        "word": "EYES",
+        "start": 59.38,
+        "end": 59.84,
+        "startFrame": 1781,
+        "endFrame": 1795
+      },
+      {
+        "word": "WITH",
+        "start": 59.84,
+        "end": 60.32,
+        "startFrame": 1795,
+        "endFrame": 1810
+      },
+      {
+        "word": "AN",
+        "start": 60.32,
+        "end": 60.42,
+        "startFrame": 1810,
+        "endFrame": 1813
+      }
+    ]
+  },
+  {
+    "text": "INTOXICATING CHARISMATIC STARE. THAT",
+    "start": 60.42,
+    "end": 62.88,
+    "startFrame": 1813,
+    "endFrame": 1886,
+    "words": [
+      {
+        "word": "INTOXICATING",
+        "start": 60.42,
+        "end": 61.28,
+        "startFrame": 1813,
+        "endFrame": 1838
+      },
+      {
+        "word": "CHARISMATIC",
+        "start": 61.28,
+        "end": 61.58,
+        "startFrame": 1838,
+        "endFrame": 1847
+      },
+      {
+        "word": "STARE.",
+        "start": 61.58,
+        "end": 62.22,
+        "startFrame": 1847,
+        "endFrame": 1867
+      },
+      {
+        "word": "THAT",
+        "start": 62.82,
+        "end": 62.88,
+        "startFrame": 1885,
+        "endFrame": 1886
+      }
+    ]
+  },
+  {
+    "text": "IS AN INSTANT JUMP",
+    "start": 62.88,
+    "end": 63.64,
+    "startFrame": 1886,
+    "endFrame": 1909,
+    "words": [
+      {
+        "word": "IS",
+        "start": 62.88,
+        "end": 62.98,
+        "startFrame": 1886,
+        "endFrame": 1889
+      },
+      {
+        "word": "AN",
+        "start": 62.98,
+        "end": 63.1,
+        "startFrame": 1889,
+        "endFrame": 1893
+      },
+      {
+        "word": "INSTANT",
+        "start": 63.1,
+        "end": 63.36,
+        "startFrame": 1893,
+        "endFrame": 1901
+      },
+      {
+        "word": "JUMP",
+        "start": 63.36,
+        "end": 63.64,
+        "startFrame": 1901,
+        "endFrame": 1909
+      }
+    ]
+  },
+  {
+    "text": "TO AN EIGHT, ZERO",
+    "start": 63.64,
+    "end": 64.72,
+    "startFrame": 1909,
+    "endFrame": 1942,
+    "words": [
+      {
+        "word": "TO",
+        "start": 63.64,
+        "end": 63.84,
+        "startFrame": 1909,
+        "endFrame": 1915
+      },
+      {
+        "word": "AN",
+        "start": 63.84,
+        "end": 63.94,
+        "startFrame": 1915,
+        "endFrame": 1918
+      },
+      {
+        "word": "EIGHT,",
+        "start": 63.94,
+        "end": 64.08,
+        "startFrame": 1918,
+        "endFrame": 1922
+      },
+      {
+        "word": "ZERO",
+        "start": 64.36,
+        "end": 64.72,
+        "startFrame": 1931,
+        "endFrame": 1942
+      }
+    ]
+  },
+  {
+    "text": "AND EIGHT -TIER. FINALLY,",
+    "start": 64.72,
+    "end": 66.04,
+    "startFrame": 1942,
+    "endFrame": 1981,
+    "words": [
+      {
+        "word": "AND",
+        "start": 64.72,
+        "end": 64.92,
+        "startFrame": 1942,
+        "endFrame": 1948
+      },
+      {
+        "word": "EIGHT",
+        "start": 64.92,
+        "end": 65.04,
+        "startFrame": 1948,
+        "endFrame": 1951
+      },
+      {
+        "word": "-TIER.",
+        "start": 65.04,
+        "end": 65.34,
+        "startFrame": 1951,
+        "endFrame": 1960
+      },
+      {
+        "word": "FINALLY,",
+        "start": 65.7,
+        "end": 66.04,
+        "startFrame": 1971,
+        "endFrame": 1981
+      }
+    ]
+  },
+  {
+    "text": "THE AESTHETIC SYNERGY. TAILORED",
+    "start": 66.12,
+    "end": 67.9,
+    "startFrame": 1984,
+    "endFrame": 2037,
+    "words": [
+      {
+        "word": "THE",
+        "start": 66.12,
+        "end": 66.34,
+        "startFrame": 1984,
+        "endFrame": 1990
+      },
+      {
+        "word": "AESTHETIC",
+        "start": 66.34,
+        "end": 66.56,
+        "startFrame": 1990,
+        "endFrame": 1997
+      },
+      {
+        "word": "SYNERGY.",
+        "start": 66.56,
+        "end": 67.08,
+        "startFrame": 1997,
+        "endFrame": 2012
+      },
+      {
+        "word": "TAILORED",
+        "start": 67.58,
+        "end": 67.9,
+        "startFrame": 2027,
+        "endFrame": 2037
+      }
+    ]
+  },
+  {
+    "text": "VELVET HOLIDAY COAT FRAMING,",
+    "start": 67.9,
+    "end": 69.34,
+    "startFrame": 2037,
+    "endFrame": 2080,
+    "words": [
+      {
+        "word": "VELVET",
+        "start": 67.9,
+        "end": 68.12,
+        "startFrame": 2037,
+        "endFrame": 2044
+      },
+      {
+        "word": "HOLIDAY",
+        "start": 68.12,
+        "end": 68.52,
+        "startFrame": 2044,
+        "endFrame": 2056
+      },
+      {
+        "word": "COAT",
+        "start": 68.52,
+        "end": 68.98,
+        "startFrame": 2056,
+        "endFrame": 2069
+      },
+      {
+        "word": "FRAMING,",
+        "start": 68.98,
+        "end": 69.34,
+        "startFrame": 2069,
+        "endFrame": 2080
+      }
+    ]
+  },
+  {
+    "text": "RAZOR -SHARP HOLLOW CHEEKBONES,",
+    "start": 69.8,
+    "end": 71.32,
+    "startFrame": 2094,
+    "endFrame": 2140,
+    "words": [
+      {
+        "word": "RAZOR",
+        "start": 69.8,
+        "end": 70.0,
+        "startFrame": 2094,
+        "endFrame": 2100
+      },
+      {
+        "word": "-SHARP",
+        "start": 70.0,
+        "end": 70.44,
+        "startFrame": 2100,
+        "endFrame": 2113
+      },
+      {
+        "word": "HOLLOW",
+        "start": 70.44,
+        "end": 70.68,
+        "startFrame": 2113,
+        "endFrame": 2120
+      },
+      {
+        "word": "CHEEKBONES,",
+        "start": 70.68,
+        "end": 71.32,
+        "startFrame": 2120,
+        "endFrame": 2140
+      }
+    ]
+  },
+  {
+    "text": "AND TEXTBOOK MOUNT CRUMPET",
+    "start": 71.8,
+    "end": 72.98,
+    "startFrame": 2154,
+    "endFrame": 2189,
+    "words": [
+      {
+        "word": "AND",
+        "start": 71.8,
+        "end": 71.9,
+        "startFrame": 2154,
+        "endFrame": 2157
+      },
+      {
+        "word": "TEXTBOOK",
+        "start": 71.9,
+        "end": 72.18,
+        "startFrame": 2157,
+        "endFrame": 2165
+      },
+      {
+        "word": "MOUNT",
+        "start": 72.18,
+        "end": 72.54,
+        "startFrame": 2165,
+        "endFrame": 2176
+      },
+      {
+        "word": "CRUMPET",
+        "start": 72.54,
+        "end": 72.98,
+        "startFrame": 2176,
+        "endFrame": 2189
+      }
+    ]
+  },
+  {
+    "text": "GOLDEN RATIO SYMMETRY. CINDY",
+    "start": 72.98,
+    "end": 74.9,
+    "startFrame": 2189,
+    "endFrame": 2247,
+    "words": [
+      {
+        "word": "GOLDEN",
+        "start": 72.98,
+        "end": 73.14,
+        "startFrame": 2189,
+        "endFrame": 2194
+      },
+      {
+        "word": "RATIO",
+        "start": 73.14,
+        "end": 73.56,
+        "startFrame": 2194,
+        "endFrame": 2207
+      },
+      {
+        "word": "SYMMETRY.",
+        "start": 73.56,
+        "end": 74.1,
+        "startFrame": 2207,
+        "endFrame": 2223
+      },
+      {
+        "word": "CINDY",
+        "start": 74.68,
+        "end": 74.9,
+        "startFrame": 2240,
+        "endFrame": 2247
+      }
+    ]
+  },
+  {
+    "text": "LU WHO IS STUNNED.",
+    "start": 74.9,
+    "end": 75.66,
+    "startFrame": 2247,
+    "endFrame": 2270,
+    "words": [
+      {
+        "word": "LU",
+        "start": 74.9,
+        "end": 75.12,
+        "startFrame": 2247,
+        "endFrame": 2254
+      },
+      {
+        "word": "WHO",
+        "start": 75.12,
+        "end": 75.34,
+        "startFrame": 2254,
+        "endFrame": 2260
+      },
+      {
+        "word": "IS",
+        "start": 75.34,
+        "end": 75.46,
+        "startFrame": 2260,
+        "endFrame": 2264
+      },
+      {
+        "word": "STUNNED.",
+        "start": 75.46,
+        "end": 75.66,
+        "startFrame": 2264,
+        "endFrame": 2270
+      }
+    ]
+  },
+  {
+    "text": "THE GRINCH JUST ACHIEVED",
+    "start": 76.22,
+    "end": 76.94,
+    "startFrame": 2287,
+    "endFrame": 2308,
+    "words": [
+      {
+        "word": "THE",
+        "start": 76.22,
+        "end": 76.28,
+        "startFrame": 2287,
+        "endFrame": 2288
+      },
+      {
+        "word": "GRINCH",
+        "start": 76.28,
+        "end": 76.5,
+        "startFrame": 2288,
+        "endFrame": 2295
+      },
+      {
+        "word": "JUST",
+        "start": 76.5,
+        "end": 76.7,
+        "startFrame": 2295,
+        "endFrame": 2301
+      },
+      {
+        "word": "ACHIEVED",
+        "start": 76.7,
+        "end": 76.94,
+        "startFrame": 2301,
+        "endFrame": 2308
+      }
+    ]
+  },
+  {
+    "text": "CERTIFIED HOVEL -SUPERIM -MOGGER",
+    "start": 76.94,
+    "end": 78.76,
+    "startFrame": 2308,
+    "endFrame": 2363,
+    "words": [
+      {
+        "word": "CERTIFIED",
+        "start": 76.94,
+        "end": 77.4,
+        "startFrame": 2308,
+        "endFrame": 2322
+      },
+      {
+        "word": "HOVEL",
+        "start": 77.4,
+        "end": 78.02,
+        "startFrame": 2322,
+        "endFrame": 2341
+      },
+      {
+        "word": "-SUPERIM",
+        "start": 78.02,
+        "end": 78.44,
+        "startFrame": 2341,
+        "endFrame": 2353
+      },
+      {
+        "word": "-MOGGER",
+        "start": 78.44,
+        "end": 78.76,
+        "startFrame": 2353,
+        "endFrame": 2363
+      }
+    ]
+  },
+  {
+    "text": "STATUS AT A NINE,",
+    "start": 78.76,
+    "end": 79.6,
+    "startFrame": 2363,
+    "endFrame": 2388,
+    "words": [
+      {
+        "word": "STATUS",
+        "start": 78.76,
+        "end": 78.96,
+        "startFrame": 2363,
+        "endFrame": 2369
+      },
+      {
+        "word": "AT",
+        "start": 78.96,
+        "end": 79.3,
+        "startFrame": 2369,
+        "endFrame": 2379
+      },
+      {
+        "word": "A",
+        "start": 79.3,
+        "end": 79.36,
+        "startFrame": 2379,
+        "endFrame": 2381
+      },
+      {
+        "word": "NINE,",
+        "start": 79.36,
+        "end": 79.6,
+        "startFrame": 2381,
+        "endFrame": 2388
+      }
+    ]
+  },
+  {
+    "text": "EIGHT IN ESTEER. FROM",
+    "start": 80.0,
+    "end": 81.46,
+    "startFrame": 2400,
+    "endFrame": 2444,
+    "words": [
+      {
+        "word": "EIGHT",
+        "start": 80.0,
+        "end": 80.26,
+        "startFrame": 2400,
+        "endFrame": 2408
+      },
+      {
+        "word": "IN",
+        "start": 80.26,
+        "end": 80.52,
+        "startFrame": 2408,
+        "endFrame": 2416
+      },
+      {
+        "word": "ESTEER.",
+        "start": 80.52,
+        "end": 81.0,
+        "startFrame": 2416,
+        "endFrame": 2430
+      },
+      {
+        "word": "FROM",
+        "start": 81.36,
+        "end": 81.46,
+        "startFrame": 2441,
+        "endFrame": 2444
+      }
+    ]
+  },
+  {
+    "text": "A 2 .0 D",
+    "start": 81.46,
+    "end": 82.48,
+    "startFrame": 2444,
+    "endFrame": 2474,
+    "words": [
+      {
+        "word": "A",
+        "start": 81.46,
+        "end": 81.54,
+        "startFrame": 2444,
+        "endFrame": 2446
+      },
+      {
+        "word": "2",
+        "start": 81.54,
+        "end": 81.68,
+        "startFrame": 2446,
+        "endFrame": 2450
+      },
+      {
+        "word": ".0",
+        "start": 81.68,
+        "end": 82.28,
+        "startFrame": 2450,
+        "endFrame": 2468
+      },
+      {
+        "word": "D",
+        "start": 82.28,
+        "end": 82.48,
+        "startFrame": 2468,
+        "endFrame": 2474
+      }
+    ]
+  },
+  {
+    "text": "-TIER TO A 9",
+    "start": 82.48,
+    "end": 83.14,
+    "startFrame": 2474,
+    "endFrame": 2494,
+    "words": [
+      {
+        "word": "-TIER",
+        "start": 82.48,
+        "end": 82.72,
+        "startFrame": 2474,
+        "endFrame": 2482
+      },
+      {
+        "word": "TO",
+        "start": 82.72,
+        "end": 82.88,
+        "startFrame": 2482,
+        "endFrame": 2486
+      },
+      {
+        "word": "A",
+        "start": 82.88,
+        "end": 82.92,
+        "startFrame": 2486,
+        "endFrame": 2488
+      },
+      {
+        "word": "9",
+        "start": 82.92,
+        "end": 83.14,
+        "startFrame": 2488,
+        "endFrame": 2494
+      }
+    ]
+  },
+  {
+    "text": ".8 ESTEER. PROOF THAT",
+    "start": 83.14,
+    "end": 84.94,
+    "startFrame": 2494,
+    "endFrame": 2548,
+    "words": [
+      {
+        "word": ".8",
+        "start": 83.14,
+        "end": 83.66,
+        "startFrame": 2494,
+        "endFrame": 2510
+      },
+      {
+        "word": "ESTEER.",
+        "start": 83.66,
+        "end": 84.22,
+        "startFrame": 2510,
+        "endFrame": 2527
+      },
+      {
+        "word": "PROOF",
+        "start": 84.22,
+        "end": 84.68,
+        "startFrame": 2527,
+        "endFrame": 2540
+      },
+      {
+        "word": "THAT",
+        "start": 84.68,
+        "end": 84.94,
+        "startFrame": 2540,
+        "endFrame": 2548
+      }
+    ]
+  },
+  {
+    "text": "YOU ARE NEVER COOKED,",
+    "start": 84.94,
+    "end": 85.6,
+    "startFrame": 2548,
+    "endFrame": 2568,
+    "words": [
+      {
+        "word": "YOU",
+        "start": 84.94,
+        "end": 85.04,
+        "startFrame": 2548,
+        "endFrame": 2551
+      },
+      {
+        "word": "ARE",
+        "start": 85.04,
+        "end": 85.16,
+        "startFrame": 2551,
+        "endFrame": 2555
+      },
+      {
+        "word": "NEVER",
+        "start": 85.16,
+        "end": 85.32,
+        "startFrame": 2555,
+        "endFrame": 2560
+      },
+      {
+        "word": "COOKED,",
+        "start": 85.32,
+        "end": 85.6,
+        "startFrame": 2560,
+        "endFrame": 2568
+      }
+    ]
+  },
+  {
+    "text": "YOU ARE JUST UNTUNED.",
+    "start": 85.92,
+    "end": 86.7,
+    "startFrame": 2578,
+    "endFrame": 2601,
+    "words": [
+      {
+        "word": "YOU",
+        "start": 85.92,
+        "end": 86.0,
+        "startFrame": 2578,
+        "endFrame": 2580
+      },
+      {
+        "word": "ARE",
+        "start": 86.0,
+        "end": 86.08,
+        "startFrame": 2580,
+        "endFrame": 2582
+      },
+      {
+        "word": "JUST",
+        "start": 86.08,
+        "end": 86.26,
+        "startFrame": 2582,
+        "endFrame": 2588
+      },
+      {
+        "word": "UNTUNED.",
+        "start": 86.26,
+        "end": 86.7,
+        "startFrame": 2588,
+        "endFrame": 2601
+      }
+    ]
+  },
+  {
+    "text": "COMMENT POTENTIAL AI BELOW",
+    "start": 87.48,
+    "end": 88.84,
+    "startFrame": 2624,
+    "endFrame": 2665,
+    "words": [
+      {
+        "word": "COMMENT",
+        "start": 87.48,
+        "end": 87.48,
+        "startFrame": 2624,
+        "endFrame": 2624
+      },
+      {
+        "word": "POTENTIAL",
+        "start": 87.48,
+        "end": 87.82,
+        "startFrame": 2624,
+        "endFrame": 2635
+      },
+      {
+        "word": "AI",
+        "start": 87.82,
+        "end": 88.34,
+        "startFrame": 2635,
+        "endFrame": 2650
+      },
+      {
+        "word": "BELOW",
+        "start": 88.34,
+        "end": 88.84,
+        "startFrame": 2650,
+        "endFrame": 2665
+      }
+    ]
+  },
+  {
+    "text": "TO SCAN YOUR FACIAL",
+    "start": 88.84,
+    "end": 89.64,
+    "startFrame": 2665,
+    "endFrame": 2689,
+    "words": [
+      {
+        "word": "TO",
+        "start": 88.84,
+        "end": 89.08,
+        "startFrame": 2665,
+        "endFrame": 2672
+      },
+      {
+        "word": "SCAN",
+        "start": 89.08,
+        "end": 89.28,
+        "startFrame": 2672,
+        "endFrame": 2678
+      },
+      {
+        "word": "YOUR",
+        "start": 89.28,
+        "end": 89.46,
+        "startFrame": 2678,
+        "endFrame": 2684
+      },
+      {
+        "word": "FACIAL",
+        "start": 89.46,
+        "end": 89.64,
+        "startFrame": 2684,
+        "endFrame": 2689
+      }
+    ]
+  },
+  {
+    "text": "RATING AND SEE YOUR",
+    "start": 89.64,
+    "end": 90.96,
+    "startFrame": 2689,
+    "endFrame": 2729,
+    "words": [
+      {
+        "word": "RATING",
+        "start": 89.64,
+        "end": 90.02,
+        "startFrame": 2689,
+        "endFrame": 2701
+      },
+      {
+        "word": "AND",
+        "start": 90.02,
+        "end": 90.64,
+        "startFrame": 2701,
+        "endFrame": 2719
+      },
+      {
+        "word": "SEE",
+        "start": 90.64,
+        "end": 90.8,
+        "startFrame": 2719,
+        "endFrame": 2724
+      },
+      {
+        "word": "YOUR",
+        "start": 90.8,
+        "end": 90.96,
+        "startFrame": 2724,
+        "endFrame": 2729
+      }
+    ]
+  },
+  {
+    "text": "TRUE GENETIC CEILING.",
+    "start": 90.96,
+    "end": 91.94,
+    "startFrame": 2729,
+    "endFrame": 2758,
+    "words": [
+      {
+        "word": "TRUE",
+        "start": 90.96,
+        "end": 91.18,
+        "startFrame": 2729,
+        "endFrame": 2735
+      },
+      {
+        "word": "GENETIC",
+        "start": 91.18,
+        "end": 91.46,
+        "startFrame": 2735,
+        "endFrame": 2744
+      },
+      {
+        "word": "CEILING.",
+        "start": 91.46,
+        "end": 91.94,
+        "startFrame": 2744,
+        "endFrame": 2758
+      }
+    ]
+  }
+]

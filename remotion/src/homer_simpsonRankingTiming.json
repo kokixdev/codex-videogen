@@ -1,0 +1,237 @@
+{
+  "audio": "homer-simpson-ranking/audio.mp3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2880,
+  "durationSec": 96.0,
+  "scenes": [
+    {
+      "id": "hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 598,
+      "activeTier": "D",
+      "activeScore": "2.0",
+      "callouts": [
+        {
+          "text": "DUFF BEER SODIUM BLOAT",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 30,
+          "end": 588
+        },
+        {
+          "text": "NORWOOD 10 HAIRLINE",
+          "target": {
+            "x": 520,
+            "y": 480
+          },
+          "label": {
+            "x": 780,
+            "y": 440
+          },
+          "start": 60,
+          "end": 588
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 598,
+      "endFrame": 1070,
+      "activeTier": "C",
+      "activeScore": "4.5",
+      "wipe": {
+        "start": 594,
+        "end": 616
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 643,
+        "end": 663
+      },
+      "callouts": [
+        {
+          "text": "GOLDEN GLASS GLOW",
+          "target": {
+            "x": 540,
+            "y": 890
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 623,
+          "end": 1060
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1070,
+      "endFrame": 1469,
+      "activeTier": "B",
+      "activeScore": "6.5",
+      "wipe": {
+        "start": 1066,
+        "end": 1088
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1115,
+        "end": 1135
+      },
+      "callouts": [
+        {
+          "text": "SHARP SQUARE JAW",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 1095,
+          "end": 1459
+        },
+        {
+          "text": "CLEAN SHADOW LINE",
+          "target": {
+            "x": 540,
+            "y": 890
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 1125,
+          "end": 1459
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1469,
+      "endFrame": 1972,
+      "activeTier": "A",
+      "activeScore": "8.0",
+      "wipe": {
+        "start": 1465,
+        "end": 1487
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1514,
+        "end": 1534
+      },
+      "callouts": [
+        {
+          "text": "HOODED HUNTER EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 1494,
+          "end": 1962
+        },
+        {
+          "text": "POSITIVE CANTHAL",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 1524,
+          "end": 1962
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1972,
+      "endFrame": 2451,
+      "activeTier": "S",
+      "activeScore": "9.8",
+      "wipe": {
+        "start": 1968,
+        "end": 1990
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2017,
+        "end": 2037
+      },
+      "callouts": [
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 1997,
+          "end": 2441
+        },
+        {
+          "text": "SPRINGFIELD APEX",
+          "target": {
+            "x": 540,
+            "y": 880
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 2027,
+          "end": 2441
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 2451,
+      "endFrame": 2620,
+      "summaryBoard": {
+        "start": 2451,
+        "glideStart": 2453,
+        "glideEnd": 2481
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 2620,
+      "endFrame": 2880,
+      "outroCTA": {
+        "start": 2620,
+        "badgeBounce": 2625,
+        "commentStagger": 15
+      }
+    }
+  ]
+}

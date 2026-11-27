@@ -1,0 +1,214 @@
+{
+  "fps": 30,
+  "totalFrames": 2446,
+  "durationSec": 81.52,
+  "audio": "loki-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 597,
+      "startFrame": 0,
+      "endFrame": 597,
+      "callouts": [
+        {
+          "text": "DUNGEON PALENESS",
+          "target": {
+            "x": 560,
+            "y": 620
+          },
+          "label": {
+            "x": 780,
+            "y": 600
+          },
+          "start": 30,
+          "end": 577
+        },
+        {
+          "text": "PREY EYES",
+          "target": {
+            "x": 620,
+            "y": 560
+          },
+          "label": {
+            "x": 780,
+            "y": 560
+          },
+          "start": 45,
+          "end": 577
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 597,
+      "end": 968,
+      "startFrame": 597,
+      "endFrame": 968,
+      "wipe": {
+        "start": 597,
+        "end": 625,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "RADIANT GLASS SKIN",
+          "target": {
+            "x": 620,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 680
+          },
+          "start": 622,
+          "end": 948
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 CHISELED JAW",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 968,
+      "end": 1349,
+      "startFrame": 968,
+      "endFrame": 1349,
+      "wipe": {
+        "start": 968,
+        "end": 996,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "LETHAL JAWLINE",
+          "target": {
+            "x": 640,
+            "y": 800
+          },
+          "label": {
+            "x": 780,
+            "y": 800
+          },
+          "start": 993,
+          "end": 1329
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 HUNTER GAZE",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1349,
+      "end": 1794,
+      "startFrame": 1349,
+      "endFrame": 1794,
+      "wipe": {
+        "start": 1349,
+        "end": 1377,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "EMERALD HUNTER GAZE",
+          "target": {
+            "x": 560,
+            "y": 570
+          },
+          "label": {
+            "x": 780,
+            "y": 570
+          },
+          "start": 1374,
+          "end": 1774
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 ASGARDIAN MOGGER",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 1794,
+      "end": 2152,
+      "startFrame": 1794,
+      "endFrame": 2152,
+      "wipe": {
+        "start": 1794,
+        "end": 1822,
+        "duration": 28
+      },
+      "callouts": [
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 610,
+            "y": 700
+          },
+          "label": {
+            "x": 780,
+            "y": 700
+          },
+          "start": 1819,
+          "end": 2132
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "tier": "S",
+      "score": "10",
+      "label": "THE ASCENSION",
+      "image": "tier_s.png",
+      "start": 2152,
+      "end": 2284,
+      "startFrame": 2152,
+      "endFrame": 2284
+    },
+    {
+      "id": "outro_cta",
+      "tier": "S",
+      "score": "10",
+      "label": "POTENTIAL AI",
+      "image": "tier_s.png",
+      "start": 2284,
+      "end": 2446,
+      "startFrame": 2284,
+      "endFrame": 2446
+    }
+  ]
+}

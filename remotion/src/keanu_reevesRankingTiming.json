@@ -1,0 +1,236 @@
+{
+  "fps": 30,
+  "totalFrames": 2583,
+  "audioDuration": 83.61333333333333,
+  "scenes": [
+    {
+      "id": "hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 560,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "COMBAT FATIGUE\nUNDEREYE BAGS",
+          "target": {
+            "x": 480,
+            "y": 620
+          },
+          "label": {
+            "x": 80,
+            "y": 560
+          },
+          "start": 45,
+          "end": 545
+        },
+        {
+          "text": "PATCHY BEARD\nDRYNESS",
+          "target": {
+            "x": 630,
+            "y": 920
+          },
+          "label": {
+            "x": 680,
+            "y": 800
+          },
+          "start": 90,
+          "end": 545
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 560,
+      "endFrame": 999,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 556,
+        "end": 578
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 858,
+        "end": 878
+      },
+      "callouts": [
+        {
+          "text": "HYDRATED GLASS\nSKIN RESET",
+          "target": {
+            "x": 630,
+            "y": 840
+          },
+          "label": {
+            "x": 680,
+            "y": 740
+          },
+          "start": 585,
+          "end": 984
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 999,
+      "endFrame": 1389,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 995,
+        "end": 1017
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1279,
+        "end": 1299
+      },
+      "callouts": [
+        {
+          "text": "TAILORED BEARD\nLINE",
+          "target": {
+            "x": 540,
+            "y": 960
+          },
+          "label": {
+            "x": 680,
+            "y": 900
+          },
+          "start": 1024,
+          "end": 1374
+        },
+        {
+          "text": "CHISELED JAW\nCONTOUR",
+          "target": {
+            "x": 500,
+            "y": 990
+          },
+          "label": {
+            "x": 80,
+            "y": 940
+          },
+          "start": 1054,
+          "end": 1374
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1389,
+      "endFrame": 1837,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1385,
+        "end": 1407
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1725,
+        "end": 1745
+      },
+      "callouts": [
+        {
+          "text": "BABA YAGA\nHUNTER GAZE",
+          "target": {
+            "x": 550,
+            "y": 560
+          },
+          "label": {
+            "x": 680,
+            "y": 480
+          },
+          "start": 1414,
+          "end": 1822
+        },
+        {
+          "text": "POSITIVE\nCANTHAL TILT",
+          "target": {
+            "x": 450,
+            "y": 560
+          },
+          "label": {
+            "x": 80,
+            "y": 500
+          },
+          "start": 1444,
+          "end": 1822
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1837,
+      "endFrame": 2276,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1833,
+        "end": 1855
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2166,
+        "end": 2186
+      },
+      "callouts": [
+        {
+          "text": "IMMORTAL ASSASSIN\nMOGGER",
+          "target": {
+            "x": 500,
+            "y": 380
+          },
+          "label": {
+            "x": 80,
+            "y": 320
+          },
+          "start": 1862,
+          "end": 2261
+        },
+        {
+          "text": "SCULPTED HOLLOW\nCHEEKBONES",
+          "target": {
+            "x": 640,
+            "y": 760
+          },
+          "label": {
+            "x": 680,
+            "y": 700
+          },
+          "start": 1892,
+          "end": 2261
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 2276,
+      "endFrame": 2346,
+      "summaryBoard": {
+        "start": 2276,
+        "glideStart": 2278,
+        "glideEnd": 2306,
+        "shimmerStart": 2311,
+        "shimmerEnd": 2371
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 2346,
+      "endFrame": 2583,
+      "outroCTA": {
+        "start": 2346,
+        "badgeBounce": 2351,
+        "commentStagger": 15
+      }
+    }
+  ]
+}

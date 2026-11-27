@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "scripts": {
+    "dev": "esbuild main.js --bundle --outfile=public/main.js --servedir=public",
+    "build": "esbuild main.js --bundle --outfile=public/main.js"
+  },
+  "type": "module",
+  "name": "bench-press-recreation"
+}

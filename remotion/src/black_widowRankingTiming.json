@@ -1,0 +1,265 @@
+{
+  "fps": 30,
+  "totalFrames": 2827,
+  "durationSec": 92.44,
+  "audio": "black-widow-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 610,
+      "startFrame": 0,
+      "endFrame": 610,
+      "callouts": [
+        {
+          "text": "TIRED PREY EYES",
+          "target": {
+            "x": 605,
+            "y": 595
+          },
+          "label": {
+            "x": 780,
+            "y": 570
+          },
+          "start": 35,
+          "end": 595
+        },
+        {
+          "text": "FACIAL BLOAT",
+          "target": {
+            "x": 650,
+            "y": 760
+          },
+          "label": {
+            "x": 780,
+            "y": 740
+          },
+          "start": 50,
+          "end": 595
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 610,
+      "end": 1109,
+      "startFrame": 610,
+      "endFrame": 1109,
+      "wipe": {
+        "start": 610,
+        "end": 634
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 631,
+        "end": 655
+      },
+      "callouts": [
+        {
+          "text": "PORCELAIN GLASS SKIN",
+          "target": {
+            "x": 640,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 725
+          },
+          "start": 630,
+          "end": 1094
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 SCULPTED JAW",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 1109,
+      "end": 1553,
+      "startFrame": 1109,
+      "endFrame": 1553,
+      "wipe": {
+        "start": 1109,
+        "end": 1133
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1130,
+        "end": 1154
+      },
+      "callouts": [
+        {
+          "text": "MANDIBULAR ANGLE",
+          "target": {
+            "x": 650,
+            "y": 830
+          },
+          "label": {
+            "x": 780,
+            "y": 800
+          },
+          "start": 1129,
+          "end": 1538
+        },
+        {
+          "text": "SHARP NECK CONTOUR",
+          "target": {
+            "x": 580,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 920
+          },
+          "start": 1135,
+          "end": 1538
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 FELINE HUNTER EYES",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1553,
+      "end": 2077,
+      "startFrame": 1553,
+      "endFrame": 2077,
+      "wipe": {
+        "start": 1553,
+        "end": 1577
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1574,
+        "end": 1598
+      },
+      "callouts": [
+        {
+          "text": "POSITIVE CANTHAL TILT",
+          "target": {
+            "x": 615,
+            "y": 500
+          },
+          "label": {
+            "x": 780,
+            "y": 475
+          },
+          "start": 1573,
+          "end": 2062
+        },
+        {
+          "text": "HOODED FELINE GAZE",
+          "target": {
+            "x": 570,
+            "y": 490
+          },
+          "label": {
+            "x": 780,
+            "y": 550
+          },
+          "start": 1579,
+          "end": 2062
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 MARVEL GODDESS",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 2077,
+      "end": 2385,
+      "startFrame": 2077,
+      "endFrame": 2385,
+      "wipe": {
+        "start": 2077,
+        "end": 2101
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2098,
+        "end": 2122
+      },
+      "callouts": [
+        {
+          "text": "CRIMSON FLOW WAVES",
+          "target": {
+            "x": 500,
+            "y": 240
+          },
+          "label": {
+            "x": 780,
+            "y": 160
+          },
+          "start": 2097,
+          "end": 2370
+        },
+        {
+          "text": "HOLLOW CHEEK SHADOWS",
+          "target": {
+            "x": 655,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 2103,
+          "end": 2370
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "start": 2385,
+      "end": 2620,
+      "startFrame": 2385,
+      "endFrame": 2620,
+      "activeScore": "10",
+      "activeTier": "S"
+    },
+    {
+      "id": "cta",
+      "start": 2620,
+      "end": 2827,
+      "startFrame": 2620,
+      "endFrame": 2827,
+      "activeScore": "10",
+      "activeTier": "S"
+    }
+  ]
+}

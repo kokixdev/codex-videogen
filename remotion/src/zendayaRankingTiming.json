@@ -1,0 +1,185 @@
+{
+  "fps": 30,
+  "totalFrames": 2366,
+  "audioDuration": 78.87466666666667,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 587,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "ADOLESCENT BREAKOUTS\nSPARSE BROWS",
+          "target": {
+            "x": 510,
+            "y": 620
+          },
+          "label": {
+            "x": 780,
+            "y": 600
+          },
+          "start": 30,
+          "end": 587
+        },
+        {
+          "text": "WIDE BULBOUS\nNOSE TIP",
+          "target": {
+            "x": 540,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 760
+          },
+          "start": 50,
+          "end": 587
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 587,
+      "endFrame": 916,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 587,
+        "end": 607
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 828,
+        "end": 846
+      },
+      "callouts": [
+        {
+          "text": "SALICYLIC BARRIER RESET\nGOLDEN GLASS SKIN",
+          "target": {
+            "x": 540,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 602,
+          "end": 916
+        }
+      ]
+    },
+    {
+      "id": "scene3_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 916,
+      "endFrame": 1296,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 916,
+        "end": 936
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1301,
+        "end": 1319
+      },
+      "callouts": [
+        {
+          "text": "SNATCHED NOSE CONTOUR\nGOLDEN RATIO TIP",
+          "target": {
+            "x": 540,
+            "y": 730
+          },
+          "label": {
+            "x": 780,
+            "y": 720
+          },
+          "start": 931,
+          "end": 1296
+        }
+      ]
+    },
+    {
+      "id": "scene4_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1296,
+      "endFrame": 1708,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1296,
+        "end": 1316
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1727,
+        "end": 1745
+      },
+      "callouts": [
+        {
+          "text": "FEATHERED RUNWAY BROWS\nFELINE SIREN EYES",
+          "target": {
+            "x": 520,
+            "y": 580
+          },
+          "label": {
+            "x": 780,
+            "y": 560
+          },
+          "start": 1311,
+          "end": 1708
+        }
+      ]
+    },
+    {
+      "id": "scene5_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1708,
+      "endFrame": 2130,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1708,
+        "end": 1728
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2082,
+        "end": 2100
+      },
+      "callouts": [
+        {
+          "text": "MET GALA SUPREME MOGGER\nARCHITECTURAL SYMMETRY",
+          "target": {
+            "x": 530,
+            "y": 540
+          },
+          "label": {
+            "x": 780,
+            "y": 520
+          },
+          "start": 1723,
+          "end": 2130
+        }
+      ]
+    },
+    {
+      "id": "scene6_summary",
+      "startFrame": 2130,
+      "endFrame": 2219
+    },
+    {
+      "id": "scene7_outro",
+      "startFrame": 2219,
+      "endFrame": 2366
+    }
+  ]
+}

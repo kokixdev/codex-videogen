@@ -1,0 +1,23 @@
+{
+  "character": "Marlon",
+  "episode": 4,
+  "storyDay": 27,
+  "title": "The Continental Divide (The Unibrow Pluck)",
+  "glowUpPercent": 10,
+  "visualState": {
+    "outfit": "towel",
+    "socksOn": true,
+    "skinTone": "#F5CCA6",
+    "eyebrowState": "two_brows",
+    "hasRedPluckMark": true,
+    "deodorized": true,
+    "stinkCloudOpacity": 0.22,
+    "flies": 2,
+    "unlockedItems": ["Irish Spring (used)", "Obama-era Old Spice Stick (applied)", "Clinton-era Kitchen Tweezers (used)"]
+  },
+  "nextEpisodeOptions": {
+    "episode": 5,
+    "storyDay": 26,
+    "options": ["SHAVE", "BRUSH"]
+  }
+}

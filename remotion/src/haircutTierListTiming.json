@@ -1,0 +1,217 @@
+{
+  "fps": 30,
+  "totalFrames": 1753,
+  "scenes": [
+    {
+      "id": "hook",
+      "haircut": "curly-shag.png",
+      "startFrame": 0,
+      "endFrame": 149,
+      "activeTier": null
+    },
+    {
+      "id": "fade",
+      "haircut": "skin-fade.png",
+      "prevHaircut": "curly-shag.png",
+      "startFrame": 149,
+      "endFrame": 428,
+      "wipe": {
+        "start": 145,
+        "end": 163
+      },
+      "cardDrop": {
+        "tier": "D",
+        "start": 397,
+        "end": 415
+      },
+      "callouts": [
+        {
+          "text": "SIDES DOWN\nTO SKIN",
+          "target": {
+            "x": 740,
+            "y": 560
+          },
+          "label": {
+            "x": 660,
+            "y": 220
+          },
+          "start": 161,
+          "end": 391
+        }
+      ]
+    },
+    {
+      "id": "buzz",
+      "haircut": "buzz-cut.png",
+      "prevHaircut": "skin-fade.png",
+      "startFrame": 428,
+      "endFrame": 655,
+      "wipe": {
+        "start": 424,
+        "end": 442
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 620,
+        "end": 638
+      },
+      "callouts": [
+        {
+          "text": "NOTHING LEFT\nON TOP",
+          "target": {
+            "x": 510,
+            "y": 320
+          },
+          "label": {
+            "x": 740,
+            "y": 200
+          },
+          "start": 440,
+          "end": 614
+        }
+      ]
+    },
+    {
+      "id": "crop",
+      "haircut": "textured-crop.png",
+      "prevHaircut": "buzz-cut.png",
+      "startFrame": 655,
+      "endFrame": 898,
+      "wipe": {
+        "start": 651,
+        "end": 669
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 864,
+        "end": 882
+      },
+      "callouts": [
+        {
+          "text": "FLAT ON TOP",
+          "target": {
+            "x": 540,
+            "y": 325
+          },
+          "label": {
+            "x": 740,
+            "y": 200
+          },
+          "start": 667,
+          "end": 745
+        },
+        {
+          "text": "HEAVY ON\nTHE SIDES",
+          "target": {
+            "x": 730,
+            "y": 465
+          },
+          "label": {
+            "x": 650,
+            "y": 220
+          },
+          "start": 750,
+          "end": 858
+        }
+      ]
+    },
+    {
+      "id": "curtains",
+      "haircut": "curtains.png",
+      "prevHaircut": "textured-crop.png",
+      "startFrame": 898,
+      "endFrame": 1127,
+      "wipe": {
+        "start": 894,
+        "end": 912
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1089,
+        "end": 1107
+      },
+      "callouts": [
+        {
+          "text": "STRAIGHT\nMIDDLE PART",
+          "target": {
+            "x": 540,
+            "y": 370
+          },
+          "label": {
+            "x": 740,
+            "y": 200
+          },
+          "start": 910,
+          "end": 1083
+        }
+      ]
+    },
+    {
+      "id": "shag",
+      "haircut": "curly-shag.png",
+      "prevHaircut": "curtains.png",
+      "startFrame": 1127,
+      "endFrame": 1519,
+      "wipe": {
+        "start": 1123,
+        "end": 1141
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 1477,
+        "end": 1495
+      },
+      "callouts": [
+        {
+          "text": "SCISSOR CUT",
+          "target": {
+            "x": 580,
+            "y": 310
+          },
+          "label": {
+            "x": 740,
+            "y": 190
+          },
+          "start": 1139,
+          "end": 1197
+        },
+        {
+          "text": "FRINGE AT\nTHE BROWS",
+          "target": {
+            "x": 515,
+            "y": 560
+          },
+          "label": {
+            "x": 740,
+            "y": 220
+          },
+          "start": 1202,
+          "end": 1277
+        },
+        {
+          "text": "FULL OVER\nTHE EARS",
+          "target": {
+            "x": 765,
+            "y": 680
+          },
+          "label": {
+            "x": 680,
+            "y": 220
+          },
+          "start": 1282,
+          "end": 1471
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 1519,
+      "endFrame": 1596
+    },
+    {
+      "id": "cta",
+      "startFrame": 1596,
+      "endFrame": 1753
+    }
+  ]
+}

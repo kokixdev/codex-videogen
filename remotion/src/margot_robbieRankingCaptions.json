@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "block_0",
+    "text": "could Margot Robbie ascend",
+    "startFrame": 0,
+    "endFrame": 31,
+    "words": [
+      {
+        "word": "could",
+        "start": 0.0,
+        "end": 0.1,
+        "startFrame": 0,
+        "endFrame": 3,
+        "confidence": 0.62
+      },
+      {
+        "word": "Margot",
+        "start": 0.1,
+        "end": 0.46,
+        "startFrame": 3,
+        "endFrame": 14,
+        "confidence": 0.35
+      },
+      {
+        "word": "Robbie",
+        "start": 0.46,
+        "end": 0.66,
+        "startFrame": 14,
+        "endFrame": 20,
+        "confidence": 0.93
+      },
+      {
+        "word": "ascend",
+        "start": 0.66,
+        "end": 1.02,
+        "startFrame": 20,
+        "endFrame": 31,
+        "confidence": 0.98
+      }
+    ]
+  },
+  {
+    "id": "block_1",
+    "text": "from tired puffy baseline",
+    "startFrame": 31,
+    "endFrame": 73,
+    "words": [
+      {
+        "word": "from",
+        "start": 1.02,
+        "end": 1.34,
+        "startFrame": 31,
+        "endFrame": 40,
+        "confidence": 1.0
+      },
+      {
+        "word": "tired",
+        "start": 1.34,
+        "end": 1.66,
+        "startFrame": 40,
+        "endFrame": 50,
+        "confidence": 0.8
+      },
+      {
+        "word": "puffy",
+        "start": 1.66,
+        "end": 2.1,
+        "startFrame": 50,
+        "endFrame": 63,
+        "confidence": 0.8
+      },
+      {
+        "word": "baseline",
+        "start": 2.1,
+        "end": 2.42,
+        "startFrame": 63,
+        "endFrame": 73,
+        "confidence": 0.82
+      }
+    ]
+  },
+  {
+    "id": "block_2",
+    "text": "to the ultimate high",
+    "startFrame": 73,
+    "endFrame": 113,
+    "words": [
+      {
+        "word": "to",
+        "start": 2.42,
+        "end": 3.08,
+        "startFrame": 73,
+        "endFrame": 92,
+        "confidence": 0.93
+      },
+      {
+        "word": "the",
+        "start": 3.08,
+        "end": 3.16,
+        "startFrame": 92,
+        "endFrame": 95,
+        "confidence": 1.0
+      },
+      {
+        "word": "ultimate",
+        "start": 3.16,
+        "end": 3.44,
+        "startFrame": 95,
+        "endFrame": 103,
+        "confidence": 0.98
+      },
+      {
+        "word": "high",
+        "start": 3.44,
+        "end": 3.76,
+        "startFrame": 103,
+        "endFrame": 113,
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "id": "block_3",
+    "text": "-fashion Barbie zenith. Right",
+    "startFrame": 113,
+    "endFrame": 165,
+    "words": [
+      {
+        "word": "-fashion",
+        "start": 3.76,
+        "end": 4.18,
+        "startFrame": 113,
+        "endFrame": 125,
+        "confidence": 0.78
+      },
+      {
+        "word": "Barbie",
+        "start": 4.18,
+        "end": 4.46,
+        "startFrame": 125,
+        "endFrame": 134,
+        "confidence": 0.84
+      },
+      {
+        "word": "zenith.",
+        "start": 4.46,
+        "end": 5.0,
+        "startFrame": 134,
+        "endFrame": 150,
+        "confidence": 0.81
+      },
+      {
+        "word": "Right",
+        "start": 5.38,
+        "end": 5.5,
+        "startFrame": 161,
+        "endFrame": 165,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_4",
+    "text": "now, she is sitting",
+    "startFrame": 165,
+    "endFrame": 187,
+    "words": [
+      {
+        "word": "now,",
+        "start": 5.5,
+        "end": 5.72,
+        "startFrame": 165,
+        "endFrame": 172,
+        "confidence": 1.0
+      },
+      {
+        "word": "she",
+        "start": 5.78,
+        "end": 5.96,
+        "startFrame": 173,
+        "endFrame": 179,
+        "confidence": 1.0
+      },
+      {
+        "word": "is",
+        "start": 5.96,
+        "end": 6.04,
+        "startFrame": 179,
+        "endFrame": 181,
+        "confidence": 0.98
+      },
+      {
+        "word": "sitting",
+        "start": 6.04,
+        "end": 6.22,
+        "startFrame": 181,
+        "endFrame": 187,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_5",
+    "text": "at a two -in",
+    "startFrame": 187,
+    "endFrame": 206,
+    "words": [
+      {
+        "word": "at",
+        "start": 6.22,
+        "end": 6.4,
+        "startFrame": 187,
+        "endFrame": 192,
+        "confidence": 0.93
+      },
+      {
+        "word": "a",
+        "start": 6.4,
+        "end": 6.48,
+        "startFrame": 192,
+        "endFrame": 194,
+        "confidence": 0.99
+      },
+      {
+        "word": "two",
+        "start": 6.48,
+        "end": 6.62,
+        "startFrame": 194,
+        "endFrame": 199,
+        "confidence": 0.64
+      },
+      {
+        "word": "-in",
+        "start": 6.62,
+        "end": 6.86,
+        "startFrame": 199,
+        "endFrame": 206,
+        "confidence": 0.79
+      }
+    ]
+  },
+  {
+    "id": "block_6",
+    "text": "-deteer, severe fluid retention,",
+    "startFrame": 206,
+    "endFrame": 260,
+    "words": [
+      {
+        "word": "-deteer,",
+        "start": 6.86,
+        "end": 7.38,
+        "startFrame": 206,
+        "endFrame": 221,
+        "confidence": 0.67
+      },
+      {
+        "word": "severe",
+        "start": 7.66,
+        "end": 7.92,
+        "startFrame": 230,
+        "endFrame": 238,
+        "confidence": 0.99
+      },
+      {
+        "word": "fluid",
+        "start": 7.92,
+        "end": 8.26,
+        "startFrame": 238,
+        "endFrame": 248,
+        "confidence": 0.98
+      },
+      {
+        "word": "retention,",
+        "start": 8.26,
+        "end": 8.68,
+        "startFrame": 248,
+        "endFrame": 260,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_7",
+    "text": "morning puffy cheeks, dehydrated",
+    "startFrame": 273,
+    "endFrame": 325,
+    "words": [
+      {
+        "word": "morning",
+        "start": 9.1,
+        "end": 9.32,
+        "startFrame": 273,
+        "endFrame": 280,
+        "confidence": 0.68
+      },
+      {
+        "word": "puffy",
+        "start": 9.32,
+        "end": 9.7,
+        "startFrame": 280,
+        "endFrame": 291,
+        "confidence": 0.97
+      },
+      {
+        "word": "cheeks,",
+        "start": 9.7,
+        "end": 9.92,
+        "startFrame": 291,
+        "endFrame": 298,
+        "confidence": 0.99
+      },
+      {
+        "word": "dehydrated",
+        "start": 10.26,
+        "end": 10.84,
+        "startFrame": 308,
+        "endFrame": 325,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_8",
+    "text": "dull skin, and tired",
+    "startFrame": 325,
+    "endFrame": 357,
+    "words": [
+      {
+        "word": "dull",
+        "start": 10.84,
+        "end": 11.04,
+        "startFrame": 325,
+        "endFrame": 331,
+        "confidence": 0.9
+      },
+      {
+        "word": "skin,",
+        "start": 11.04,
+        "end": 11.36,
+        "startFrame": 331,
+        "endFrame": 341,
+        "confidence": 0.99
+      },
+      {
+        "word": "and",
+        "start": 11.58,
+        "end": 11.64,
+        "startFrame": 347,
+        "endFrame": 349,
+        "confidence": 1.0
+      },
+      {
+        "word": "tired",
+        "start": 11.64,
+        "end": 11.9,
+        "startFrame": 349,
+        "endFrame": 357,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_9",
+    "text": "under eye bags. She",
+    "startFrame": 357,
+    "endFrame": 401,
+    "words": [
+      {
+        "word": "under",
+        "start": 11.9,
+        "end": 12.14,
+        "startFrame": 357,
+        "endFrame": 364,
+        "confidence": 0.99
+      },
+      {
+        "word": "eye",
+        "start": 12.14,
+        "end": 12.42,
+        "startFrame": 364,
+        "endFrame": 373,
+        "confidence": 0.71
+      },
+      {
+        "word": "bags.",
+        "start": 12.42,
+        "end": 12.66,
+        "startFrame": 373,
+        "endFrame": 380,
+        "confidence": 0.97
+      },
+      {
+        "word": "She",
+        "start": 13.26,
+        "end": 13.36,
+        "startFrame": 398,
+        "endFrame": 401,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_10",
+    "text": "is completely cooked, or",
+    "startFrame": 401,
+    "endFrame": 443,
+    "words": [
+      {
+        "word": "is",
+        "start": 13.36,
+        "end": 13.48,
+        "startFrame": 401,
+        "endFrame": 404,
+        "confidence": 0.98
+      },
+      {
+        "word": "completely",
+        "start": 13.48,
+        "end": 13.82,
+        "startFrame": 404,
+        "endFrame": 415,
+        "confidence": 1.0
+      },
+      {
+        "word": "cooked,",
+        "start": 13.82,
+        "end": 14.24,
+        "startFrame": 415,
+        "endFrame": 427,
+        "confidence": 0.99
+      },
+      {
+        "word": "or",
+        "start": 14.6,
+        "end": 14.78,
+        "startFrame": 438,
+        "endFrame": 443,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_11",
+    "text": "does she just need",
+    "startFrame": 443,
+    "endFrame": 461,
+    "words": [
+      {
+        "word": "does",
+        "start": 14.78,
+        "end": 14.88,
+        "startFrame": 443,
+        "endFrame": 446,
+        "confidence": 0.98
+      },
+      {
+        "word": "she",
+        "start": 14.88,
+        "end": 15.0,
+        "startFrame": 446,
+        "endFrame": 450,
+        "confidence": 1.0
+      },
+      {
+        "word": "just",
+        "start": 15.0,
+        "end": 15.2,
+        "startFrame": 450,
+        "endFrame": 456,
+        "confidence": 1.0
+      },
+      {
+        "word": "need",
+        "start": 15.2,
+        "end": 15.36,
+        "startFrame": 456,
+        "endFrame": 461,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_12",
+    "text": "to look smacks? Let's",
+    "startFrame": 461,
+    "endFrame": 499,
+    "words": [
+      {
+        "word": "to",
+        "start": 15.36,
+        "end": 15.52,
+        "startFrame": 461,
+        "endFrame": 466,
+        "confidence": 0.99
+      },
+      {
+        "word": "look",
+        "start": 15.52,
+        "end": 15.68,
+        "startFrame": 466,
+        "endFrame": 470,
+        "confidence": 0.84
+      },
+      {
+        "word": "smacks?",
+        "start": 15.68,
+        "end": 15.98,
+        "startFrame": 470,
+        "endFrame": 479,
+        "confidence": 0.53
+      },
+      {
+        "word": "Let's",
+        "start": 16.5,
+        "end": 16.62,
+        "startFrame": 495,
+        "endFrame": 499,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_13",
+    "text": "fix one floor at",
+    "startFrame": 499,
+    "endFrame": 523,
+    "words": [
+      {
+        "word": "fix",
+        "start": 16.62,
+        "end": 16.74,
+        "startFrame": 499,
+        "endFrame": 502,
+        "confidence": 1.0
+      },
+      {
+        "word": "one",
+        "start": 16.74,
+        "end": 17.0,
+        "startFrame": 502,
+        "endFrame": 510,
+        "confidence": 1.0
+      },
+      {
+        "word": "floor",
+        "start": 17.0,
+        "end": 17.24,
+        "startFrame": 510,
+        "endFrame": 517,
+        "confidence": 0.94
+      },
+      {
+        "word": "at",
+        "start": 17.24,
+        "end": 17.44,
+        "startFrame": 517,
+        "endFrame": 523,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_14",
+    "text": "a time and see",
+    "startFrame": 523,
+    "endFrame": 548,
+    "words": [
+      {
+        "word": "a",
+        "start": 17.44,
+        "end": 17.5,
+        "startFrame": 523,
+        "endFrame": 525,
+        "confidence": 1.0
+      },
+      {
+        "word": "time",
+        "start": 17.5,
+        "end": 17.8,
+        "startFrame": 525,
+        "endFrame": 534,
+        "confidence": 1.0
+      },
+      {
+        "word": "and",
+        "start": 17.8,
+        "end": 18.12,
+        "startFrame": 534,
+        "endFrame": 544,
+        "confidence": 0.83
+      },
+      {
+        "word": "see",
+        "start": 18.12,
+        "end": 18.26,
+        "startFrame": 544,
+        "endFrame": 548,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_15",
+    "text": "how far she ascends.",
+    "startFrame": 548,
+    "endFrame": 575,
+    "words": [
+      {
+        "word": "how",
+        "start": 18.26,
+        "end": 18.46,
+        "startFrame": 548,
+        "endFrame": 554,
+        "confidence": 1.0
+      },
+      {
+        "word": "far",
+        "start": 18.46,
+        "end": 18.66,
+        "startFrame": 554,
+        "endFrame": 560,
+        "confidence": 1.0
+      },
+      {
+        "word": "she",
+        "start": 18.66,
+        "end": 18.84,
+        "startFrame": 560,
+        "endFrame": 565,
+        "confidence": 1.0
+      },
+      {
+        "word": "ascends.",
+        "start": 18.84,
+        "end": 19.18,
+        "startFrame": 565,
+        "endFrame": 575,
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "block_16",
+    "text": "Step 1. Lymphatic drainage",
+    "startFrame": 596,
+    "endFrame": 635,
+    "words": [
+      {
+        "word": "Step",
+        "start": 19.88,
+        "end": 19.88,
+        "startFrame": 596,
+        "endFrame": 596,
+        "confidence": 0.94
+      },
+      {
+        "word": "1.",
+        "start": 19.88,
+        "end": 20.1,
+        "startFrame": 596,
+        "endFrame": 603,
+        "confidence": 0.33
+      },
+      {
+        "word": "Lymphatic",
+        "start": 20.52,
+        "end": 20.9,
+        "startFrame": 616,
+        "endFrame": 627,
+        "confidence": 0.82
+      },
+      {
+        "word": "drainage",
+        "start": 20.9,
+        "end": 21.16,
+        "startFrame": 627,
+        "endFrame": 635,
+        "confidence": 0.94
+      }
+    ]
+  },
+  {
+    "id": "block_17",
+    "text": "devload and barrier hydration",
+    "startFrame": 635,
+    "endFrame": 686,
+    "words": [
+      {
+        "word": "devload",
+        "start": 21.16,
+        "end": 21.72,
+        "startFrame": 635,
+        "endFrame": 652,
+        "confidence": 0.33
+      },
+      {
+        "word": "and",
+        "start": 21.72,
+        "end": 21.9,
+        "startFrame": 652,
+        "endFrame": 657,
+        "confidence": 0.97
+      },
+      {
+        "word": "barrier",
+        "start": 21.9,
+        "end": 22.12,
+        "startFrame": 657,
+        "endFrame": 664,
+        "confidence": 0.99
+      },
+      {
+        "word": "hydration",
+        "start": 22.12,
+        "end": 22.86,
+        "startFrame": 664,
+        "endFrame": 686,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_18",
+    "text": "reset. Flushes out all",
+    "startFrame": 686,
+    "endFrame": 728,
+    "words": [
+      {
+        "word": "reset.",
+        "start": 22.86,
+        "end": 23.06,
+        "startFrame": 686,
+        "endFrame": 692,
+        "confidence": 0.97
+      },
+      {
+        "word": "Flushes",
+        "start": 23.76,
+        "end": 23.92,
+        "startFrame": 713,
+        "endFrame": 718,
+        "confidence": 0.97
+      },
+      {
+        "word": "out",
+        "start": 23.92,
+        "end": 24.12,
+        "startFrame": 718,
+        "endFrame": 724,
+        "confidence": 1.0
+      },
+      {
+        "word": "all",
+        "start": 24.12,
+        "end": 24.28,
+        "startFrame": 724,
+        "endFrame": 728,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_19",
+    "text": "subcutaneous fluid and puffiness,",
+    "startFrame": 728,
+    "endFrame": 782,
+    "words": [
+      {
+        "word": "subcutaneous",
+        "start": 24.28,
+        "end": 25.0,
+        "startFrame": 728,
+        "endFrame": 750,
+        "confidence": 0.98
+      },
+      {
+        "word": "fluid",
+        "start": 25.0,
+        "end": 25.38,
+        "startFrame": 750,
+        "endFrame": 761,
+        "confidence": 0.99
+      },
+      {
+        "word": "and",
+        "start": 25.38,
+        "end": 25.66,
+        "startFrame": 761,
+        "endFrame": 770,
+        "confidence": 0.99
+      },
+      {
+        "word": "puffiness,",
+        "start": 25.66,
+        "end": 26.06,
+        "startFrame": 770,
+        "endFrame": 782,
+        "confidence": 0.98
+      }
+    ]
+  },
+  {
+    "id": "block_20",
+    "text": "restoring radiant dewy glass",
+    "startFrame": 793,
+    "endFrame": 838,
+    "words": [
+      {
+        "word": "restoring",
+        "start": 26.44,
+        "end": 26.76,
+        "startFrame": 793,
+        "endFrame": 803,
+        "confidence": 0.99
+      },
+      {
+        "word": "radiant",
+        "start": 26.76,
+        "end": 27.28,
+        "startFrame": 803,
+        "endFrame": 818,
+        "confidence": 0.99
+      },
+      {
+        "word": "dewy",
+        "start": 27.28,
+        "end": 27.7,
+        "startFrame": 818,
+        "endFrame": 831,
+        "confidence": 0.89
+      },
+      {
+        "word": "glass",
+        "start": 27.7,
+        "end": 27.92,
+        "startFrame": 831,
+        "endFrame": 838,
+        "confidence": 0.94
+      }
+    ]
+  },
+  {
+    "id": "block_21",
+    "text": "skin. Her natural facial",
+    "startFrame": 838,
+    "endFrame": 883,
+    "words": [
+      {
+        "word": "skin.",
+        "start": 27.92,
+        "end": 28.28,
+        "startFrame": 838,
+        "endFrame": 848,
+        "confidence": 1.0
+      },
+      {
+        "word": "Her",
+        "start": 28.28,
+        "end": 28.84,
+        "startFrame": 848,
+        "endFrame": 865,
+        "confidence": 0.02
+      },
+      {
+        "word": "natural",
+        "start": 28.84,
+        "end": 29.04,
+        "startFrame": 865,
+        "endFrame": 871,
+        "confidence": 0.98
+      },
+      {
+        "word": "facial",
+        "start": 29.04,
+        "end": 29.42,
+        "startFrame": 871,
+        "endFrame": 883,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_22",
+    "text": "contours awaken, jumping her",
+    "startFrame": 883,
+    "endFrame": 939,
+    "words": [
+      {
+        "word": "contours",
+        "start": 29.42,
+        "end": 30.08,
+        "startFrame": 883,
+        "endFrame": 902,
+        "confidence": 0.95
+      },
+      {
+        "word": "awaken,",
+        "start": 30.08,
+        "end": 30.28,
+        "startFrame": 902,
+        "endFrame": 908,
+        "confidence": 0.96
+      },
+      {
+        "word": "jumping",
+        "start": 30.86,
+        "end": 31.06,
+        "startFrame": 926,
+        "endFrame": 932,
+        "confidence": 0.99
+      },
+      {
+        "word": "her",
+        "start": 31.06,
+        "end": 31.3,
+        "startFrame": 932,
+        "endFrame": 939,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_23",
+    "text": "straight to a four",
+    "startFrame": 939,
+    "endFrame": 961,
+    "words": [
+      {
+        "word": "straight",
+        "start": 31.3,
+        "end": 31.52,
+        "startFrame": 939,
+        "endFrame": 946,
+        "confidence": 0.99
+      },
+      {
+        "word": "to",
+        "start": 31.52,
+        "end": 31.78,
+        "startFrame": 946,
+        "endFrame": 953,
+        "confidence": 0.99
+      },
+      {
+        "word": "a",
+        "start": 31.78,
+        "end": 31.84,
+        "startFrame": 953,
+        "endFrame": 955,
+        "confidence": 0.99
+      },
+      {
+        "word": "four",
+        "start": 31.84,
+        "end": 32.04,
+        "startFrame": 955,
+        "endFrame": 961,
+        "confidence": 0.5
+      }
+    ]
+  },
+  {
+    "id": "block_24",
+    "text": "-in -seat ear. Step",
+    "startFrame": 961,
+    "endFrame": 1001,
+    "words": [
+      {
+        "word": "-in",
+        "start": 32.04,
+        "end": 32.26,
+        "startFrame": 961,
+        "endFrame": 968,
+        "confidence": 0.68
+      },
+      {
+        "word": "-seat",
+        "start": 32.26,
+        "end": 32.46,
+        "startFrame": 968,
+        "endFrame": 974,
+        "confidence": 0.69
+      },
+      {
+        "word": "ear.",
+        "start": 32.46,
+        "end": 32.82,
+        "startFrame": 974,
+        "endFrame": 985,
+        "confidence": 0.17
+      },
+      {
+        "word": "Step",
+        "start": 33.22,
+        "end": 33.36,
+        "startFrame": 997,
+        "endFrame": 1001,
+        "confidence": 0.74
+      }
+    ]
+  },
+  {
+    "id": "block_25",
+    "text": "2. Symmetrical nasal contouring",
+    "startFrame": 1001,
+    "endFrame": 1057,
+    "words": [
+      {
+        "word": "2.",
+        "start": 33.36,
+        "end": 33.58,
+        "startFrame": 1001,
+        "endFrame": 1007,
+        "confidence": 0.48
+      },
+      {
+        "word": "Symmetrical",
+        "start": 33.9,
+        "end": 34.28,
+        "startFrame": 1017,
+        "endFrame": 1028,
+        "confidence": 0.95
+      },
+      {
+        "word": "nasal",
+        "start": 34.28,
+        "end": 34.56,
+        "startFrame": 1028,
+        "endFrame": 1037,
+        "confidence": 0.94
+      },
+      {
+        "word": "contouring",
+        "start": 34.56,
+        "end": 35.24,
+        "startFrame": 1037,
+        "endFrame": 1057,
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "id": "block_26",
+    "text": "and high cheekbone sculpt.",
+    "startFrame": 1057,
+    "endFrame": 1089,
+    "words": [
+      {
+        "word": "and",
+        "start": 35.24,
+        "end": 35.36,
+        "startFrame": 1057,
+        "endFrame": 1061,
+        "confidence": 0.92
+      },
+      {
+        "word": "high",
+        "start": 35.36,
+        "end": 35.52,
+        "startFrame": 1061,
+        "endFrame": 1066,
+        "confidence": 0.99
+      },
+      {
+        "word": "cheekbone",
+        "start": 35.52,
+        "end": 36.02,
+        "startFrame": 1066,
+        "endFrame": 1081,
+        "confidence": 0.87
+      },
+      {
+        "word": "sculpt.",
+        "start": 36.02,
+        "end": 36.3,
+        "startFrame": 1081,
+        "endFrame": 1089,
+        "confidence": 0.97
+      }
+    ]
+  },
+  {
+    "id": "block_27",
+    "text": "Snatched nasal bridge and",
+    "startFrame": 1107,
+    "endFrame": 1151,
+    "words": [
+      {
+        "word": "Snatched",
+        "start": 36.9,
+        "end": 37.28,
+        "startFrame": 1107,
+        "endFrame": 1118,
+        "confidence": 0.98
+      },
+      {
+        "word": "nasal",
+        "start": 37.28,
+        "end": 37.52,
+        "startFrame": 1118,
+        "endFrame": 1126,
+        "confidence": 0.98
+      },
+      {
+        "word": "bridge",
+        "start": 37.52,
+        "end": 37.94,
+        "startFrame": 1126,
+        "endFrame": 1138,
+        "confidence": 0.98
+      },
+      {
+        "word": "and",
+        "start": 37.94,
+        "end": 38.36,
+        "startFrame": 1138,
+        "endFrame": 1151,
+        "confidence": 0.77
+      }
+    ]
+  },
+  {
+    "id": "block_28",
+    "text": "refined tip projection carve",
+    "startFrame": 1151,
+    "endFrame": 1193,
+    "words": [
+      {
+        "word": "refined",
+        "start": 38.36,
+        "end": 38.54,
+        "startFrame": 1151,
+        "endFrame": 1156,
+        "confidence": 0.98
+      },
+      {
+        "word": "tip",
+        "start": 38.54,
+        "end": 38.98,
+        "startFrame": 1156,
+        "endFrame": 1169,
+        "confidence": 0.9
+      },
+      {
+        "word": "projection",
+        "start": 38.98,
+        "end": 39.36,
+        "startFrame": 1169,
+        "endFrame": 1181,
+        "confidence": 0.98
+      },
+      {
+        "word": "carve",
+        "start": 39.36,
+        "end": 39.76,
+        "startFrame": 1181,
+        "endFrame": 1193,
+        "confidence": 0.97
+      }
+    ]
+  },
+  {
+    "id": "block_29",
+    "text": "out high zygomatic hollows,",
+    "startFrame": 1193,
+    "endFrame": 1247,
+    "words": [
+      {
+        "word": "out",
+        "start": 39.76,
+        "end": 40.08,
+        "startFrame": 1193,
+        "endFrame": 1202,
+        "confidence": 0.77
+      },
+      {
+        "word": "high",
+        "start": 40.08,
+        "end": 40.28,
+        "startFrame": 1202,
+        "endFrame": 1208,
+        "confidence": 0.99
+      },
+      {
+        "word": "zygomatic",
+        "start": 40.28,
+        "end": 40.84,
+        "startFrame": 1208,
+        "endFrame": 1225,
+        "confidence": 0.89
+      },
+      {
+        "word": "hollows,",
+        "start": 40.84,
+        "end": 41.58,
+        "startFrame": 1225,
+        "endFrame": 1247,
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "id": "block_30",
+    "text": "and a razor -clean",
+    "startFrame": 1259,
+    "endFrame": 1277,
+    "words": [
+      {
+        "word": "and",
+        "start": 41.96,
+        "end": 42.0,
+        "startFrame": 1259,
+        "endFrame": 1260,
+        "confidence": 0.96
+      },
+      {
+        "word": "a",
+        "start": 42.0,
+        "end": 42.06,
+        "startFrame": 1260,
+        "endFrame": 1262,
+        "confidence": 0.95
+      },
+      {
+        "word": "razor",
+        "start": 42.06,
+        "end": 42.24,
+        "startFrame": 1262,
+        "endFrame": 1267,
+        "confidence": 0.96
+      },
+      {
+        "word": "-clean",
+        "start": 42.24,
+        "end": 42.58,
+        "startFrame": 1267,
+        "endFrame": 1277,
+        "confidence": 0.8
+      }
+    ]
+  },
+  {
+    "id": "block_31",
+    "text": "jawline. Zero softness under",
+    "startFrame": 1277,
+    "endFrame": 1337,
+    "words": [
+      {
+        "word": "jawline.",
+        "start": 42.58,
+        "end": 43.2,
+        "startFrame": 1277,
+        "endFrame": 1296,
+        "confidence": 0.96
+      },
+      {
+        "word": "Zero",
+        "start": 43.68,
+        "end": 43.88,
+        "startFrame": 1310,
+        "endFrame": 1316,
+        "confidence": 0.84
+      },
+      {
+        "word": "softness",
+        "start": 43.88,
+        "end": 44.44,
+        "startFrame": 1316,
+        "endFrame": 1333,
+        "confidence": 0.99
+      },
+      {
+        "word": "under",
+        "start": 44.44,
+        "end": 44.56,
+        "startFrame": 1333,
+        "endFrame": 1337,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_32",
+    "text": "the chin. Now she",
+    "startFrame": 1337,
+    "endFrame": 1375,
+    "words": [
+      {
+        "word": "the",
+        "start": 44.56,
+        "end": 44.74,
+        "startFrame": 1337,
+        "endFrame": 1342,
+        "confidence": 1.0
+      },
+      {
+        "word": "chin.",
+        "start": 44.74,
+        "end": 44.92,
+        "startFrame": 1342,
+        "endFrame": 1348,
+        "confidence": 1.0
+      },
+      {
+        "word": "Now",
+        "start": 45.5,
+        "end": 45.62,
+        "startFrame": 1365,
+        "endFrame": 1369,
+        "confidence": 1.0
+      },
+      {
+        "word": "she",
+        "start": 45.62,
+        "end": 45.82,
+        "startFrame": 1369,
+        "endFrame": 1375,
+        "confidence": 0.88
+      }
+    ]
+  },
+  {
+    "id": "block_33",
+    "text": "is locked in at",
+    "startFrame": 1375,
+    "endFrame": 1394,
+    "words": [
+      {
+        "word": "is",
+        "start": 45.82,
+        "end": 45.92,
+        "startFrame": 1375,
+        "endFrame": 1378,
+        "confidence": 0.96
+      },
+      {
+        "word": "locked",
+        "start": 45.92,
+        "end": 46.14,
+        "startFrame": 1378,
+        "endFrame": 1384,
+        "confidence": 1.0
+      },
+      {
+        "word": "in",
+        "start": 46.14,
+        "end": 46.36,
+        "startFrame": 1384,
+        "endFrame": 1391,
+        "confidence": 0.99
+      },
+      {
+        "word": "at",
+        "start": 46.36,
+        "end": 46.46,
+        "startFrame": 1391,
+        "endFrame": 1394,
+        "confidence": 0.98
+      }
+    ]
+  },
+  {
+    "id": "block_34",
+    "text": "a six -in -beat",
+    "startFrame": 1394,
+    "endFrame": 1418,
+    "words": [
+      {
+        "word": "a",
+        "start": 46.46,
+        "end": 46.52,
+        "startFrame": 1394,
+        "endFrame": 1396,
+        "confidence": 1.0
+      },
+      {
+        "word": "six",
+        "start": 46.52,
+        "end": 46.72,
+        "startFrame": 1396,
+        "endFrame": 1402,
+        "confidence": 0.91
+      },
+      {
+        "word": "-in",
+        "start": 46.72,
+        "end": 46.98,
+        "startFrame": 1402,
+        "endFrame": 1409,
+        "confidence": 0.97
+      },
+      {
+        "word": "-beat",
+        "start": 46.98,
+        "end": 47.28,
+        "startFrame": 1409,
+        "endFrame": 1418,
+        "confidence": 0.38
+      }
+    ]
+  },
+  {
+    "id": "block_35",
+    "text": "ear. Step 3. Electric",
+    "startFrame": 1418,
+    "endFrame": 1465,
+    "words": [
+      {
+        "word": "ear.",
+        "start": 47.28,
+        "end": 47.4,
+        "startFrame": 1418,
+        "endFrame": 1422,
+        "confidence": 0.93
+      },
+      {
+        "word": "Step",
+        "start": 48.04,
+        "end": 48.04,
+        "startFrame": 1441,
+        "endFrame": 1441,
+        "confidence": 0.99
+      },
+      {
+        "word": "3.",
+        "start": 48.04,
+        "end": 48.32,
+        "startFrame": 1441,
+        "endFrame": 1450,
+        "confidence": 0.99
+      },
+      {
+        "word": "Electric",
+        "start": 48.82,
+        "end": 48.82,
+        "startFrame": 1465,
+        "endFrame": 1465,
+        "confidence": 0.98
+      }
+    ]
+  },
+  {
+    "id": "block_36",
+    "text": "feline hunter eyes. Arch",
+    "startFrame": 1465,
+    "endFrame": 1515,
+    "words": [
+      {
+        "word": "feline",
+        "start": 48.82,
+        "end": 49.24,
+        "startFrame": 1465,
+        "endFrame": 1477,
+        "confidence": 0.82
+      },
+      {
+        "word": "hunter",
+        "start": 49.24,
+        "end": 49.44,
+        "startFrame": 1477,
+        "endFrame": 1483,
+        "confidence": 0.6
+      },
+      {
+        "word": "eyes.",
+        "start": 49.44,
+        "end": 49.84,
+        "startFrame": 1483,
+        "endFrame": 1495,
+        "confidence": 0.9
+      },
+      {
+        "word": "Arch",
+        "start": 50.46,
+        "end": 50.5,
+        "startFrame": 1514,
+        "endFrame": 1515,
+        "confidence": 0.68
+      }
+    ]
+  },
+  {
+    "id": "block_37",
+    "text": "-supermodel brows and a",
+    "startFrame": 1515,
+    "endFrame": 1558,
+    "words": [
+      {
+        "word": "-supermodel",
+        "start": 50.5,
+        "end": 51.0,
+        "startFrame": 1515,
+        "endFrame": 1530,
+        "confidence": 0.8
+      },
+      {
+        "word": "brows",
+        "start": 51.0,
+        "end": 51.6,
+        "startFrame": 1530,
+        "endFrame": 1548,
+        "confidence": 0.93
+      },
+      {
+        "word": "and",
+        "start": 51.6,
+        "end": 51.86,
+        "startFrame": 1548,
+        "endFrame": 1556,
+        "confidence": 0.29
+      },
+      {
+        "word": "a",
+        "start": 51.86,
+        "end": 51.92,
+        "startFrame": 1556,
+        "endFrame": 1558,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_38",
+    "text": "razor -sharp positive candle",
+    "startFrame": 1558,
+    "endFrame": 1595,
+    "words": [
+      {
+        "word": "razor",
+        "start": 51.92,
+        "end": 52.06,
+        "startFrame": 1558,
+        "endFrame": 1562,
+        "confidence": 1.0
+      },
+      {
+        "word": "-sharp",
+        "start": 52.06,
+        "end": 52.42,
+        "startFrame": 1562,
+        "endFrame": 1573,
+        "confidence": 0.9
+      },
+      {
+        "word": "positive",
+        "start": 52.42,
+        "end": 52.92,
+        "startFrame": 1573,
+        "endFrame": 1588,
+        "confidence": 0.9
+      },
+      {
+        "word": "candle",
+        "start": 52.92,
+        "end": 53.18,
+        "startFrame": 1588,
+        "endFrame": 1595,
+        "confidence": 0.19
+      }
+    ]
+  },
+  {
+    "id": "block_39",
+    "text": "tilt ignite an intense",
+    "startFrame": 1595,
+    "endFrame": 1642,
+    "words": [
+      {
+        "word": "tilt",
+        "start": 53.18,
+        "end": 53.78,
+        "startFrame": 1595,
+        "endFrame": 1613,
+        "confidence": 0.55
+      },
+      {
+        "word": "ignite",
+        "start": 53.78,
+        "end": 54.16,
+        "startFrame": 1613,
+        "endFrame": 1625,
+        "confidence": 0.71
+      },
+      {
+        "word": "an",
+        "start": 54.16,
+        "end": 54.46,
+        "startFrame": 1625,
+        "endFrame": 1634,
+        "confidence": 0.31
+      },
+      {
+        "word": "intense",
+        "start": 54.46,
+        "end": 54.74,
+        "startFrame": 1634,
+        "endFrame": 1642,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_40",
+    "text": "electric blue hunter gaze.",
+    "startFrame": 1642,
+    "endFrame": 1686,
+    "words": [
+      {
+        "word": "electric",
+        "start": 54.74,
+        "end": 55.24,
+        "startFrame": 1642,
+        "endFrame": 1657,
+        "confidence": 0.93
+      },
+      {
+        "word": "blue",
+        "start": 55.24,
+        "end": 55.64,
+        "startFrame": 1657,
+        "endFrame": 1669,
+        "confidence": 0.92
+      },
+      {
+        "word": "hunter",
+        "start": 55.64,
+        "end": 55.94,
+        "startFrame": 1669,
+        "endFrame": 1678,
+        "confidence": 0.75
+      },
+      {
+        "word": "gaze.",
+        "start": 55.94,
+        "end": 56.2,
+        "startFrame": 1678,
+        "endFrame": 1686,
+        "confidence": 0.98
+      }
+    ]
+  },
+  {
+    "id": "block_41",
+    "text": "Textured golden blowout volume",
+    "startFrame": 1708,
+    "endFrame": 1748,
+    "words": [
+      {
+        "word": "Textured",
+        "start": 56.92,
+        "end": 57.24,
+        "startFrame": 1708,
+        "endFrame": 1717,
+        "confidence": 0.5
+      },
+      {
+        "word": "golden",
+        "start": 57.24,
+        "end": 57.44,
+        "startFrame": 1717,
+        "endFrame": 1723,
+        "confidence": 0.55
+      },
+      {
+        "word": "blowout",
+        "start": 57.44,
+        "end": 58.1,
+        "startFrame": 1723,
+        "endFrame": 1743,
+        "confidence": 0.85
+      },
+      {
+        "word": "volume",
+        "start": 58.1,
+        "end": 58.26,
+        "startFrame": 1743,
+        "endFrame": 1748,
+        "confidence": 0.97
+      }
+    ]
+  },
+  {
+    "id": "block_42",
+    "text": "frames her face. That",
+    "startFrame": 1748,
+    "endFrame": 1801,
+    "words": [
+      {
+        "word": "frames",
+        "start": 58.26,
+        "end": 58.76,
+        "startFrame": 1748,
+        "endFrame": 1763,
+        "confidence": 0.98
+      },
+      {
+        "word": "her",
+        "start": 58.76,
+        "end": 59.08,
+        "startFrame": 1763,
+        "endFrame": 1772,
+        "confidence": 0.98
+      },
+      {
+        "word": "face.",
+        "start": 59.08,
+        "end": 59.32,
+        "startFrame": 1772,
+        "endFrame": 1780,
+        "confidence": 1.0
+      },
+      {
+        "word": "That",
+        "start": 59.94,
+        "end": 60.02,
+        "startFrame": 1798,
+        "endFrame": 1801,
+        "confidence": 0.98
+      }
+    ]
+  },
+  {
+    "id": "block_43",
+    "text": "is an instant jump",
+    "startFrame": 1801,
+    "endFrame": 1824,
+    "words": [
+      {
+        "word": "is",
+        "start": 60.02,
+        "end": 60.12,
+        "startFrame": 1801,
+        "endFrame": 1804,
+        "confidence": 0.99
+      },
+      {
+        "word": "an",
+        "start": 60.12,
+        "end": 60.24,
+        "startFrame": 1804,
+        "endFrame": 1807,
+        "confidence": 0.99
+      },
+      {
+        "word": "instant",
+        "start": 60.24,
+        "end": 60.5,
+        "startFrame": 1807,
+        "endFrame": 1815,
+        "confidence": 0.99
+      },
+      {
+        "word": "jump",
+        "start": 60.5,
+        "end": 60.8,
+        "startFrame": 1815,
+        "endFrame": 1824,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_44",
+    "text": "to an eight -in",
+    "startFrame": 1824,
+    "endFrame": 1848,
+    "words": [
+      {
+        "word": "to",
+        "start": 60.8,
+        "end": 61.06,
+        "startFrame": 1824,
+        "endFrame": 1832,
+        "confidence": 0.99
+      },
+      {
+        "word": "an",
+        "start": 61.06,
+        "end": 61.16,
+        "startFrame": 1832,
+        "endFrame": 1835,
+        "confidence": 0.99
+      },
+      {
+        "word": "eight",
+        "start": 61.16,
+        "end": 61.38,
+        "startFrame": 1835,
+        "endFrame": 1841,
+        "confidence": 0.58
+      },
+      {
+        "word": "-in",
+        "start": 61.38,
+        "end": 61.6,
+        "startFrame": 1841,
+        "endFrame": 1848,
+        "confidence": 0.46
+      }
+    ]
+  },
+  {
+    "id": "block_45",
+    "text": "-eight ear. Finally, the",
+    "startFrame": 1848,
+    "endFrame": 1892,
+    "words": [
+      {
+        "word": "-eight",
+        "start": 61.6,
+        "end": 61.78,
+        "startFrame": 1848,
+        "endFrame": 1853,
+        "confidence": 0.96
+      },
+      {
+        "word": "ear.",
+        "start": 61.78,
+        "end": 62.06,
+        "startFrame": 1853,
+        "endFrame": 1862,
+        "confidence": 0.01
+      },
+      {
+        "word": "Finally,",
+        "start": 62.4,
+        "end": 62.76,
+        "startFrame": 1872,
+        "endFrame": 1883,
+        "confidence": 0.99
+      },
+      {
+        "word": "the",
+        "start": 62.84,
+        "end": 63.06,
+        "startFrame": 1885,
+        "endFrame": 1892,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_46",
+    "text": "Met Gala Barbie Synergy.",
+    "startFrame": 1892,
+    "endFrame": 1928,
+    "words": [
+      {
+        "word": "Met",
+        "start": 63.06,
+        "end": 63.22,
+        "startFrame": 1892,
+        "endFrame": 1897,
+        "confidence": 0.72
+      },
+      {
+        "word": "Gala",
+        "start": 63.22,
+        "end": 63.58,
+        "startFrame": 1897,
+        "endFrame": 1907,
+        "confidence": 0.91
+      },
+      {
+        "word": "Barbie",
+        "start": 63.58,
+        "end": 63.78,
+        "startFrame": 1907,
+        "endFrame": 1913,
+        "confidence": 0.77
+      },
+      {
+        "word": "Synergy.",
+        "start": 63.78,
+        "end": 64.26,
+        "startFrame": 1913,
+        "endFrame": 1928,
+        "confidence": 0.75
+      }
+    ]
+  },
+  {
+    "id": "block_47",
+    "text": "Golden ratio symmetry. Snatched",
+    "startFrame": 1941,
+    "endFrame": 1993,
+    "words": [
+      {
+        "word": "Golden",
+        "start": 64.7,
+        "end": 64.98,
+        "startFrame": 1941,
+        "endFrame": 1949,
+        "confidence": 0.92
+      },
+      {
+        "word": "ratio",
+        "start": 64.98,
+        "end": 65.2,
+        "startFrame": 1949,
+        "endFrame": 1956,
+        "confidence": 0.06
+      },
+      {
+        "word": "symmetry.",
+        "start": 65.2,
+        "end": 65.68,
+        "startFrame": 1956,
+        "endFrame": 1970,
+        "confidence": 0.97
+      },
+      {
+        "word": "Snatched",
+        "start": 66.18,
+        "end": 66.44,
+        "startFrame": 1985,
+        "endFrame": 1993,
+        "confidence": 0.66
+      }
+    ]
+  },
+  {
+    "id": "block_48",
+    "text": "chin projection, flawless porcelain",
+    "startFrame": 1993,
+    "endFrame": 2051,
+    "words": [
+      {
+        "word": "chin",
+        "start": 66.44,
+        "end": 66.72,
+        "startFrame": 1993,
+        "endFrame": 2002,
+        "confidence": 0.93
+      },
+      {
+        "word": "projection,",
+        "start": 66.72,
+        "end": 67.02,
+        "startFrame": 2002,
+        "endFrame": 2011,
+        "confidence": 0.99
+      },
+      {
+        "word": "flawless",
+        "start": 67.56,
+        "end": 67.72,
+        "startFrame": 2027,
+        "endFrame": 2032,
+        "confidence": 0.98
+      },
+      {
+        "word": "porcelain",
+        "start": 67.72,
+        "end": 68.38,
+        "startFrame": 2032,
+        "endFrame": 2051,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_49",
+    "text": "glass skin, and effortless",
+    "startFrame": 2051,
+    "endFrame": 2094,
+    "words": [
+      {
+        "word": "glass",
+        "start": 68.38,
+        "end": 68.54,
+        "startFrame": 2051,
+        "endFrame": 2056,
+        "confidence": 0.97
+      },
+      {
+        "word": "skin,",
+        "start": 68.54,
+        "end": 68.94,
+        "startFrame": 2056,
+        "endFrame": 2068,
+        "confidence": 1.0
+      },
+      {
+        "word": "and",
+        "start": 69.3,
+        "end": 69.4,
+        "startFrame": 2079,
+        "endFrame": 2082,
+        "confidence": 0.99
+      },
+      {
+        "word": "effortless",
+        "start": 69.4,
+        "end": 69.8,
+        "startFrame": 2082,
+        "endFrame": 2094,
+        "confidence": 0.99
+      }
+    ]
+  },
+  {
+    "id": "block_50",
+    "text": "Hollywood aura. He just",
+    "startFrame": 2094,
+    "endFrame": 2138,
+    "words": [
+      {
+        "word": "Hollywood",
+        "start": 69.8,
+        "end": 70.06,
+        "startFrame": 2094,
+        "endFrame": 2102,
+        "confidence": 0.99
+      },
+      {
+        "word": "aura.",
+        "start": 70.06,
+        "end": 70.5,
+        "startFrame": 2102,
+        "endFrame": 2115,
+        "confidence": 0.9
+      },
+      {
+        "word": "He",
+        "start": 71.06,
+        "end": 71.1,
+        "startFrame": 2132,
+        "endFrame": 2133,
+        "confidence": 0.89
+      },
+      {
+        "word": "just",
+        "start": 71.1,
+        "end": 71.26,
+        "startFrame": 2133,
+        "endFrame": 2138,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_51",
+    "text": "unlocked certified high -fashion",
+    "startFrame": 2138,
+    "endFrame": 2188,
+    "words": [
+      {
+        "word": "unlocked",
+        "start": 71.26,
+        "end": 71.6,
+        "startFrame": 2138,
+        "endFrame": 2148,
+        "confidence": 1.0
+      },
+      {
+        "word": "certified",
+        "start": 71.6,
+        "end": 72.08,
+        "startFrame": 2148,
+        "endFrame": 2162,
+        "confidence": 0.74
+      },
+      {
+        "word": "high",
+        "start": 72.08,
+        "end": 72.58,
+        "startFrame": 2162,
+        "endFrame": 2177,
+        "confidence": 0.77
+      },
+      {
+        "word": "-fashion",
+        "start": 72.58,
+        "end": 72.94,
+        "startFrame": 2177,
+        "endFrame": 2188,
+        "confidence": 0.82
+      }
+    ]
+  },
+  {
+    "id": "block_52",
+    "text": "zenith -mogger status. That",
+    "startFrame": 2188,
+    "endFrame": 2240,
+    "words": [
+      {
+        "word": "zenith",
+        "start": 72.94,
+        "end": 73.34,
+        "startFrame": 2188,
+        "endFrame": 2200,
+        "confidence": 0.72
+      },
+      {
+        "word": "-mogger",
+        "start": 73.34,
+        "end": 73.66,
+        "startFrame": 2200,
+        "endFrame": 2210,
+        "confidence": 0.63
+      },
+      {
+        "word": "status.",
+        "start": 73.66,
+        "end": 73.92,
+        "startFrame": 2210,
+        "endFrame": 2218,
+        "confidence": 0.99
+      },
+      {
+        "word": "That",
+        "start": 74.54,
+        "end": 74.66,
+        "startFrame": 2236,
+        "endFrame": 2240,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_53",
+    "text": "is a ten -in",
+    "startFrame": 2240,
+    "endFrame": 2259,
+    "words": [
+      {
+        "word": "is",
+        "start": 74.66,
+        "end": 74.78,
+        "startFrame": 2240,
+        "endFrame": 2243,
+        "confidence": 1.0
+      },
+      {
+        "word": "a",
+        "start": 74.78,
+        "end": 74.9,
+        "startFrame": 2243,
+        "endFrame": 2247,
+        "confidence": 0.99
+      },
+      {
+        "word": "ten",
+        "start": 74.9,
+        "end": 75.12,
+        "startFrame": 2247,
+        "endFrame": 2254,
+        "confidence": 0.44
+      },
+      {
+        "word": "-in",
+        "start": 75.12,
+        "end": 75.3,
+        "startFrame": 2254,
+        "endFrame": 2259,
+        "confidence": 0.77
+      }
+    ]
+  },
+  {
+    "id": "block_54",
+    "text": "-estear. From a two",
+    "startFrame": 2259,
+    "endFrame": 2296,
+    "words": [
+      {
+        "word": "-estear.",
+        "start": 75.3,
+        "end": 75.72,
+        "startFrame": 2259,
+        "endFrame": 2272,
+        "confidence": 0.49
+      },
+      {
+        "word": "From",
+        "start": 76.16,
+        "end": 76.3,
+        "startFrame": 2285,
+        "endFrame": 2289,
+        "confidence": 0.99
+      },
+      {
+        "word": "a",
+        "start": 76.3,
+        "end": 76.38,
+        "startFrame": 2289,
+        "endFrame": 2291,
+        "confidence": 0.99
+      },
+      {
+        "word": "two",
+        "start": 76.38,
+        "end": 76.54,
+        "startFrame": 2291,
+        "endFrame": 2296,
+        "confidence": 0.72
+      }
+    ]
+  },
+  {
+    "id": "block_55",
+    "text": "-dear to a ten",
+    "startFrame": 2296,
+    "endFrame": 2322,
+    "words": [
+      {
+        "word": "-dear",
+        "start": 76.54,
+        "end": 76.86,
+        "startFrame": 2296,
+        "endFrame": 2306,
+        "confidence": 0.66
+      },
+      {
+        "word": "to",
+        "start": 76.86,
+        "end": 77.1,
+        "startFrame": 2306,
+        "endFrame": 2313,
+        "confidence": 0.98
+      },
+      {
+        "word": "a",
+        "start": 77.1,
+        "end": 77.22,
+        "startFrame": 2313,
+        "endFrame": 2317,
+        "confidence": 1.0
+      },
+      {
+        "word": "ten",
+        "start": 77.22,
+        "end": 77.4,
+        "startFrame": 2317,
+        "endFrame": 2322,
+        "confidence": 0.98
+      }
+    ]
+  },
+  {
+    "id": "block_56",
+    "text": "-estear, proof that you",
+    "startFrame": 2322,
+    "endFrame": 2363,
+    "words": [
+      {
+        "word": "-estear,",
+        "start": 77.4,
+        "end": 77.92,
+        "startFrame": 2322,
+        "endFrame": 2338,
+        "confidence": 0.98
+      },
+      {
+        "word": "proof",
+        "start": 78.24,
+        "end": 78.44,
+        "startFrame": 2347,
+        "endFrame": 2353,
+        "confidence": 0.87
+      },
+      {
+        "word": "that",
+        "start": 78.44,
+        "end": 78.66,
+        "startFrame": 2353,
+        "endFrame": 2360,
+        "confidence": 1.0
+      },
+      {
+        "word": "you",
+        "start": 78.66,
+        "end": 78.78,
+        "startFrame": 2360,
+        "endFrame": 2363,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_57",
+    "text": "are never cooked you",
+    "startFrame": 2363,
+    "endFrame": 2387,
+    "words": [
+      {
+        "word": "are",
+        "start": 78.78,
+        "end": 78.9,
+        "startFrame": 2363,
+        "endFrame": 2367,
+        "confidence": 0.98
+      },
+      {
+        "word": "never",
+        "start": 78.9,
+        "end": 79.08,
+        "startFrame": 2367,
+        "endFrame": 2372,
+        "confidence": 1.0
+      },
+      {
+        "word": "cooked",
+        "start": 79.08,
+        "end": 79.34,
+        "startFrame": 2372,
+        "endFrame": 2380,
+        "confidence": 0.98
+      },
+      {
+        "word": "you",
+        "start": 79.34,
+        "end": 79.58,
+        "startFrame": 2380,
+        "endFrame": 2387,
+        "confidence": 0.48
+      }
+    ]
+  },
+  {
+    "id": "block_58",
+    "text": "just need to look",
+    "startFrame": 2387,
+    "endFrame": 2408,
+    "words": [
+      {
+        "word": "just",
+        "start": 79.58,
+        "end": 79.76,
+        "startFrame": 2387,
+        "endFrame": 2393,
+        "confidence": 1.0
+      },
+      {
+        "word": "need",
+        "start": 79.76,
+        "end": 79.92,
+        "startFrame": 2393,
+        "endFrame": 2398,
+        "confidence": 1.0
+      },
+      {
+        "word": "to",
+        "start": 79.92,
+        "end": 80.1,
+        "startFrame": 2398,
+        "endFrame": 2403,
+        "confidence": 1.0
+      },
+      {
+        "word": "look",
+        "start": 80.1,
+        "end": 80.26,
+        "startFrame": 2403,
+        "endFrame": 2408,
+        "confidence": 0.84
+      }
+    ]
+  },
+  {
+    "id": "block_59",
+    "text": "smacks. Comment potential AI",
+    "startFrame": 2408,
+    "endFrame": 2464,
+    "words": [
+      {
+        "word": "smacks.",
+        "start": 80.26,
+        "end": 80.58,
+        "startFrame": 2408,
+        "endFrame": 2417,
+        "confidence": 0.57
+      },
+      {
+        "word": "Comment",
+        "start": 81.16,
+        "end": 81.32,
+        "startFrame": 2435,
+        "endFrame": 2440,
+        "confidence": 0.97
+      },
+      {
+        "word": "potential",
+        "start": 81.32,
+        "end": 81.68,
+        "startFrame": 2440,
+        "endFrame": 2450,
+        "confidence": 0.88
+      },
+      {
+        "word": "AI",
+        "start": 81.68,
+        "end": 82.12,
+        "startFrame": 2450,
+        "endFrame": 2464,
+        "confidence": 0.36
+      }
+    ]
+  },
+  {
+    "id": "block_60",
+    "text": "below to scan your",
+    "startFrame": 2464,
+    "endFrame": 2498,
+    "words": [
+      {
+        "word": "below",
+        "start": 82.12,
+        "end": 82.62,
+        "startFrame": 2464,
+        "endFrame": 2479,
+        "confidence": 0.99
+      },
+      {
+        "word": "to",
+        "start": 82.62,
+        "end": 82.88,
+        "startFrame": 2479,
+        "endFrame": 2486,
+        "confidence": 1.0
+      },
+      {
+        "word": "scan",
+        "start": 82.88,
+        "end": 83.06,
+        "startFrame": 2486,
+        "endFrame": 2492,
+        "confidence": 1.0
+      },
+      {
+        "word": "your",
+        "start": 83.06,
+        "end": 83.26,
+        "startFrame": 2492,
+        "endFrame": 2498,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_61",
+    "text": "facial rating and see",
+    "startFrame": 2498,
+    "endFrame": 2537,
+    "words": [
+      {
+        "word": "facial",
+        "start": 83.26,
+        "end": 83.42,
+        "startFrame": 2498,
+        "endFrame": 2503,
+        "confidence": 1.0
+      },
+      {
+        "word": "rating",
+        "start": 83.42,
+        "end": 83.78,
+        "startFrame": 2503,
+        "endFrame": 2513,
+        "confidence": 0.96
+      },
+      {
+        "word": "and",
+        "start": 83.78,
+        "end": 84.42,
+        "startFrame": 2513,
+        "endFrame": 2533,
+        "confidence": 0.79
+      },
+      {
+        "word": "see",
+        "start": 84.42,
+        "end": 84.58,
+        "startFrame": 2533,
+        "endFrame": 2537,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "id": "block_62",
+    "text": "your true genetic ceiling.",
+    "startFrame": 2537,
+    "endFrame": 2569,
+    "words": [
+      {
+        "word": "your",
+        "start": 84.58,
+        "end": 84.74,
+        "startFrame": 2537,
+        "endFrame": 2542,
+        "confidence": 1.0
+      },
+      {
+        "word": "true",
+        "start": 84.74,
+        "end": 84.98,
+        "startFrame": 2542,
+        "endFrame": 2549,
+        "confidence": 0.98
+      },
+      {
+        "word": "genetic",
+        "start": 84.98,
+        "end": 85.3,
+        "startFrame": 2549,
+        "endFrame": 2559,
+        "confidence": 0.97
+      },
+      {
+        "word": "ceiling.",
+        "start": 85.3,
+        "end": 85.64,
+        "startFrame": 2559,
+        "endFrame": 2569,
+        "confidence": 0.9
+      }
+    ]
+  }
+]

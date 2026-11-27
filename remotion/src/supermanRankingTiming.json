@@ -1,0 +1,265 @@
+{
+  "fps": 30,
+  "totalFrames": 2967,
+  "durationSec": 98.9,
+  "audio": "superman-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 775,
+      "startFrame": 0,
+      "endFrame": 775,
+      "callouts": [
+        {
+          "text": "TIRED PREY EYES",
+          "target": {
+            "x": 590,
+            "y": 580
+          },
+          "label": {
+            "x": 780,
+            "y": 560
+          },
+          "start": 35,
+          "end": 755
+        },
+        {
+          "text": "DESK SLOUCH BLOAT",
+          "target": {
+            "x": 630,
+            "y": 760
+          },
+          "label": {
+            "x": 780,
+            "y": 740
+          },
+          "start": 50,
+          "end": 755
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 775,
+      "end": 1282,
+      "startFrame": 775,
+      "endFrame": 1282,
+      "wipe": {
+        "start": 775,
+        "end": 799
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 796,
+        "end": 820
+      },
+      "callouts": [
+        {
+          "text": "PORCELAIN GLASS SKIN",
+          "target": {
+            "x": 620,
+            "y": 740
+          },
+          "label": {
+            "x": 780,
+            "y": 720
+          },
+          "start": 795,
+          "end": 1265
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 KRYPTONIAN JAW",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 1282,
+      "end": 1735,
+      "startFrame": 1282,
+      "endFrame": 1735,
+      "wipe": {
+        "start": 1282,
+        "end": 1306
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1303,
+        "end": 1327
+      },
+      "callouts": [
+        {
+          "text": "KRYPTONIAN JAWLINE",
+          "target": {
+            "x": 630,
+            "y": 810
+          },
+          "label": {
+            "x": 780,
+            "y": 790
+          },
+          "start": 1302,
+          "end": 1715
+        },
+        {
+          "text": "SHARP NECK CONTOUR",
+          "target": {
+            "x": 570,
+            "y": 920
+          },
+          "label": {
+            "x": 780,
+            "y": 900
+          },
+          "start": 1308,
+          "end": 1715
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 STEEL HUNTER EYES",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1735,
+      "end": 2235,
+      "startFrame": 1735,
+      "endFrame": 2235,
+      "wipe": {
+        "start": 1735,
+        "end": 1759
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1756,
+        "end": 1780
+      },
+      "callouts": [
+        {
+          "text": "STEEL BLUE HUNTER EYES",
+          "target": {
+            "x": 580,
+            "y": 490
+          },
+          "label": {
+            "x": 780,
+            "y": 470
+          },
+          "start": 1755,
+          "end": 2215
+        },
+        {
+          "text": "POSITIVE CANTHAL TILT",
+          "target": {
+            "x": 620,
+            "y": 500
+          },
+          "label": {
+            "x": 780,
+            "y": 550
+          },
+          "start": 1761,
+          "end": 2215
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 KRYPTONIAN GOD",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 2235,
+      "end": 2622,
+      "startFrame": 2235,
+      "endFrame": 2622,
+      "wipe": {
+        "start": 2235,
+        "end": 2259
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2256,
+        "end": 2280
+      },
+      "callouts": [
+        {
+          "text": "SUPERMAN CURL FLOW",
+          "target": {
+            "x": 500,
+            "y": 240
+          },
+          "label": {
+            "x": 780,
+            "y": 160
+          },
+          "start": 2255,
+          "end": 2600
+        },
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 640,
+            "y": 690
+          },
+          "label": {
+            "x": 780,
+            "y": 670
+          },
+          "start": 2261,
+          "end": 2600
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "start": 2622,
+      "end": 2798,
+      "startFrame": 2622,
+      "endFrame": 2798,
+      "activeScore": "10",
+      "activeTier": "S"
+    },
+    {
+      "id": "cta",
+      "start": 2798,
+      "end": 2967,
+      "startFrame": 2798,
+      "endFrame": 2967,
+      "activeScore": "10",
+      "activeTier": "S"
+    }
+  ]
+}

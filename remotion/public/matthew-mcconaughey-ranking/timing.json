@@ -1,0 +1,185 @@
+{
+  "fps": 30,
+  "totalFrames": 2609,
+  "audioDuration": 86.96266666666666,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 597,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "GRAVITATIONAL BLOAT\nSUN DEHYDRATION",
+          "target": {
+            "x": 510,
+            "y": 630
+          },
+          "label": {
+            "x": 780,
+            "y": 600
+          },
+          "start": 30,
+          "end": 597
+        },
+        {
+          "text": "PREY EYE APERTURE\nTIRED DROOPING",
+          "target": {
+            "x": 540,
+            "y": 800
+          },
+          "label": {
+            "x": 780,
+            "y": 780
+          },
+          "start": 50,
+          "end": 597
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 597,
+      "endFrame": 1064,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 597,
+        "end": 617
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 913,
+        "end": 931
+      },
+      "callouts": [
+        {
+          "text": "CELLULAR DEBLOAT\nSOUTHERN GLASS SKIN",
+          "target": {
+            "x": 550,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 612,
+          "end": 1064
+        }
+      ]
+    },
+    {
+      "id": "scene3_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1064,
+      "endFrame": 1470,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 1064,
+        "end": 1084
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1435,
+        "end": 1453
+      },
+      "callouts": [
+        {
+          "text": "ALRIGHT MANDIBLE\nSQUARE JAW DEFINITION",
+          "target": {
+            "x": 530,
+            "y": 910
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 1079,
+          "end": 1470
+        }
+      ]
+    },
+    {
+      "id": "scene4_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1470,
+      "endFrame": 1934,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1470,
+        "end": 1490
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1904,
+        "end": 1922
+      },
+      "callouts": [
+        {
+          "text": "DEEP-SPACE HUNTER EYES\nCANTHAL TILT",
+          "target": {
+            "x": 510,
+            "y": 600
+          },
+          "label": {
+            "x": 780,
+            "y": 570
+          },
+          "start": 1485,
+          "end": 1934
+        }
+      ]
+    },
+    {
+      "id": "scene5_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1934,
+      "endFrame": 2348,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1934,
+        "end": 1954
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2296,
+        "end": 2314
+      },
+      "callouts": [
+        {
+          "text": "INTERSTELLAR MOGGER\nGOLDEN RATIO SYMMETRY",
+          "target": {
+            "x": 530,
+            "y": 530
+          },
+          "label": {
+            "x": 780,
+            "y": 510
+          },
+          "start": 1949,
+          "end": 2348
+        }
+      ]
+    },
+    {
+      "id": "scene6_summary",
+      "startFrame": 2348,
+      "endFrame": 2448
+    },
+    {
+      "id": "scene7_outro",
+      "startFrame": 2448,
+      "endFrame": 2609
+    }
+  ]
+}

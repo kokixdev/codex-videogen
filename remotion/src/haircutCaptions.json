@@ -1,0 +1,1349 @@
+[
+  {
+    "startFrame": 0,
+    "endFrame": 44,
+    "text": "On a long face,",
+    "words": [
+      {
+        "text": "on",
+        "startFrame": 0,
+        "endFrame": 3,
+        "start": 0.0,
+        "end": 0.1
+      },
+      {
+        "text": "a",
+        "startFrame": 3,
+        "endFrame": 5,
+        "start": 0.1,
+        "end": 0.18
+      },
+      {
+        "text": "long",
+        "startFrame": 5,
+        "endFrame": 14,
+        "start": 0.18,
+        "end": 0.48
+      },
+      {
+        "text": "face",
+        "startFrame": 14,
+        "endFrame": 28,
+        "start": 0.48,
+        "end": 0.92
+      }
+    ]
+  },
+  {
+    "startFrame": 44,
+    "endFrame": 114,
+    "text": "a fade is the worst cut you can get.",
+    "words": [
+      {
+        "text": "a",
+        "startFrame": 28,
+        "endFrame": 35,
+        "start": 0.92,
+        "end": 1.18
+      },
+      {
+        "text": "fade",
+        "startFrame": 35,
+        "endFrame": 44,
+        "start": 1.18,
+        "end": 1.48
+      },
+      {
+        "text": "is",
+        "startFrame": 44,
+        "endFrame": 54,
+        "start": 1.48,
+        "end": 1.8
+      },
+      {
+        "text": "the",
+        "startFrame": 54,
+        "endFrame": 58,
+        "start": 1.8,
+        "end": 1.94
+      },
+      {
+        "text": "worst",
+        "startFrame": 58,
+        "endFrame": 67,
+        "start": 1.94,
+        "end": 2.22
+      },
+      {
+        "text": "cut",
+        "startFrame": 67,
+        "endFrame": 74,
+        "start": 2.22,
+        "end": 2.48
+      },
+      {
+        "text": "you",
+        "startFrame": 74,
+        "endFrame": 81,
+        "start": 2.48,
+        "end": 2.7
+      },
+      {
+        "text": "can",
+        "startFrame": 81,
+        "endFrame": 85,
+        "start": 2.7,
+        "end": 2.84
+      },
+      {
+        "text": "get.",
+        "startFrame": 85,
+        "endFrame": 93,
+        "start": 2.84,
+        "end": 3.1
+      }
+    ]
+  },
+  {
+    "startFrame": 114,
+    "endFrame": 150,
+    "text": "Here is Julian, ranked.",
+    "words": [
+      {
+        "text": "Here",
+        "startFrame": 114,
+        "endFrame": 119,
+        "start": 3.8,
+        "end": 3.98
+      },
+      {
+        "text": "is",
+        "startFrame": 119,
+        "endFrame": 125,
+        "start": 3.98,
+        "end": 4.16
+      },
+      {
+        "text": "Julian,",
+        "startFrame": 125,
+        "endFrame": 133,
+        "start": 4.16,
+        "end": 4.44
+      },
+      {
+        "text": "ranked.",
+        "startFrame": 149,
+        "endFrame": 158,
+        "start": 4.98,
+        "end": 5.26
+      }
+    ]
+  },
+  {
+    "startFrame": 150,
+    "endFrame": 285,
+    "text": "A skin fade takes his sides down to skin,",
+    "words": [
+      {
+        "text": "A",
+        "startFrame": 193,
+        "endFrame": 196,
+        "start": 6.44,
+        "end": 6.52
+      },
+      {
+        "text": "skin",
+        "startFrame": 196,
+        "endFrame": 202,
+        "start": 6.52,
+        "end": 6.74
+      },
+      {
+        "text": "fade",
+        "startFrame": 202,
+        "endFrame": 215,
+        "start": 6.74,
+        "end": 7.16
+      },
+      {
+        "text": "takes",
+        "startFrame": 215,
+        "endFrame": 229,
+        "start": 7.16,
+        "end": 7.62
+      },
+      {
+        "text": "his",
+        "startFrame": 229,
+        "endFrame": 236,
+        "start": 7.62,
+        "end": 7.88
+      },
+      {
+        "text": "sides",
+        "startFrame": 236,
+        "endFrame": 247,
+        "start": 7.88,
+        "end": 8.22
+      },
+      {
+        "text": "down",
+        "startFrame": 247,
+        "endFrame": 260,
+        "start": 8.22,
+        "end": 8.68
+      },
+      {
+        "text": "to",
+        "startFrame": 260,
+        "endFrame": 268,
+        "start": 8.68,
+        "end": 8.92
+      },
+      {
+        "text": "skin,",
+        "startFrame": 268,
+        "endFrame": 275,
+        "start": 8.92,
+        "end": 9.18
+      }
+    ]
+  },
+  {
+    "startFrame": 285,
+    "endFrame": 335,
+    "text": "and on a long face",
+    "words": [
+      {
+        "text": "and",
+        "startFrame": 293,
+        "endFrame": 298,
+        "start": 9.78,
+        "end": 9.92
+      },
+      {
+        "text": "on",
+        "startFrame": 298,
+        "endFrame": 301,
+        "start": 9.92,
+        "end": 10.04
+      },
+      {
+        "text": "a",
+        "startFrame": 301,
+        "endFrame": 304,
+        "start": 10.04,
+        "end": 10.14
+      },
+      {
+        "text": "long",
+        "startFrame": 304,
+        "endFrame": 311,
+        "start": 10.14,
+        "end": 10.38
+      },
+      {
+        "text": "face",
+        "startFrame": 311,
+        "endFrame": 324,
+        "start": 10.38,
+        "end": 10.8
+      }
+    ]
+  },
+  {
+    "startFrame": 335,
+    "endFrame": 396,
+    "text": "it pulls everything upward.",
+    "words": [
+      {
+        "text": "it",
+        "startFrame": 324,
+        "endFrame": 341,
+        "start": 10.8,
+        "end": 11.36
+      },
+      {
+        "text": "pulls",
+        "startFrame": 341,
+        "endFrame": 347,
+        "start": 11.36,
+        "end": 11.56
+      },
+      {
+        "text": "everything",
+        "startFrame": 347,
+        "endFrame": 356,
+        "start": 11.56,
+        "end": 11.88
+      },
+      {
+        "text": "upward.",
+        "startFrame": 356,
+        "endFrame": 371,
+        "start": 11.88,
+        "end": 12.38
+      }
+    ]
+  },
+  {
+    "startFrame": 396,
+    "endFrame": 428,
+    "text": "D-tier.",
+    "words": [
+      {
+        "text": "D",
+        "startFrame": 397,
+        "endFrame": 397,
+        "start": 13.22,
+        "end": 13.24
+      },
+      {
+        "text": "-tier.",
+        "startFrame": 397,
+        "endFrame": 405,
+        "start": 13.24,
+        "end": 13.5
+      }
+    ],
+    "tierLetter": "D",
+    "tierColor": "#ef4444"
+  },
+  {
+    "startFrame": 428,
+    "endFrame": 506,
+    "text": "A buzz cut shows off the bone structure,",
+    "words": [
+      {
+        "text": "A",
+        "startFrame": 428,
+        "endFrame": 429,
+        "start": 14.28,
+        "end": 14.3
+      },
+      {
+        "text": "buzz",
+        "startFrame": 429,
+        "endFrame": 437,
+        "start": 14.3,
+        "end": 14.56
+      },
+      {
+        "text": "cut",
+        "startFrame": 437,
+        "endFrame": 448,
+        "start": 14.56,
+        "end": 14.94
+      },
+      {
+        "text": "shows",
+        "startFrame": 448,
+        "endFrame": 459,
+        "start": 14.94,
+        "end": 15.3
+      },
+      {
+        "text": "off",
+        "startFrame": 459,
+        "endFrame": 471,
+        "start": 15.3,
+        "end": 15.7
+      },
+      {
+        "text": "the",
+        "startFrame": 471,
+        "endFrame": 478,
+        "start": 15.7,
+        "end": 15.94
+      },
+      {
+        "text": "bone",
+        "startFrame": 478,
+        "endFrame": 483,
+        "start": 15.94,
+        "end": 16.1
+      },
+      {
+        "text": "structure,",
+        "startFrame": 483,
+        "endFrame": 496,
+        "start": 16.1,
+        "end": 16.54
+      }
+    ]
+  },
+  {
+    "startFrame": 506,
+    "endFrame": 550,
+    "text": "but with nothing on top,",
+    "words": [
+      {
+        "text": "but",
+        "startFrame": 506,
+        "endFrame": 508,
+        "start": 16.88,
+        "end": 16.92
+      },
+      {
+        "text": "with",
+        "startFrame": 508,
+        "endFrame": 512,
+        "start": 16.92,
+        "end": 17.06
+      },
+      {
+        "text": "nothing",
+        "startFrame": 512,
+        "endFrame": 520,
+        "start": 17.06,
+        "end": 17.32
+      },
+      {
+        "text": "on",
+        "startFrame": 520,
+        "endFrame": 529,
+        "start": 17.32,
+        "end": 17.62
+      },
+      {
+        "text": "top,",
+        "startFrame": 529,
+        "endFrame": 538,
+        "start": 17.62,
+        "end": 17.94
+      }
+    ]
+  },
+  {
+    "startFrame": 550,
+    "endFrame": 619,
+    "text": "his jaw has to do all the work.",
+    "words": [
+      {
+        "text": "his",
+        "startFrame": 551,
+        "endFrame": 553,
+        "start": 18.36,
+        "end": 18.42
+      },
+      {
+        "text": "jaw",
+        "startFrame": 553,
+        "endFrame": 563,
+        "start": 18.42,
+        "end": 18.76
+      },
+      {
+        "text": "has",
+        "startFrame": 563,
+        "endFrame": 575,
+        "start": 18.76,
+        "end": 19.18
+      },
+      {
+        "text": "to",
+        "startFrame": 575,
+        "endFrame": 582,
+        "start": 19.18,
+        "end": 19.4
+      },
+      {
+        "text": "do",
+        "startFrame": 582,
+        "endFrame": 586,
+        "start": 19.4,
+        "end": 19.54
+      },
+      {
+        "text": "all",
+        "startFrame": 586,
+        "endFrame": 593,
+        "start": 19.54,
+        "end": 19.78
+      },
+      {
+        "text": "the",
+        "startFrame": 593,
+        "endFrame": 598,
+        "start": 19.78,
+        "end": 19.92
+      },
+      {
+        "text": "work.",
+        "startFrame": 598,
+        "endFrame": 604,
+        "start": 19.92,
+        "end": 20.14
+      }
+    ]
+  },
+  {
+    "startFrame": 619,
+    "endFrame": 654,
+    "text": "C-tier.",
+    "words": [
+      {
+        "text": "C",
+        "startFrame": 620,
+        "endFrame": 620,
+        "start": 20.66,
+        "end": 20.68
+      },
+      {
+        "text": "-tier.",
+        "startFrame": 620,
+        "endFrame": 630,
+        "start": 20.68,
+        "end": 21.0
+      }
+    ],
+    "tierLetter": "C",
+    "tierColor": "#f97316"
+  },
+  {
+    "startFrame": 654,
+    "endFrame": 750,
+    "text": "A short textured crop looks clean for two weeks,",
+    "words": [
+      {
+        "text": "A",
+        "startFrame": 655,
+        "endFrame": 656,
+        "start": 21.82,
+        "end": 21.88
+      },
+      {
+        "text": "short",
+        "startFrame": 656,
+        "endFrame": 662,
+        "start": 21.88,
+        "end": 22.08
+      },
+      {
+        "text": "textured",
+        "startFrame": 662,
+        "endFrame": 678,
+        "start": 22.08,
+        "end": 22.6
+      },
+      {
+        "text": "crop",
+        "startFrame": 678,
+        "endFrame": 685,
+        "start": 22.6,
+        "end": 22.84
+      },
+      {
+        "text": "looks",
+        "startFrame": 685,
+        "endFrame": 698,
+        "start": 22.84,
+        "end": 23.28
+      },
+      {
+        "text": "clean",
+        "startFrame": 698,
+        "endFrame": 707,
+        "start": 23.28,
+        "end": 23.58
+      },
+      {
+        "text": "for",
+        "startFrame": 707,
+        "endFrame": 719,
+        "start": 23.58,
+        "end": 23.96
+      },
+      {
+        "text": "two",
+        "startFrame": 719,
+        "endFrame": 724,
+        "start": 23.96,
+        "end": 24.14
+      },
+      {
+        "text": "weeks,",
+        "startFrame": 724,
+        "endFrame": 733,
+        "start": 24.14,
+        "end": 24.44
+      }
+    ]
+  },
+  {
+    "startFrame": 750,
+    "endFrame": 805,
+    "text": "then grows out flat on top",
+    "words": [
+      {
+        "text": "then",
+        "startFrame": 752,
+        "endFrame": 757,
+        "start": 25.06,
+        "end": 25.22
+      },
+      {
+        "text": "grows",
+        "startFrame": 757,
+        "endFrame": 762,
+        "start": 25.22,
+        "end": 25.4
+      },
+      {
+        "text": "out",
+        "startFrame": 762,
+        "endFrame": 772,
+        "start": 25.4,
+        "end": 25.72
+      },
+      {
+        "text": "flat",
+        "startFrame": 772,
+        "endFrame": 780,
+        "start": 25.72,
+        "end": 26.0
+      },
+      {
+        "text": "on",
+        "startFrame": 780,
+        "endFrame": 788,
+        "start": 26.0,
+        "end": 26.26
+      },
+      {
+        "text": "top",
+        "startFrame": 788,
+        "endFrame": 796,
+        "start": 26.26,
+        "end": 26.52
+      }
+    ]
+  },
+  {
+    "startFrame": 805,
+    "endFrame": 863,
+    "text": "and heavy on the sides.",
+    "words": [
+      {
+        "text": "and",
+        "startFrame": 796,
+        "endFrame": 805,
+        "start": 26.52,
+        "end": 26.84
+      },
+      {
+        "text": "heavy",
+        "startFrame": 805,
+        "endFrame": 815,
+        "start": 26.84,
+        "end": 27.18
+      },
+      {
+        "text": "on",
+        "startFrame": 815,
+        "endFrame": 821,
+        "start": 27.18,
+        "end": 27.38
+      },
+      {
+        "text": "the",
+        "startFrame": 821,
+        "endFrame": 826,
+        "start": 27.38,
+        "end": 27.52
+      },
+      {
+        "text": "sides.",
+        "startFrame": 826,
+        "endFrame": 839,
+        "start": 27.52,
+        "end": 27.98
+      }
+    ]
+  },
+  {
+    "startFrame": 863,
+    "endFrame": 898,
+    "text": "B-tier.",
+    "words": [
+      {
+        "text": "B",
+        "startFrame": 864,
+        "endFrame": 872,
+        "start": 28.8,
+        "end": 29.08
+      },
+      {
+        "text": "-tier.",
+        "startFrame": 872,
+        "endFrame": 884,
+        "start": 29.08,
+        "end": 29.48
+      }
+    ],
+    "tierLetter": "B",
+    "tierColor": "#eab308"
+  },
+  {
+    "startFrame": 898,
+    "endFrame": 965,
+    "text": "Curtains with a middle part frame his eyes,",
+    "words": [
+      {
+        "text": "Curtains",
+        "startFrame": 898,
+        "endFrame": 912,
+        "start": 29.94,
+        "end": 30.4
+      },
+      {
+        "text": "with",
+        "startFrame": 912,
+        "endFrame": 917,
+        "start": 30.4,
+        "end": 30.56
+      },
+      {
+        "text": "a",
+        "startFrame": 917,
+        "endFrame": 920,
+        "start": 30.56,
+        "end": 30.66
+      },
+      {
+        "text": "middle",
+        "startFrame": 920,
+        "endFrame": 925,
+        "start": 30.66,
+        "end": 30.84
+      },
+      {
+        "text": "part",
+        "startFrame": 925,
+        "endFrame": 934,
+        "start": 30.84,
+        "end": 31.14
+      },
+      {
+        "text": "frame",
+        "startFrame": 934,
+        "endFrame": 941,
+        "start": 31.14,
+        "end": 31.38
+      },
+      {
+        "text": "his",
+        "startFrame": 941,
+        "endFrame": 949,
+        "start": 31.38,
+        "end": 31.64
+      },
+      {
+        "text": "eyes,",
+        "startFrame": 949,
+        "endFrame": 958,
+        "start": 31.64,
+        "end": 31.92
+      }
+    ]
+  },
+  {
+    "startFrame": 965,
+    "endFrame": 1088,
+    "text": "but the part draws a straight line down a face that's already long.",
+    "words": [
+      {
+        "text": "but",
+        "startFrame": 965,
+        "endFrame": 967,
+        "start": 32.18,
+        "end": 32.24
+      },
+      {
+        "text": "the",
+        "startFrame": 967,
+        "endFrame": 972,
+        "start": 32.24,
+        "end": 32.4
+      },
+      {
+        "text": "part",
+        "startFrame": 972,
+        "endFrame": 980,
+        "start": 32.4,
+        "end": 32.66
+      },
+      {
+        "text": "draws",
+        "startFrame": 980,
+        "endFrame": 987,
+        "start": 32.66,
+        "end": 32.9
+      },
+      {
+        "text": "a",
+        "startFrame": 987,
+        "endFrame": 995,
+        "start": 32.9,
+        "end": 33.18
+      },
+      {
+        "text": "straight",
+        "startFrame": 995,
+        "endFrame": 1003,
+        "start": 33.18,
+        "end": 33.42
+      },
+      {
+        "text": "line",
+        "startFrame": 1003,
+        "endFrame": 1013,
+        "start": 33.42,
+        "end": 33.76
+      },
+      {
+        "text": "down",
+        "startFrame": 1013,
+        "endFrame": 1024,
+        "start": 33.76,
+        "end": 34.14
+      },
+      {
+        "text": "a",
+        "startFrame": 1024,
+        "endFrame": 1029,
+        "start": 34.14,
+        "end": 34.3
+      },
+      {
+        "text": "face",
+        "startFrame": 1029,
+        "endFrame": 1036,
+        "start": 34.3,
+        "end": 34.54
+      },
+      {
+        "text": "that's",
+        "startFrame": 1036,
+        "endFrame": 1047,
+        "start": 34.54,
+        "end": 34.9
+      },
+      {
+        "text": "already",
+        "startFrame": 1047,
+        "endFrame": 1055,
+        "start": 34.9,
+        "end": 35.18
+      },
+      {
+        "text": "long.",
+        "startFrame": 1055,
+        "endFrame": 1066,
+        "start": 35.18,
+        "end": 35.54
+      }
+    ]
+  },
+  {
+    "startFrame": 1088,
+    "endFrame": 1126,
+    "text": "A-tier.",
+    "words": [
+      {
+        "text": "A",
+        "startFrame": 1089,
+        "endFrame": 1091,
+        "start": 36.3,
+        "end": 36.38
+      },
+      {
+        "text": "-tier.",
+        "startFrame": 1091,
+        "endFrame": 1102,
+        "start": 36.38,
+        "end": 36.74
+      }
+    ],
+    "tierLetter": "A",
+    "tierColor": "#22c55e"
+  },
+  {
+    "startFrame": 1126,
+    "endFrame": 1176,
+    "text": "And the one he wears best,",
+    "words": [
+      {
+        "text": "And",
+        "startFrame": 1127,
+        "endFrame": 1132,
+        "start": 37.58,
+        "end": 37.74
+      },
+      {
+        "text": "the",
+        "startFrame": 1132,
+        "endFrame": 1135,
+        "start": 37.74,
+        "end": 37.84
+      },
+      {
+        "text": "one",
+        "startFrame": 1135,
+        "endFrame": 1140,
+        "start": 37.84,
+        "end": 38.0
+      },
+      {
+        "text": "he",
+        "startFrame": 1140,
+        "endFrame": 1145,
+        "start": 38.0,
+        "end": 38.16
+      },
+      {
+        "text": "wears",
+        "startFrame": 1145,
+        "endFrame": 1151,
+        "start": 38.16,
+        "end": 38.36
+      },
+      {
+        "text": "best,",
+        "startFrame": 1151,
+        "endFrame": 1159,
+        "start": 38.36,
+        "end": 38.64
+      }
+    ]
+  },
+  {
+    "startFrame": 1176,
+    "endFrame": 1220,
+    "text": "his own curly shag,",
+    "words": [
+      {
+        "text": "his",
+        "startFrame": 1176,
+        "endFrame": 1179,
+        "start": 39.2,
+        "end": 39.3
+      },
+      {
+        "text": "own",
+        "startFrame": 1179,
+        "endFrame": 1186,
+        "start": 39.3,
+        "end": 39.52
+      },
+      {
+        "text": "curly",
+        "startFrame": 1186,
+        "endFrame": 1192,
+        "start": 39.52,
+        "end": 39.74
+      },
+      {
+        "text": "shag,",
+        "startFrame": 1192,
+        "endFrame": 1214,
+        "start": 39.74,
+        "end": 40.48
+      }
+    ]
+  },
+  {
+    "startFrame": 1220,
+    "endFrame": 1250,
+    "text": "cut with scissors,",
+    "words": [
+      {
+        "text": "cut",
+        "startFrame": 1221,
+        "endFrame": 1228,
+        "start": 40.7,
+        "end": 40.92
+      },
+      {
+        "text": "with",
+        "startFrame": 1228,
+        "endFrame": 1233,
+        "start": 40.92,
+        "end": 41.1
+      },
+      {
+        "text": "scissors,",
+        "startFrame": 1233,
+        "endFrame": 1242,
+        "start": 41.1,
+        "end": 41.4
+      }
+    ]
+  },
+  {
+    "startFrame": 1250,
+    "endFrame": 1297,
+    "text": "the fringe at his brows,",
+    "words": [
+      {
+        "text": "the",
+        "startFrame": 1252,
+        "endFrame": 1253,
+        "start": 41.72,
+        "end": 41.78
+      },
+      {
+        "text": "fringe",
+        "startFrame": 1253,
+        "endFrame": 1260,
+        "start": 41.78,
+        "end": 42.0
+      },
+      {
+        "text": "at",
+        "startFrame": 1260,
+        "endFrame": 1268,
+        "start": 42.0,
+        "end": 42.26
+      },
+      {
+        "text": "his",
+        "startFrame": 1268,
+        "endFrame": 1272,
+        "start": 42.26,
+        "end": 42.4
+      },
+      {
+        "text": "brows,",
+        "startFrame": 1272,
+        "endFrame": 1292,
+        "start": 42.4,
+        "end": 43.08
+      }
+    ]
+  },
+  {
+    "startFrame": 1297,
+    "endFrame": 1375,
+    "text": "and the sides full over the ears.",
+    "words": [
+      {
+        "text": "and",
+        "startFrame": 1297,
+        "endFrame": 1303,
+        "start": 43.24,
+        "end": 43.44
+      },
+      {
+        "text": "the",
+        "startFrame": 1303,
+        "endFrame": 1306,
+        "start": 43.44,
+        "end": 43.54
+      },
+      {
+        "text": "sides",
+        "startFrame": 1306,
+        "endFrame": 1318,
+        "start": 43.54,
+        "end": 43.94
+      },
+      {
+        "text": "full",
+        "startFrame": 1318,
+        "endFrame": 1327,
+        "start": 43.94,
+        "end": 44.22
+      },
+      {
+        "text": "over",
+        "startFrame": 1327,
+        "endFrame": 1337,
+        "start": 44.22,
+        "end": 44.58
+      },
+      {
+        "text": "the",
+        "startFrame": 1337,
+        "endFrame": 1341,
+        "start": 44.58,
+        "end": 44.7
+      },
+      {
+        "text": "ears.",
+        "startFrame": 1341,
+        "endFrame": 1350,
+        "start": 44.7,
+        "end": 45.0
+      }
+    ]
+  },
+  {
+    "startFrame": 1375,
+    "endFrame": 1476,
+    "text": "It frames his face instead of stretching it.",
+    "words": [
+      {
+        "text": "It",
+        "startFrame": 1375,
+        "endFrame": 1378,
+        "start": 45.84,
+        "end": 45.94
+      },
+      {
+        "text": "frames",
+        "startFrame": 1378,
+        "endFrame": 1384,
+        "start": 45.94,
+        "end": 46.14
+      },
+      {
+        "text": "his",
+        "startFrame": 1384,
+        "endFrame": 1397,
+        "start": 46.14,
+        "end": 46.56
+      },
+      {
+        "text": "face",
+        "startFrame": 1397,
+        "endFrame": 1406,
+        "start": 46.56,
+        "end": 46.86
+      },
+      {
+        "text": "instead",
+        "startFrame": 1406,
+        "endFrame": 1423,
+        "start": 46.86,
+        "end": 47.42
+      },
+      {
+        "text": "of",
+        "startFrame": 1423,
+        "endFrame": 1433,
+        "start": 47.42,
+        "end": 47.76
+      },
+      {
+        "text": "stretching",
+        "startFrame": 1433,
+        "endFrame": 1442,
+        "start": 47.76,
+        "end": 48.06
+      },
+      {
+        "text": "it.",
+        "startFrame": 1442,
+        "endFrame": 1451,
+        "start": 48.06,
+        "end": 48.36
+      }
+    ]
+  },
+  {
+    "startFrame": 1476,
+    "endFrame": 1518,
+    "text": "S-tier.",
+    "words": [
+      {
+        "text": "S",
+        "startFrame": 1477,
+        "endFrame": 1481,
+        "start": 49.24,
+        "end": 49.38
+      },
+      {
+        "text": "-tier.",
+        "startFrame": 1481,
+        "endFrame": 1492,
+        "start": 49.38,
+        "end": 49.72
+      }
+    ],
+    "tierLetter": "S",
+    "tierColor": "#3b82f6"
+  },
+  {
+    "startFrame": 1518,
+    "endFrame": 1595,
+    "text": "Want to know which haircut suits your face?",
+    "words": [
+      {
+        "text": "Want",
+        "startFrame": 1519,
+        "endFrame": 1526,
+        "start": 50.64,
+        "end": 50.86
+      },
+      {
+        "text": "to",
+        "startFrame": 1526,
+        "endFrame": 1529,
+        "start": 50.86,
+        "end": 50.96
+      },
+      {
+        "text": "know",
+        "startFrame": 1529,
+        "endFrame": 1532,
+        "start": 50.96,
+        "end": 51.08
+      },
+      {
+        "text": "which",
+        "startFrame": 1532,
+        "endFrame": 1540,
+        "start": 51.08,
+        "end": 51.32
+      },
+      {
+        "text": "haircut",
+        "startFrame": 1540,
+        "endFrame": 1546,
+        "start": 51.32,
+        "end": 51.54
+      },
+      {
+        "text": "suits",
+        "startFrame": 1546,
+        "endFrame": 1558,
+        "start": 51.54,
+        "end": 51.92
+      },
+      {
+        "text": "your",
+        "startFrame": 1558,
+        "endFrame": 1566,
+        "start": 51.92,
+        "end": 52.2
+      },
+      {
+        "text": "face?",
+        "startFrame": 1566,
+        "endFrame": 1574,
+        "start": 52.2,
+        "end": 52.46
+      }
+    ]
+  },
+  {
+    "startFrame": 1595,
+    "endFrame": 1660,
+    "text": "Comment POTENTIAL AI,",
+    "words": [
+      {
+        "text": "Comment",
+        "startFrame": 1596,
+        "endFrame": 1610,
+        "start": 53.2,
+        "end": 53.66
+      },
+      {
+        "text": "POTENTIAL",
+        "startFrame": 1610,
+        "endFrame": 1630,
+        "start": 53.66,
+        "end": 54.34
+      },
+      {
+        "text": "AI,",
+        "startFrame": 1630,
+        "endFrame": 1644,
+        "start": 54.34,
+        "end": 54.8
+      }
+    ]
+  },
+  {
+    "startFrame": 1660,
+    "endFrame": 1753,
+    "text": "and I'll send you the link to the app that tells you.",
+    "words": [
+      {
+        "text": "and",
+        "startFrame": 1663,
+        "endFrame": 1667,
+        "start": 55.42,
+        "end": 55.56
+      },
+      {
+        "text": "I'll",
+        "startFrame": 1667,
+        "endFrame": 1674,
+        "start": 55.56,
+        "end": 55.8
+      },
+      {
+        "text": "send",
+        "startFrame": 1674,
+        "endFrame": 1681,
+        "start": 55.8,
+        "end": 56.04
+      },
+      {
+        "text": "you",
+        "startFrame": 1681,
+        "endFrame": 1688,
+        "start": 56.04,
+        "end": 56.28
+      },
+      {
+        "text": "the",
+        "startFrame": 1688,
+        "endFrame": 1693,
+        "start": 56.28,
+        "end": 56.44
+      },
+      {
+        "text": "link",
+        "startFrame": 1693,
+        "endFrame": 1700,
+        "start": 56.44,
+        "end": 56.68
+      },
+      {
+        "text": "to",
+        "startFrame": 1700,
+        "endFrame": 1707,
+        "start": 56.68,
+        "end": 56.9
+      },
+      {
+        "text": "the",
+        "startFrame": 1707,
+        "endFrame": 1711,
+        "start": 56.9,
+        "end": 57.02
+      },
+      {
+        "text": "app",
+        "startFrame": 1711,
+        "endFrame": 1719,
+        "start": 57.02,
+        "end": 57.3
+      },
+      {
+        "text": "that",
+        "startFrame": 1719,
+        "endFrame": 1726,
+        "start": 57.3,
+        "end": 57.52
+      },
+      {
+        "text": "tells",
+        "startFrame": 1726,
+        "endFrame": 1733,
+        "start": 57.52,
+        "end": 57.76
+      },
+      {
+        "text": "you.",
+        "startFrame": 1733,
+        "endFrame": 1741,
+        "start": 57.76,
+        "end": 58.04
+      }
+    ]
+  }
+]

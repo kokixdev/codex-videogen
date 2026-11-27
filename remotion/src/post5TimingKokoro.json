@@ -1,0 +1,3341 @@
+{
+  "duration": 57.925375,
+  "totalFrames": 1768,
+  "audioFile": "post5-recreation/narration-kokoro.mp3",
+  "subtitles": [
+    {
+      "text": "Do you have",
+      "startFrame": 0,
+      "endFrame": 10,
+      "words": [
+        {
+          "word": "Do",
+          "start": 0.0,
+          "end": 0.08,
+          "startFrame": 0,
+          "endFrame": 2
+        },
+        {
+          "word": "you",
+          "start": 0.08,
+          "end": 0.16,
+          "startFrame": 2,
+          "endFrame": 5
+        },
+        {
+          "word": "have",
+          "start": 0.16,
+          "end": 0.32,
+          "startFrame": 5,
+          "endFrame": 10
+        }
+      ]
+    },
+    {
+      "text": "cute eyes or",
+      "startFrame": 10,
+      "endFrame": 30,
+      "words": [
+        {
+          "word": "cute",
+          "start": 0.32,
+          "end": 0.48,
+          "startFrame": 10,
+          "endFrame": 14
+        },
+        {
+          "word": "eyes",
+          "start": 0.48,
+          "end": 0.8,
+          "startFrame": 14,
+          "endFrame": 24
+        },
+        {
+          "word": "or",
+          "start": 0.8,
+          "end": 1.0,
+          "startFrame": 24,
+          "endFrame": 30
+        }
+      ]
+    },
+    {
+      "text": "hot eyes? Here",
+      "startFrame": 30,
+      "endFrame": 61,
+      "words": [
+        {
+          "word": "hot",
+          "start": 1.0,
+          "end": 1.16,
+          "startFrame": 30,
+          "endFrame": 35
+        },
+        {
+          "word": "eyes?",
+          "start": 1.16,
+          "end": 1.56,
+          "startFrame": 35,
+          "endFrame": 47
+        },
+        {
+          "word": "Here",
+          "start": 1.9,
+          "end": 2.02,
+          "startFrame": 57,
+          "endFrame": 61
+        }
+      ]
+    },
+    {
+      "text": "is how to",
+      "startFrame": 61,
+      "endFrame": 71,
+      "words": [
+        {
+          "word": "is",
+          "start": 2.02,
+          "end": 2.12,
+          "startFrame": 61,
+          "endFrame": 64
+        },
+        {
+          "word": "how",
+          "start": 2.12,
+          "end": 2.26,
+          "startFrame": 64,
+          "endFrame": 68
+        },
+        {
+          "word": "to",
+          "start": 2.26,
+          "end": 2.38,
+          "startFrame": 68,
+          "endFrame": 71
+        }
+      ]
+    },
+    {
+      "text": "tell. Cute eyes",
+      "startFrame": 71,
+      "endFrame": 105,
+      "words": [
+        {
+          "word": "tell.",
+          "start": 2.38,
+          "end": 2.56,
+          "startFrame": 71,
+          "endFrame": 77
+        },
+        {
+          "word": "Cute",
+          "start": 3.04,
+          "end": 3.2,
+          "startFrame": 91,
+          "endFrame": 96
+        },
+        {
+          "word": "eyes",
+          "start": 3.2,
+          "end": 3.5,
+          "startFrame": 96,
+          "endFrame": 105
+        }
+      ]
+    },
+    {
+      "text": "are the ones",
+      "startFrame": 105,
+      "endFrame": 121,
+      "words": [
+        {
+          "word": "are",
+          "start": 3.5,
+          "end": 3.74,
+          "startFrame": 105,
+          "endFrame": 112
+        },
+        {
+          "word": "the",
+          "start": 3.74,
+          "end": 3.84,
+          "startFrame": 112,
+          "endFrame": 115
+        },
+        {
+          "word": "ones",
+          "start": 3.84,
+          "end": 4.02,
+          "startFrame": 115,
+          "endFrame": 121
+        }
+      ]
+    },
+    {
+      "text": "your brain reads",
+      "startFrame": 121,
+      "endFrame": 143,
+      "words": [
+        {
+          "word": "your",
+          "start": 4.02,
+          "end": 4.18,
+          "startFrame": 121,
+          "endFrame": 125
+        },
+        {
+          "word": "brain",
+          "start": 4.18,
+          "end": 4.44,
+          "startFrame": 125,
+          "endFrame": 133
+        },
+        {
+          "word": "reads",
+          "start": 4.44,
+          "end": 4.78,
+          "startFrame": 133,
+          "endFrame": 143
+        }
+      ]
+    },
+    {
+      "text": "as young. They",
+      "startFrame": 143,
+      "endFrame": 178,
+      "words": [
+        {
+          "word": "as",
+          "start": 4.78,
+          "end": 5.02,
+          "startFrame": 143,
+          "endFrame": 151
+        },
+        {
+          "word": "young.",
+          "start": 5.02,
+          "end": 5.26,
+          "startFrame": 151,
+          "endFrame": 158
+        },
+        {
+          "word": "They",
+          "start": 5.84,
+          "end": 5.92,
+          "startFrame": 175,
+          "endFrame": 178
+        }
+      ]
+    },
+    {
+      "text": "sit round or",
+      "startFrame": 178,
+      "endFrame": 200,
+      "words": [
+        {
+          "word": "sit",
+          "start": 5.92,
+          "end": 6.08,
+          "startFrame": 178,
+          "endFrame": 182
+        },
+        {
+          "word": "round",
+          "start": 6.08,
+          "end": 6.36,
+          "startFrame": 182,
+          "endFrame": 191
+        },
+        {
+          "word": "or",
+          "start": 6.36,
+          "end": 6.68,
+          "startFrame": 191,
+          "endFrame": 200
+        }
+      ]
+    },
+    {
+      "text": "more open, with",
+      "startFrame": 200,
+      "endFrame": 227,
+      "words": [
+        {
+          "word": "more",
+          "start": 6.68,
+          "end": 6.86,
+          "startFrame": 200,
+          "endFrame": 206
+        },
+        {
+          "word": "open,",
+          "start": 6.86,
+          "end": 7.24,
+          "startFrame": 206,
+          "endFrame": 217
+        },
+        {
+          "word": "with",
+          "start": 7.48,
+          "end": 7.58,
+          "startFrame": 224,
+          "endFrame": 227
+        }
+      ]
+    },
+    {
+      "text": "more of the",
+      "startFrame": 227,
+      "endFrame": 241,
+      "words": [
+        {
+          "word": "more",
+          "start": 7.58,
+          "end": 7.78,
+          "startFrame": 227,
+          "endFrame": 233
+        },
+        {
+          "word": "of",
+          "start": 7.78,
+          "end": 7.92,
+          "startFrame": 233,
+          "endFrame": 238
+        },
+        {
+          "word": "the",
+          "start": 7.92,
+          "end": 8.02,
+          "startFrame": 238,
+          "endFrame": 241
+        }
+      ]
+    },
+    {
+      "text": "upper lid showing.",
+      "startFrame": 241,
+      "endFrame": 280,
+      "words": [
+        {
+          "word": "upper",
+          "start": 8.02,
+          "end": 8.2,
+          "startFrame": 241,
+          "endFrame": 246
+        },
+        {
+          "word": "lid",
+          "start": 8.2,
+          "end": 8.46,
+          "startFrame": 246,
+          "endFrame": 254
+        },
+        {
+          "word": "showing.",
+          "start": 8.46,
+          "end": 8.7,
+          "startFrame": 254,
+          "endFrame": 261
+        }
+      ]
+    },
+    {
+      "text": "The outer corner",
+      "startFrame": 280,
+      "endFrame": 296,
+      "words": [
+        {
+          "word": "The",
+          "start": 9.32,
+          "end": 9.38,
+          "startFrame": 280,
+          "endFrame": 281
+        },
+        {
+          "word": "outer",
+          "start": 9.38,
+          "end": 9.52,
+          "startFrame": 281,
+          "endFrame": 286
+        },
+        {
+          "word": "corner",
+          "start": 9.52,
+          "end": 9.86,
+          "startFrame": 286,
+          "endFrame": 296
+        }
+      ]
+    },
+    {
+      "text": "stays level or",
+      "startFrame": 296,
+      "endFrame": 324,
+      "words": [
+        {
+          "word": "stays",
+          "start": 9.86,
+          "end": 10.16,
+          "startFrame": 296,
+          "endFrame": 305
+        },
+        {
+          "word": "level",
+          "start": 10.16,
+          "end": 10.54,
+          "startFrame": 305,
+          "endFrame": 316
+        },
+        {
+          "word": "or",
+          "start": 10.54,
+          "end": 10.8,
+          "startFrame": 316,
+          "endFrame": 324
+        }
+      ]
+    },
+    {
+      "text": "dips down a",
+      "startFrame": 324,
+      "endFrame": 344,
+      "words": [
+        {
+          "word": "dips",
+          "start": 10.8,
+          "end": 11.0,
+          "startFrame": 324,
+          "endFrame": 330
+        },
+        {
+          "word": "down",
+          "start": 11.0,
+          "end": 11.34,
+          "startFrame": 330,
+          "endFrame": 340
+        },
+        {
+          "word": "a",
+          "start": 11.34,
+          "end": 11.46,
+          "startFrame": 340,
+          "endFrame": 344
+        }
+      ]
+    },
+    {
+      "text": "touch, often with",
+      "startFrame": 344,
+      "endFrame": 378,
+      "words": [
+        {
+          "word": "touch,",
+          "start": 11.46,
+          "end": 11.68,
+          "startFrame": 344,
+          "endFrame": 350
+        },
+        {
+          "word": "often",
+          "start": 12.16,
+          "end": 12.44,
+          "startFrame": 365,
+          "endFrame": 373
+        },
+        {
+          "word": "with",
+          "start": 12.44,
+          "end": 12.6,
+          "startFrame": 373,
+          "endFrame": 378
+        }
+      ]
+    },
+    {
+      "text": "a little more",
+      "startFrame": 378,
+      "endFrame": 391,
+      "words": [
+        {
+          "word": "a",
+          "start": 12.6,
+          "end": 12.68,
+          "startFrame": 378,
+          "endFrame": 380
+        },
+        {
+          "word": "little",
+          "start": 12.68,
+          "end": 12.86,
+          "startFrame": 380,
+          "endFrame": 386
+        },
+        {
+          "word": "more",
+          "start": 12.86,
+          "end": 13.04,
+          "startFrame": 386,
+          "endFrame": 391
+        }
+      ]
+    },
+    {
+      "text": "white under the",
+      "startFrame": 391,
+      "endFrame": 412,
+      "words": [
+        {
+          "word": "white",
+          "start": 13.04,
+          "end": 13.28,
+          "startFrame": 391,
+          "endFrame": 398
+        },
+        {
+          "word": "under",
+          "start": 13.28,
+          "end": 13.56,
+          "startFrame": 398,
+          "endFrame": 407
+        },
+        {
+          "word": "the",
+          "start": 13.56,
+          "end": 13.72,
+          "startFrame": 407,
+          "endFrame": 412
+        }
+      ]
+    },
+    {
+      "text": "iris. Big and",
+      "startFrame": 412,
+      "endFrame": 448,
+      "words": [
+        {
+          "word": "iris.",
+          "start": 13.72,
+          "end": 14.16,
+          "startFrame": 412,
+          "endFrame": 425
+        },
+        {
+          "word": "Big",
+          "start": 14.62,
+          "end": 14.7,
+          "startFrame": 439,
+          "endFrame": 441
+        },
+        {
+          "word": "and",
+          "start": 14.7,
+          "end": 14.92,
+          "startFrame": 441,
+          "endFrame": 448
+        }
+      ]
+    },
+    {
+      "text": "soft like a",
+      "startFrame": 448,
+      "endFrame": 465,
+      "words": [
+        {
+          "word": "soft",
+          "start": 14.92,
+          "end": 15.12,
+          "startFrame": 448,
+          "endFrame": 454
+        },
+        {
+          "word": "like",
+          "start": 15.12,
+          "end": 15.4,
+          "startFrame": 454,
+          "endFrame": 462
+        },
+        {
+          "word": "a",
+          "start": 15.4,
+          "end": 15.5,
+          "startFrame": 462,
+          "endFrame": 465
+        }
+      ]
+    },
+    {
+      "text": "baby has, the",
+      "startFrame": 465,
+      "endFrame": 499,
+      "words": [
+        {
+          "word": "baby",
+          "start": 15.5,
+          "end": 15.72,
+          "startFrame": 465,
+          "endFrame": 472
+        },
+        {
+          "word": "has,",
+          "start": 15.72,
+          "end": 16.02,
+          "startFrame": 472,
+          "endFrame": 481
+        },
+        {
+          "word": "the",
+          "start": 16.54,
+          "end": 16.64,
+          "startFrame": 496,
+          "endFrame": 499
+        }
+      ]
+    },
+    {
+      "text": "shape your brain",
+      "startFrame": 499,
+      "endFrame": 520,
+      "words": [
+        {
+          "word": "shape",
+          "start": 16.64,
+          "end": 16.84,
+          "startFrame": 499,
+          "endFrame": 505
+        },
+        {
+          "word": "your",
+          "start": 16.84,
+          "end": 17.04,
+          "startFrame": 505,
+          "endFrame": 511
+        },
+        {
+          "word": "brain",
+          "start": 17.04,
+          "end": 17.32,
+          "startFrame": 511,
+          "endFrame": 520
+        }
+      ]
+    },
+    {
+      "text": "is wired to",
+      "startFrame": 520,
+      "endFrame": 541,
+      "words": [
+        {
+          "word": "is",
+          "start": 17.32,
+          "end": 17.52,
+          "startFrame": 520,
+          "endFrame": 526
+        },
+        {
+          "word": "wired",
+          "start": 17.52,
+          "end": 17.76,
+          "startFrame": 526,
+          "endFrame": 533
+        },
+        {
+          "word": "to",
+          "start": 17.76,
+          "end": 18.04,
+          "startFrame": 533,
+          "endFrame": 541
+        }
+      ]
+    },
+    {
+      "text": "read as gentle",
+      "startFrame": 541,
+      "endFrame": 564,
+      "words": [
+        {
+          "word": "read",
+          "start": 18.04,
+          "end": 18.24,
+          "startFrame": 541,
+          "endFrame": 547
+        },
+        {
+          "word": "as",
+          "start": 18.24,
+          "end": 18.5,
+          "startFrame": 547,
+          "endFrame": 555
+        },
+        {
+          "word": "gentle",
+          "start": 18.5,
+          "end": 18.8,
+          "startFrame": 555,
+          "endFrame": 564
+        }
+      ]
+    },
+    {
+      "text": "and approachable. Think",
+      "startFrame": 564,
+      "endFrame": 605,
+      "words": [
+        {
+          "word": "and",
+          "start": 18.8,
+          "end": 19.12,
+          "startFrame": 564,
+          "endFrame": 574
+        },
+        {
+          "word": "approachable.",
+          "start": 19.12,
+          "end": 19.66,
+          "startFrame": 574,
+          "endFrame": 590
+        },
+        {
+          "word": "Think",
+          "start": 20.14,
+          "end": 20.18,
+          "startFrame": 604,
+          "endFrame": 605
+        }
+      ]
+    },
+    {
+      "text": "of the friend",
+      "startFrame": 605,
+      "endFrame": 619,
+      "words": [
+        {
+          "word": "of",
+          "start": 20.18,
+          "end": 20.3,
+          "startFrame": 605,
+          "endFrame": 609
+        },
+        {
+          "word": "the",
+          "start": 20.3,
+          "end": 20.38,
+          "startFrame": 609,
+          "endFrame": 611
+        },
+        {
+          "word": "friend",
+          "start": 20.38,
+          "end": 20.62,
+          "startFrame": 611,
+          "endFrame": 619
+        }
+      ]
+    },
+    {
+      "text": "everyone calls cute,",
+      "startFrame": 619,
+      "endFrame": 662,
+      "words": [
+        {
+          "word": "everyone",
+          "start": 20.62,
+          "end": 21.04,
+          "startFrame": 619,
+          "endFrame": 631
+        },
+        {
+          "word": "calls",
+          "start": 21.04,
+          "end": 21.42,
+          "startFrame": 631,
+          "endFrame": 643
+        },
+        {
+          "word": "cute,",
+          "start": 21.42,
+          "end": 21.74,
+          "startFrame": 643,
+          "endFrame": 652
+        }
+      ]
+    },
+    {
+      "text": "but nobody can",
+      "startFrame": 662,
+      "endFrame": 683,
+      "words": [
+        {
+          "word": "but",
+          "start": 22.06,
+          "end": 22.2,
+          "startFrame": 662,
+          "endFrame": 666
+        },
+        {
+          "word": "nobody",
+          "start": 22.2,
+          "end": 22.4,
+          "startFrame": 666,
+          "endFrame": 672
+        },
+        {
+          "word": "can",
+          "start": 22.4,
+          "end": 22.76,
+          "startFrame": 672,
+          "endFrame": 683
+        }
+      ]
+    },
+    {
+      "text": "quite explain. Chances",
+      "startFrame": 683,
+      "endFrame": 733,
+      "words": [
+        {
+          "word": "quite",
+          "start": 22.76,
+          "end": 22.98,
+          "startFrame": 683,
+          "endFrame": 689
+        },
+        {
+          "word": "explain.",
+          "start": 22.98,
+          "end": 23.4,
+          "startFrame": 689,
+          "endFrame": 702
+        },
+        {
+          "word": "Chances",
+          "start": 24.1,
+          "end": 24.42,
+          "startFrame": 723,
+          "endFrame": 733
+        }
+      ]
+    },
+    {
+      "text": "are her eyes",
+      "startFrame": 733,
+      "endFrame": 754,
+      "words": [
+        {
+          "word": "are",
+          "start": 24.42,
+          "end": 24.68,
+          "startFrame": 733,
+          "endFrame": 740
+        },
+        {
+          "word": "her",
+          "start": 24.68,
+          "end": 24.78,
+          "startFrame": 740,
+          "endFrame": 743
+        },
+        {
+          "word": "eyes",
+          "start": 24.78,
+          "end": 25.14,
+          "startFrame": 743,
+          "endFrame": 754
+        }
+      ]
+    },
+    {
+      "text": "look exactly like",
+      "startFrame": 754,
+      "endFrame": 781,
+      "words": [
+        {
+          "word": "look",
+          "start": 25.14,
+          "end": 25.32,
+          "startFrame": 754,
+          "endFrame": 760
+        },
+        {
+          "word": "exactly",
+          "start": 25.32,
+          "end": 25.6,
+          "startFrame": 760,
+          "endFrame": 768
+        },
+        {
+          "word": "like",
+          "start": 25.6,
+          "end": 26.02,
+          "startFrame": 768,
+          "endFrame": 781
+        }
+      ]
+    },
+    {
+      "text": "this. Hot eyes",
+      "startFrame": 781,
+      "endFrame": 814,
+      "words": [
+        {
+          "word": "this.",
+          "start": 26.02,
+          "end": 26.2,
+          "startFrame": 781,
+          "endFrame": 786
+        },
+        {
+          "word": "Hot",
+          "start": 26.68,
+          "end": 26.8,
+          "startFrame": 800,
+          "endFrame": 804
+        },
+        {
+          "word": "eyes",
+          "start": 26.8,
+          "end": 27.14,
+          "startFrame": 804,
+          "endFrame": 814
+        }
+      ]
+    },
+    {
+      "text": "are the opposite",
+      "startFrame": 814,
+      "endFrame": 833,
+      "words": [
+        {
+          "word": "are",
+          "start": 27.14,
+          "end": 27.36,
+          "startFrame": 814,
+          "endFrame": 821
+        },
+        {
+          "word": "the",
+          "start": 27.36,
+          "end": 27.48,
+          "startFrame": 821,
+          "endFrame": 824
+        },
+        {
+          "word": "opposite",
+          "start": 27.48,
+          "end": 27.76,
+          "startFrame": 824,
+          "endFrame": 833
+        }
+      ]
+    },
+    {
+      "text": "signal. They sit",
+      "startFrame": 833,
+      "endFrame": 869,
+      "words": [
+        {
+          "word": "signal.",
+          "start": 27.76,
+          "end": 28.16,
+          "startFrame": 833,
+          "endFrame": 845
+        },
+        {
+          "word": "They",
+          "start": 28.68,
+          "end": 28.82,
+          "startFrame": 860,
+          "endFrame": 865
+        },
+        {
+          "word": "sit",
+          "start": 28.82,
+          "end": 28.98,
+          "startFrame": 865,
+          "endFrame": 869
+        }
+      ]
+    },
+    {
+      "text": "narrower and more",
+      "startFrame": 869,
+      "endFrame": 896,
+      "words": [
+        {
+          "word": "narrower",
+          "start": 28.98,
+          "end": 29.34,
+          "startFrame": 869,
+          "endFrame": 880
+        },
+        {
+          "word": "and",
+          "start": 29.34,
+          "end": 29.7,
+          "startFrame": 880,
+          "endFrame": 891
+        },
+        {
+          "word": "more",
+          "start": 29.7,
+          "end": 29.86,
+          "startFrame": 891,
+          "endFrame": 896
+        }
+      ]
+    },
+    {
+      "text": "horizontal than the",
+      "startFrame": 896,
+      "endFrame": 899,
+      "words": [
+        {
+          "word": "horizontal",
+          "start": 29.86,
+          "end": 29.98,
+          "startFrame": 896,
+          "endFrame": 899
+        },
+        {
+          "word": "than",
+          "start": 29.98,
+          "end": 29.98,
+          "startFrame": 899,
+          "endFrame": 899
+        },
+        {
+          "word": "the",
+          "start": 29.98,
+          "end": 29.98,
+          "startFrame": 899,
+          "endFrame": 899
+        }
+      ]
+    },
+    {
+      "text": "other. The eyes",
+      "startFrame": 899,
+      "endFrame": 912,
+      "words": [
+        {
+          "word": "other.",
+          "start": 29.98,
+          "end": 29.98,
+          "startFrame": 899,
+          "endFrame": 899
+        },
+        {
+          "word": "The",
+          "start": 29.98,
+          "end": 30.4,
+          "startFrame": 899,
+          "endFrame": 912
+        },
+        {
+          "word": "eyes",
+          "start": 30.4,
+          "end": 30.4,
+          "startFrame": 912,
+          "endFrame": 912
+        }
+      ]
+    },
+    {
+      "text": "look very horizontal",
+      "startFrame": 912,
+      "endFrame": 912,
+      "words": [
+        {
+          "word": "look",
+          "start": 30.4,
+          "end": 30.4,
+          "startFrame": 912,
+          "endFrame": 912
+        },
+        {
+          "word": "very",
+          "start": 30.4,
+          "end": 30.4,
+          "startFrame": 912,
+          "endFrame": 912
+        },
+        {
+          "word": "horizontal",
+          "start": 30.4,
+          "end": 30.4,
+          "startFrame": 912,
+          "endFrame": 912
+        }
+      ]
+    },
+    {
+      "text": "with less upper",
+      "startFrame": 912,
+      "endFrame": 933,
+      "words": [
+        {
+          "word": "with",
+          "start": 30.4,
+          "end": 30.66,
+          "startFrame": 912,
+          "endFrame": 920
+        },
+        {
+          "word": "less",
+          "start": 30.66,
+          "end": 30.84,
+          "startFrame": 920,
+          "endFrame": 925
+        },
+        {
+          "word": "upper",
+          "start": 30.84,
+          "end": 31.1,
+          "startFrame": 925,
+          "endFrame": 933
+        }
+      ]
+    },
+    {
+      "text": "lid showing, and",
+      "startFrame": 933,
+      "endFrame": 967,
+      "words": [
+        {
+          "word": "lid",
+          "start": 31.1,
+          "end": 31.32,
+          "startFrame": 933,
+          "endFrame": 940
+        },
+        {
+          "word": "showing,",
+          "start": 31.32,
+          "end": 31.54,
+          "startFrame": 940,
+          "endFrame": 946
+        },
+        {
+          "word": "and",
+          "start": 32.14,
+          "end": 32.22,
+          "startFrame": 964,
+          "endFrame": 967
+        }
+      ]
+    },
+    {
+      "text": "the outer corners",
+      "startFrame": 967,
+      "endFrame": 983,
+      "words": [
+        {
+          "word": "the",
+          "start": 32.22,
+          "end": 32.28,
+          "startFrame": 967,
+          "endFrame": 968
+        },
+        {
+          "word": "outer",
+          "start": 32.28,
+          "end": 32.42,
+          "startFrame": 968,
+          "endFrame": 973
+        },
+        {
+          "word": "corners",
+          "start": 32.42,
+          "end": 32.76,
+          "startFrame": 973,
+          "endFrame": 983
+        }
+      ]
+    },
+    {
+      "text": "lift up instead",
+      "startFrame": 983,
+      "endFrame": 1010,
+      "words": [
+        {
+          "word": "lift",
+          "start": 32.76,
+          "end": 33.1,
+          "startFrame": 983,
+          "endFrame": 993
+        },
+        {
+          "word": "up",
+          "start": 33.1,
+          "end": 33.34,
+          "startFrame": 993,
+          "endFrame": 1000
+        },
+        {
+          "word": "instead",
+          "start": 33.34,
+          "end": 33.66,
+          "startFrame": 1000,
+          "endFrame": 1010
+        }
+      ]
+    },
+    {
+      "text": "of dropping. The",
+      "startFrame": 1010,
+      "endFrame": 1045,
+      "words": [
+        {
+          "word": "of",
+          "start": 33.66,
+          "end": 33.82,
+          "startFrame": 1010,
+          "endFrame": 1015
+        },
+        {
+          "word": "dropping.",
+          "start": 33.82,
+          "end": 34.08,
+          "startFrame": 1015,
+          "endFrame": 1022
+        },
+        {
+          "word": "The",
+          "start": 34.72,
+          "end": 34.82,
+          "startFrame": 1042,
+          "endFrame": 1045
+        }
+      ]
+    },
+    {
+      "text": "eyes look aimed",
+      "startFrame": 1045,
+      "endFrame": 1066,
+      "words": [
+        {
+          "word": "eyes",
+          "start": 34.82,
+          "end": 35.1,
+          "startFrame": 1045,
+          "endFrame": 1053
+        },
+        {
+          "word": "look",
+          "start": 35.1,
+          "end": 35.32,
+          "startFrame": 1053,
+          "endFrame": 1060
+        },
+        {
+          "word": "aimed",
+          "start": 35.32,
+          "end": 35.54,
+          "startFrame": 1060,
+          "endFrame": 1066
+        }
+      ]
+    },
+    {
+      "text": "at you instead",
+      "startFrame": 1066,
+      "endFrame": 1086,
+      "words": [
+        {
+          "word": "at",
+          "start": 35.54,
+          "end": 35.78,
+          "startFrame": 1066,
+          "endFrame": 1073
+        },
+        {
+          "word": "you",
+          "start": 35.78,
+          "end": 35.9,
+          "startFrame": 1073,
+          "endFrame": 1077
+        },
+        {
+          "word": "instead",
+          "start": 35.9,
+          "end": 36.2,
+          "startFrame": 1077,
+          "endFrame": 1086
+        }
+      ]
+    },
+    {
+      "text": "of open to",
+      "startFrame": 1086,
+      "endFrame": 1105,
+      "words": [
+        {
+          "word": "of",
+          "start": 36.2,
+          "end": 36.32,
+          "startFrame": 1086,
+          "endFrame": 1090
+        },
+        {
+          "word": "open",
+          "start": 36.32,
+          "end": 36.58,
+          "startFrame": 1090,
+          "endFrame": 1097
+        },
+        {
+          "word": "to",
+          "start": 36.58,
+          "end": 36.82,
+          "startFrame": 1097,
+          "endFrame": 1105
+        }
+      ]
+    },
+    {
+      "text": "you. Where cute",
+      "startFrame": 1105,
+      "endFrame": 1129,
+      "words": [
+        {
+          "word": "you.",
+          "start": 36.82,
+          "end": 36.98,
+          "startFrame": 1105,
+          "endFrame": 1109
+        },
+        {
+          "word": "Where",
+          "start": 37.34,
+          "end": 37.48,
+          "startFrame": 1120,
+          "endFrame": 1124
+        },
+        {
+          "word": "cute",
+          "start": 37.48,
+          "end": 37.62,
+          "startFrame": 1124,
+          "endFrame": 1129
+        }
+      ]
+    },
+    {
+      "text": "eyes feel warm,",
+      "startFrame": 1129,
+      "endFrame": 1165,
+      "words": [
+        {
+          "word": "eyes",
+          "start": 37.62,
+          "end": 37.88,
+          "startFrame": 1129,
+          "endFrame": 1136
+        },
+        {
+          "word": "feel",
+          "start": 37.88,
+          "end": 38.22,
+          "startFrame": 1136,
+          "endFrame": 1147
+        },
+        {
+          "word": "warm,",
+          "start": 38.22,
+          "end": 38.58,
+          "startFrame": 1147,
+          "endFrame": 1157
+        }
+      ]
+    },
+    {
+      "text": "hot eyes feel",
+      "startFrame": 1165,
+      "endFrame": 1189,
+      "words": [
+        {
+          "word": "hot",
+          "start": 38.84,
+          "end": 38.96,
+          "startFrame": 1165,
+          "endFrame": 1169
+        },
+        {
+          "word": "eyes",
+          "start": 38.96,
+          "end": 39.4,
+          "startFrame": 1169,
+          "endFrame": 1182
+        },
+        {
+          "word": "feel",
+          "start": 39.4,
+          "end": 39.64,
+          "startFrame": 1182,
+          "endFrame": 1189
+        }
+      ]
+    },
+    {
+      "text": "focused, and that",
+      "startFrame": 1189,
+      "endFrame": 1225,
+      "words": [
+        {
+          "word": "focused,",
+          "start": 39.64,
+          "end": 40.06,
+          "startFrame": 1189,
+          "endFrame": 1202
+        },
+        {
+          "word": "and",
+          "start": 40.56,
+          "end": 40.72,
+          "startFrame": 1217,
+          "endFrame": 1222
+        },
+        {
+          "word": "that",
+          "start": 40.72,
+          "end": 40.84,
+          "startFrame": 1222,
+          "endFrame": 1225
+        }
+      ]
+    },
+    {
+      "text": "pulls a face",
+      "startFrame": 1225,
+      "endFrame": 1244,
+      "words": [
+        {
+          "word": "pulls",
+          "start": 40.84,
+          "end": 41.06,
+          "startFrame": 1225,
+          "endFrame": 1232
+        },
+        {
+          "word": "a",
+          "start": 41.06,
+          "end": 41.22,
+          "startFrame": 1232,
+          "endFrame": 1237
+        },
+        {
+          "word": "face",
+          "start": 41.22,
+          "end": 41.46,
+          "startFrame": 1237,
+          "endFrame": 1244
+        }
+      ]
+    },
+    {
+      "text": "from approachable to",
+      "startFrame": 1244,
+      "endFrame": 1273,
+      "words": [
+        {
+          "word": "from",
+          "start": 41.46,
+          "end": 41.7,
+          "startFrame": 1244,
+          "endFrame": 1251
+        },
+        {
+          "word": "approachable",
+          "start": 41.7,
+          "end": 42.22,
+          "startFrame": 1251,
+          "endFrame": 1267
+        },
+        {
+          "word": "to",
+          "start": 42.22,
+          "end": 42.42,
+          "startFrame": 1267,
+          "endFrame": 1273
+        }
+      ]
+    },
+    {
+      "text": "the kind you",
+      "startFrame": 1273,
+      "endFrame": 1292,
+      "words": [
+        {
+          "word": "the",
+          "start": 42.42,
+          "end": 42.5,
+          "startFrame": 1273,
+          "endFrame": 1275
+        },
+        {
+          "word": "kind",
+          "start": 42.5,
+          "end": 42.78,
+          "startFrame": 1275,
+          "endFrame": 1283
+        },
+        {
+          "word": "you",
+          "start": 42.78,
+          "end": 43.06,
+          "startFrame": 1283,
+          "endFrame": 1292
+        }
+      ]
+    },
+    {
+      "text": "cannot look away",
+      "startFrame": 1292,
+      "endFrame": 1312,
+      "words": [
+        {
+          "word": "cannot",
+          "start": 43.06,
+          "end": 43.22,
+          "startFrame": 1292,
+          "endFrame": 1297
+        },
+        {
+          "word": "look",
+          "start": 43.22,
+          "end": 43.54,
+          "startFrame": 1297,
+          "endFrame": 1306
+        },
+        {
+          "word": "away",
+          "start": 43.54,
+          "end": 43.74,
+          "startFrame": 1306,
+          "endFrame": 1312
+        }
+      ]
+    },
+    {
+      "text": "from. Think of",
+      "startFrame": 1312,
+      "endFrame": 1340,
+      "words": [
+        {
+          "word": "from.",
+          "start": 43.74,
+          "end": 44.04,
+          "startFrame": 1312,
+          "endFrame": 1321
+        },
+        {
+          "word": "Think",
+          "start": 44.46,
+          "end": 44.56,
+          "startFrame": 1334,
+          "endFrame": 1337
+        },
+        {
+          "word": "of",
+          "start": 44.56,
+          "end": 44.66,
+          "startFrame": 1337,
+          "endFrame": 1340
+        }
+      ]
+    },
+    {
+      "text": "the friend whose",
+      "startFrame": 1340,
+      "endFrame": 1358,
+      "words": [
+        {
+          "word": "the",
+          "start": 44.66,
+          "end": 44.76,
+          "startFrame": 1340,
+          "endFrame": 1343
+        },
+        {
+          "word": "friend",
+          "start": 44.76,
+          "end": 45.0,
+          "startFrame": 1343,
+          "endFrame": 1350
+        },
+        {
+          "word": "whose",
+          "start": 45.0,
+          "end": 45.26,
+          "startFrame": 1350,
+          "endFrame": 1358
+        }
+      ]
+    },
+    {
+      "text": "photos always look",
+      "startFrame": 1358,
+      "endFrame": 1390,
+      "words": [
+        {
+          "word": "photos",
+          "start": 45.26,
+          "end": 45.58,
+          "startFrame": 1358,
+          "endFrame": 1367
+        },
+        {
+          "word": "always",
+          "start": 45.58,
+          "end": 45.94,
+          "startFrame": 1367,
+          "endFrame": 1378
+        },
+        {
+          "word": "look",
+          "start": 45.94,
+          "end": 46.32,
+          "startFrame": 1378,
+          "endFrame": 1390
+        }
+      ]
+    },
+    {
+      "text": "intense and serious,",
+      "startFrame": 1390,
+      "endFrame": 1433,
+      "words": [
+        {
+          "word": "intense",
+          "start": 46.32,
+          "end": 46.66,
+          "startFrame": 1390,
+          "endFrame": 1400
+        },
+        {
+          "word": "and",
+          "start": 46.66,
+          "end": 46.96,
+          "startFrame": 1400,
+          "endFrame": 1409
+        },
+        {
+          "word": "serious,",
+          "start": 46.96,
+          "end": 47.24,
+          "startFrame": 1409,
+          "endFrame": 1417
+        }
+      ]
+    },
+    {
+      "text": "like a model",
+      "startFrame": 1433,
+      "endFrame": 1450,
+      "words": [
+        {
+          "word": "like",
+          "start": 47.76,
+          "end": 47.92,
+          "startFrame": 1433,
+          "endFrame": 1438
+        },
+        {
+          "word": "a",
+          "start": 47.92,
+          "end": 48.02,
+          "startFrame": 1438,
+          "endFrame": 1441
+        },
+        {
+          "word": "model",
+          "start": 48.02,
+          "end": 48.32,
+          "startFrame": 1441,
+          "endFrame": 1450
+        }
+      ]
+    },
+    {
+      "text": "without trying. Whether",
+      "startFrame": 1450,
+      "endFrame": 1488,
+      "words": [
+        {
+          "word": "without",
+          "start": 48.32,
+          "end": 48.56,
+          "startFrame": 1450,
+          "endFrame": 1457
+        },
+        {
+          "word": "trying.",
+          "start": 48.56,
+          "end": 48.94,
+          "startFrame": 1457,
+          "endFrame": 1468
+        },
+        {
+          "word": "Whether",
+          "start": 49.54,
+          "end": 49.6,
+          "startFrame": 1486,
+          "endFrame": 1488
+        }
+      ]
+    },
+    {
+      "text": "cute or hot,",
+      "startFrame": 1488,
+      "endFrame": 1522,
+      "words": [
+        {
+          "word": "cute",
+          "start": 49.6,
+          "end": 49.92,
+          "startFrame": 1488,
+          "endFrame": 1498
+        },
+        {
+          "word": "or",
+          "start": 49.92,
+          "end": 50.14,
+          "startFrame": 1498,
+          "endFrame": 1504
+        },
+        {
+          "word": "hot,",
+          "start": 50.14,
+          "end": 50.44,
+          "startFrame": 1504,
+          "endFrame": 1513
+        }
+      ]
+    },
+    {
+      "text": "neither is particularly",
+      "startFrame": 1522,
+      "endFrame": 1543,
+      "words": [
+        {
+          "word": "neither",
+          "start": 50.74,
+          "end": 50.84,
+          "startFrame": 1522,
+          "endFrame": 1525
+        },
+        {
+          "word": "is",
+          "start": 50.84,
+          "end": 51.14,
+          "startFrame": 1525,
+          "endFrame": 1534
+        },
+        {
+          "word": "particularly",
+          "start": 51.14,
+          "end": 51.44,
+          "startFrame": 1534,
+          "endFrame": 1543
+        }
+      ]
+    },
+    {
+      "text": "better, they are",
+      "startFrame": 1543,
+      "endFrame": 1574,
+      "words": [
+        {
+          "word": "better,",
+          "start": 51.44,
+          "end": 52.02,
+          "startFrame": 1543,
+          "endFrame": 1561
+        },
+        {
+          "word": "they",
+          "start": 52.32,
+          "end": 52.4,
+          "startFrame": 1570,
+          "endFrame": 1572
+        },
+        {
+          "word": "are",
+          "start": 52.4,
+          "end": 52.48,
+          "startFrame": 1572,
+          "endFrame": 1574
+        }
+      ]
+    },
+    {
+      "text": "just different. So",
+      "startFrame": 1574,
+      "endFrame": 1607,
+      "words": [
+        {
+          "word": "just",
+          "start": 52.48,
+          "end": 52.68,
+          "startFrame": 1574,
+          "endFrame": 1580
+        },
+        {
+          "word": "different.",
+          "start": 52.68,
+          "end": 52.98,
+          "startFrame": 1580,
+          "endFrame": 1589
+        },
+        {
+          "word": "So",
+          "start": 53.5,
+          "end": 53.58,
+          "startFrame": 1605,
+          "endFrame": 1607
+        }
+      ]
+    },
+    {
+      "text": "which one are",
+      "startFrame": 1607,
+      "endFrame": 1618,
+      "words": [
+        {
+          "word": "which",
+          "start": 53.58,
+          "end": 53.68,
+          "startFrame": 1607,
+          "endFrame": 1610
+        },
+        {
+          "word": "one",
+          "start": 53.68,
+          "end": 53.84,
+          "startFrame": 1610,
+          "endFrame": 1615
+        },
+        {
+          "word": "are",
+          "start": 53.84,
+          "end": 53.94,
+          "startFrame": 1615,
+          "endFrame": 1618
+        }
+      ]
+    },
+    {
+      "text": "you? Comment POTENTIAL",
+      "startFrame": 1618,
+      "endFrame": 1658,
+      "words": [
+        {
+          "word": "you?",
+          "start": 53.94,
+          "end": 54.08,
+          "startFrame": 1618,
+          "endFrame": 1622
+        },
+        {
+          "word": "Comment",
+          "start": 54.62,
+          "end": 54.78,
+          "startFrame": 1639,
+          "endFrame": 1643
+        },
+        {
+          "word": "POTENTIAL",
+          "start": 54.78,
+          "end": 55.28,
+          "startFrame": 1643,
+          "endFrame": 1658
+        }
+      ]
+    },
+    {
+      "text": "AI for your",
+      "startFrame": 1658,
+      "endFrame": 1683,
+      "words": [
+        {
+          "word": "AI",
+          "start": 55.28,
+          "end": 55.54,
+          "startFrame": 1658,
+          "endFrame": 1666
+        },
+        {
+          "word": "for",
+          "start": 55.54,
+          "end": 55.98,
+          "startFrame": 1666,
+          "endFrame": 1679
+        },
+        {
+          "word": "your",
+          "start": 55.98,
+          "end": 56.1,
+          "startFrame": 1679,
+          "endFrame": 1683
+        }
+      ]
+    },
+    {
+      "text": "personalized facial analysis.",
+      "startFrame": 1683,
+      "endFrame": 1735,
+      "words": [
+        {
+          "word": "personalized",
+          "start": 56.1,
+          "end": 56.4,
+          "startFrame": 1683,
+          "endFrame": 1692
+        },
+        {
+          "word": "facial",
+          "start": 56.4,
+          "end": 56.98,
+          "startFrame": 1692,
+          "endFrame": 1709
+        },
+        {
+          "word": "analysis.",
+          "start": 56.98,
+          "end": 57.32,
+          "startFrame": 1709,
+          "endFrame": 1720
+        }
+      ]
+    }
+  ],
+  "allWords": [
+    {
+      "word": "Do",
+      "start": 0.0,
+      "end": 0.08,
+      "startFrame": 0,
+      "endFrame": 2
+    },
+    {
+      "word": "you",
+      "start": 0.08,
+      "end": 0.16,
+      "startFrame": 2,
+      "endFrame": 5
+    },
+    {
+      "word": "have",
+      "start": 0.16,
+      "end": 0.32,
+      "startFrame": 5,
+      "endFrame": 10
+    },
+    {
+      "word": "cute",
+      "start": 0.32,
+      "end": 0.48,
+      "startFrame": 10,
+      "endFrame": 14
+    },
+    {
+      "word": "eyes",
+      "start": 0.48,
+      "end": 0.8,
+      "startFrame": 14,
+      "endFrame": 24
+    },
+    {
+      "word": "or",
+      "start": 0.8,
+      "end": 1.0,
+      "startFrame": 24,
+      "endFrame": 30
+    },
+    {
+      "word": "hot",
+      "start": 1.0,
+      "end": 1.16,
+      "startFrame": 30,
+      "endFrame": 35
+    },
+    {
+      "word": "eyes?",
+      "start": 1.16,
+      "end": 1.56,
+      "startFrame": 35,
+      "endFrame": 47
+    },
+    {
+      "word": "Here",
+      "start": 1.9,
+      "end": 2.02,
+      "startFrame": 57,
+      "endFrame": 61
+    },
+    {
+      "word": "is",
+      "start": 2.02,
+      "end": 2.12,
+      "startFrame": 61,
+      "endFrame": 64
+    },
+    {
+      "word": "how",
+      "start": 2.12,
+      "end": 2.26,
+      "startFrame": 64,
+      "endFrame": 68
+    },
+    {
+      "word": "to",
+      "start": 2.26,
+      "end": 2.38,
+      "startFrame": 68,
+      "endFrame": 71
+    },
+    {
+      "word": "tell.",
+      "start": 2.38,
+      "end": 2.56,
+      "startFrame": 71,
+      "endFrame": 77
+    },
+    {
+      "word": "Cute",
+      "start": 3.04,
+      "end": 3.2,
+      "startFrame": 91,
+      "endFrame": 96
+    },
+    {
+      "word": "eyes",
+      "start": 3.2,
+      "end": 3.5,
+      "startFrame": 96,
+      "endFrame": 105
+    },
+    {
+      "word": "are",
+      "start": 3.5,
+      "end": 3.74,
+      "startFrame": 105,
+      "endFrame": 112
+    },
+    {
+      "word": "the",
+      "start": 3.74,
+      "end": 3.84,
+      "startFrame": 112,
+      "endFrame": 115
+    },
+    {
+      "word": "ones",
+      "start": 3.84,
+      "end": 4.02,
+      "startFrame": 115,
+      "endFrame": 121
+    },
+    {
+      "word": "your",
+      "start": 4.02,
+      "end": 4.18,
+      "startFrame": 121,
+      "endFrame": 125
+    },
+    {
+      "word": "brain",
+      "start": 4.18,
+      "end": 4.44,
+      "startFrame": 125,
+      "endFrame": 133
+    },
+    {
+      "word": "reads",
+      "start": 4.44,
+      "end": 4.78,
+      "startFrame": 133,
+      "endFrame": 143
+    },
+    {
+      "word": "as",
+      "start": 4.78,
+      "end": 5.02,
+      "startFrame": 143,
+      "endFrame": 151
+    },
+    {
+      "word": "young.",
+      "start": 5.02,
+      "end": 5.26,
+      "startFrame": 151,
+      "endFrame": 158
+    },
+    {
+      "word": "They",
+      "start": 5.84,
+      "end": 5.92,
+      "startFrame": 175,
+      "endFrame": 178
+    },
+    {
+      "word": "sit",
+      "start": 5.92,
+      "end": 6.08,
+      "startFrame": 178,
+      "endFrame": 182
+    },
+    {
+      "word": "round",
+      "start": 6.08,
+      "end": 6.36,
+      "startFrame": 182,
+      "endFrame": 191
+    },
+    {
+      "word": "or",
+      "start": 6.36,
+      "end": 6.68,
+      "startFrame": 191,
+      "endFrame": 200
+    },
+    {
+      "word": "more",
+      "start": 6.68,
+      "end": 6.86,
+      "startFrame": 200,
+      "endFrame": 206
+    },
+    {
+      "word": "open,",
+      "start": 6.86,
+      "end": 7.24,
+      "startFrame": 206,
+      "endFrame": 217
+    },
+    {
+      "word": "with",
+      "start": 7.48,
+      "end": 7.58,
+      "startFrame": 224,
+      "endFrame": 227
+    },
+    {
+      "word": "more",
+      "start": 7.58,
+      "end": 7.78,
+      "startFrame": 227,
+      "endFrame": 233
+    },
+    {
+      "word": "of",
+      "start": 7.78,
+      "end": 7.92,
+      "startFrame": 233,
+      "endFrame": 238
+    },
+    {
+      "word": "the",
+      "start": 7.92,
+      "end": 8.02,
+      "startFrame": 238,
+      "endFrame": 241
+    },
+    {
+      "word": "upper",
+      "start": 8.02,
+      "end": 8.2,
+      "startFrame": 241,
+      "endFrame": 246
+    },
+    {
+      "word": "lid",
+      "start": 8.2,
+      "end": 8.46,
+      "startFrame": 246,
+      "endFrame": 254
+    },
+    {
+      "word": "showing.",
+      "start": 8.46,
+      "end": 8.7,
+      "startFrame": 254,
+      "endFrame": 261
+    },
+    {
+      "word": "The",
+      "start": 9.32,
+      "end": 9.38,
+      "startFrame": 280,
+      "endFrame": 281
+    },
+    {
+      "word": "outer",
+      "start": 9.38,
+      "end": 9.52,
+      "startFrame": 281,
+      "endFrame": 286
+    },
+    {
+      "word": "corner",
+      "start": 9.52,
+      "end": 9.86,
+      "startFrame": 286,
+      "endFrame": 296
+    },
+    {
+      "word": "stays",
+      "start": 9.86,
+      "end": 10.16,
+      "startFrame": 296,
+      "endFrame": 305
+    },
+    {
+      "word": "level",
+      "start": 10.16,
+      "end": 10.54,
+      "startFrame": 305,
+      "endFrame": 316
+    },
+    {
+      "word": "or",
+      "start": 10.54,
+      "end": 10.8,
+      "startFrame": 316,
+      "endFrame": 324
+    },
+    {
+      "word": "dips",
+      "start": 10.8,
+      "end": 11.0,
+      "startFrame": 324,
+      "endFrame": 330
+    },
+    {
+      "word": "down",
+      "start": 11.0,
+      "end": 11.34,
+      "startFrame": 330,
+      "endFrame": 340
+    },
+    {
+      "word": "a",
+      "start": 11.34,
+      "end": 11.46,
+      "startFrame": 340,
+      "endFrame": 344
+    },
+    {
+      "word": "touch,",
+      "start": 11.46,
+      "end": 11.68,
+      "startFrame": 344,
+      "endFrame": 350
+    },
+    {
+      "word": "often",
+      "start": 12.16,
+      "end": 12.44,
+      "startFrame": 365,
+      "endFrame": 373
+    },
+    {
+      "word": "with",
+      "start": 12.44,
+      "end": 12.6,
+      "startFrame": 373,
+      "endFrame": 378
+    },
+    {
+      "word": "a",
+      "start": 12.6,
+      "end": 12.68,
+      "startFrame": 378,
+      "endFrame": 380
+    },
+    {
+      "word": "little",
+      "start": 12.68,
+      "end": 12.86,
+      "startFrame": 380,
+      "endFrame": 386
+    },
+    {
+      "word": "more",
+      "start": 12.86,
+      "end": 13.04,
+      "startFrame": 386,
+      "endFrame": 391
+    },
+    {
+      "word": "white",
+      "start": 13.04,
+      "end": 13.28,
+      "startFrame": 391,
+      "endFrame": 398
+    },
+    {
+      "word": "under",
+      "start": 13.28,
+      "end": 13.56,
+      "startFrame": 398,
+      "endFrame": 407
+    },
+    {
+      "word": "the",
+      "start": 13.56,
+      "end": 13.72,
+      "startFrame": 407,
+      "endFrame": 412
+    },
+    {
+      "word": "iris.",
+      "start": 13.72,
+      "end": 14.16,
+      "startFrame": 412,
+      "endFrame": 425
+    },
+    {
+      "word": "Big",
+      "start": 14.62,
+      "end": 14.7,
+      "startFrame": 439,
+      "endFrame": 441
+    },
+    {
+      "word": "and",
+      "start": 14.7,
+      "end": 14.92,
+      "startFrame": 441,
+      "endFrame": 448
+    },
+    {
+      "word": "soft",
+      "start": 14.92,
+      "end": 15.12,
+      "startFrame": 448,
+      "endFrame": 454
+    },
+    {
+      "word": "like",
+      "start": 15.12,
+      "end": 15.4,
+      "startFrame": 454,
+      "endFrame": 462
+    },
+    {
+      "word": "a",
+      "start": 15.4,
+      "end": 15.5,
+      "startFrame": 462,
+      "endFrame": 465
+    },
+    {
+      "word": "baby",
+      "start": 15.5,
+      "end": 15.72,
+      "startFrame": 465,
+      "endFrame": 472
+    },
+    {
+      "word": "has,",
+      "start": 15.72,
+      "end": 16.02,
+      "startFrame": 472,
+      "endFrame": 481
+    },
+    {
+      "word": "the",
+      "start": 16.54,
+      "end": 16.64,
+      "startFrame": 496,
+      "endFrame": 499
+    },
+    {
+      "word": "shape",
+      "start": 16.64,
+      "end": 16.84,
+      "startFrame": 499,
+      "endFrame": 505
+    },
+    {
+      "word": "your",
+      "start": 16.84,
+      "end": 17.04,
+      "startFrame": 505,
+      "endFrame": 511
+    },
+    {
+      "word": "brain",
+      "start": 17.04,
+      "end": 17.32,
+      "startFrame": 511,
+      "endFrame": 520
+    },
+    {
+      "word": "is",
+      "start": 17.32,
+      "end": 17.52,
+      "startFrame": 520,
+      "endFrame": 526
+    },
+    {
+      "word": "wired",
+      "start": 17.52,
+      "end": 17.76,
+      "startFrame": 526,
+      "endFrame": 533
+    },
+    {
+      "word": "to",
+      "start": 17.76,
+      "end": 18.04,
+      "startFrame": 533,
+      "endFrame": 541
+    },
+    {
+      "word": "read",
+      "start": 18.04,
+      "end": 18.24,
+      "startFrame": 541,
+      "endFrame": 547
+    },
+    {
+      "word": "as",
+      "start": 18.24,
+      "end": 18.5,
+      "startFrame": 547,
+      "endFrame": 555
+    },
+    {
+      "word": "gentle",
+      "start": 18.5,
+      "end": 18.8,
+      "startFrame": 555,
+      "endFrame": 564
+    },
+    {
+      "word": "and",
+      "start": 18.8,
+      "end": 19.12,
+      "startFrame": 564,
+      "endFrame": 574
+    },
+    {
+      "word": "approachable.",
+      "start": 19.12,
+      "end": 19.66,
+      "startFrame": 574,
+      "endFrame": 590
+    },
+    {
+      "word": "Think",
+      "start": 20.14,
+      "end": 20.18,
+      "startFrame": 604,
+      "endFrame": 605
+    },
+    {
+      "word": "of",
+      "start": 20.18,
+      "end": 20.3,
+      "startFrame": 605,
+      "endFrame": 609
+    },
+    {
+      "word": "the",
+      "start": 20.3,
+      "end": 20.38,
+      "startFrame": 609,
+      "endFrame": 611
+    },
+    {
+      "word": "friend",
+      "start": 20.38,
+      "end": 20.62,
+      "startFrame": 611,
+      "endFrame": 619
+    },
+    {
+      "word": "everyone",
+      "start": 20.62,
+      "end": 21.04,
+      "startFrame": 619,
+      "endFrame": 631
+    },
+    {
+      "word": "calls",
+      "start": 21.04,
+      "end": 21.42,
+      "startFrame": 631,
+      "endFrame": 643
+    },
+    {
+      "word": "cute,",
+      "start": 21.42,
+      "end": 21.74,
+      "startFrame": 643,
+      "endFrame": 652
+    },
+    {
+      "word": "but",
+      "start": 22.06,
+      "end": 22.2,
+      "startFrame": 662,
+      "endFrame": 666
+    },
+    {
+      "word": "nobody",
+      "start": 22.2,
+      "end": 22.4,
+      "startFrame": 666,
+      "endFrame": 672
+    },
+    {
+      "word": "can",
+      "start": 22.4,
+      "end": 22.76,
+      "startFrame": 672,
+      "endFrame": 683
+    },
+    {
+      "word": "quite",
+      "start": 22.76,
+      "end": 22.98,
+      "startFrame": 683,
+      "endFrame": 689
+    },
+    {
+      "word": "explain.",
+      "start": 22.98,
+      "end": 23.4,
+      "startFrame": 689,
+      "endFrame": 702
+    },
+    {
+      "word": "Chances",
+      "start": 24.1,
+      "end": 24.42,
+      "startFrame": 723,
+      "endFrame": 733
+    },
+    {
+      "word": "are",
+      "start": 24.42,
+      "end": 24.68,
+      "startFrame": 733,
+      "endFrame": 740
+    },
+    {
+      "word": "her",
+      "start": 24.68,
+      "end": 24.78,
+      "startFrame": 740,
+      "endFrame": 743
+    },
+    {
+      "word": "eyes",
+      "start": 24.78,
+      "end": 25.14,
+      "startFrame": 743,
+      "endFrame": 754
+    },
+    {
+      "word": "look",
+      "start": 25.14,
+      "end": 25.32,
+      "startFrame": 754,
+      "endFrame": 760
+    },
+    {
+      "word": "exactly",
+      "start": 25.32,
+      "end": 25.6,
+      "startFrame": 760,
+      "endFrame": 768
+    },
+    {
+      "word": "like",
+      "start": 25.6,
+      "end": 26.02,
+      "startFrame": 768,
+      "endFrame": 781
+    },
+    {
+      "word": "this.",
+      "start": 26.02,
+      "end": 26.2,
+      "startFrame": 781,
+      "endFrame": 786
+    },
+    {
+      "word": "Hot",
+      "start": 26.68,
+      "end": 26.8,
+      "startFrame": 800,
+      "endFrame": 804
+    },
+    {
+      "word": "eyes",
+      "start": 26.8,
+      "end": 27.14,
+      "startFrame": 804,
+      "endFrame": 814
+    },
+    {
+      "word": "are",
+      "start": 27.14,
+      "end": 27.36,
+      "startFrame": 814,
+      "endFrame": 821
+    },
+    {
+      "word": "the",
+      "start": 27.36,
+      "end": 27.48,
+      "startFrame": 821,
+      "endFrame": 824
+    },
+    {
+      "word": "opposite",
+      "start": 27.48,
+      "end": 27.76,
+      "startFrame": 824,
+      "endFrame": 833
+    },
+    {
+      "word": "signal.",
+      "start": 27.76,
+      "end": 28.16,
+      "startFrame": 833,
+      "endFrame": 845
+    },
+    {
+      "word": "They",
+      "start": 28.68,
+      "end": 28.82,
+      "startFrame": 860,
+      "endFrame": 865
+    },
+    {
+      "word": "sit",
+      "start": 28.82,
+      "end": 28.98,
+      "startFrame": 865,
+      "endFrame": 869
+    },
+    {
+      "word": "narrower",
+      "start": 28.98,
+      "end": 29.34,
+      "startFrame": 869,
+      "endFrame": 880
+    },
+    {
+      "word": "and",
+      "start": 29.34,
+      "end": 29.7,
+      "startFrame": 880,
+      "endFrame": 891
+    },
+    {
+      "word": "more",
+      "start": 29.7,
+      "end": 29.86,
+      "startFrame": 891,
+      "endFrame": 896
+    },
+    {
+      "word": "horizontal",
+      "start": 29.86,
+      "end": 29.98,
+      "startFrame": 896,
+      "endFrame": 899
+    },
+    {
+      "word": "than",
+      "start": 29.98,
+      "end": 29.98,
+      "startFrame": 899,
+      "endFrame": 899
+    },
+    {
+      "word": "the",
+      "start": 29.98,
+      "end": 29.98,
+      "startFrame": 899,
+      "endFrame": 899
+    },
+    {
+      "word": "other.",
+      "start": 29.98,
+      "end": 29.98,
+      "startFrame": 899,
+      "endFrame": 899
+    },
+    {
+      "word": "The",
+      "start": 29.98,
+      "end": 30.4,
+      "startFrame": 899,
+      "endFrame": 912
+    },
+    {
+      "word": "eyes",
+      "start": 30.4,
+      "end": 30.4,
+      "startFrame": 912,
+      "endFrame": 912
+    },
+    {
+      "word": "look",
+      "start": 30.4,
+      "end": 30.4,
+      "startFrame": 912,
+      "endFrame": 912
+    },
+    {
+      "word": "very",
+      "start": 30.4,
+      "end": 30.4,
+      "startFrame": 912,
+      "endFrame": 912
+    },
+    {
+      "word": "horizontal",
+      "start": 30.4,
+      "end": 30.4,
+      "startFrame": 912,
+      "endFrame": 912
+    },
+    {
+      "word": "with",
+      "start": 30.4,
+      "end": 30.66,
+      "startFrame": 912,
+      "endFrame": 920
+    },
+    {
+      "word": "less",
+      "start": 30.66,
+      "end": 30.84,
+      "startFrame": 920,
+      "endFrame": 925
+    },
+    {
+      "word": "upper",
+      "start": 30.84,
+      "end": 31.1,
+      "startFrame": 925,
+      "endFrame": 933
+    },
+    {
+      "word": "lid",
+      "start": 31.1,
+      "end": 31.32,
+      "startFrame": 933,
+      "endFrame": 940
+    },
+    {
+      "word": "showing,",
+      "start": 31.32,
+      "end": 31.54,
+      "startFrame": 940,
+      "endFrame": 946
+    },
+    {
+      "word": "and",
+      "start": 32.14,
+      "end": 32.22,
+      "startFrame": 964,
+      "endFrame": 967
+    },
+    {
+      "word": "the",
+      "start": 32.22,
+      "end": 32.28,
+      "startFrame": 967,
+      "endFrame": 968
+    },
+    {
+      "word": "outer",
+      "start": 32.28,
+      "end": 32.42,
+      "startFrame": 968,
+      "endFrame": 973
+    },
+    {
+      "word": "corners",
+      "start": 32.42,
+      "end": 32.76,
+      "startFrame": 973,
+      "endFrame": 983
+    },
+    {
+      "word": "lift",
+      "start": 32.76,
+      "end": 33.1,
+      "startFrame": 983,
+      "endFrame": 993
+    },
+    {
+      "word": "up",
+      "start": 33.1,
+      "end": 33.34,
+      "startFrame": 993,
+      "endFrame": 1000
+    },
+    {
+      "word": "instead",
+      "start": 33.34,
+      "end": 33.66,
+      "startFrame": 1000,
+      "endFrame": 1010
+    },
+    {
+      "word": "of",
+      "start": 33.66,
+      "end": 33.82,
+      "startFrame": 1010,
+      "endFrame": 1015
+    },
+    {
+      "word": "dropping.",
+      "start": 33.82,
+      "end": 34.08,
+      "startFrame": 1015,
+      "endFrame": 1022
+    },
+    {
+      "word": "The",
+      "start": 34.72,
+      "end": 34.82,
+      "startFrame": 1042,
+      "endFrame": 1045
+    },
+    {
+      "word": "eyes",
+      "start": 34.82,
+      "end": 35.1,
+      "startFrame": 1045,
+      "endFrame": 1053
+    },
+    {
+      "word": "look",
+      "start": 35.1,
+      "end": 35.32,
+      "startFrame": 1053,
+      "endFrame": 1060
+    },
+    {
+      "word": "aimed",
+      "start": 35.32,
+      "end": 35.54,
+      "startFrame": 1060,
+      "endFrame": 1066
+    },
+    {
+      "word": "at",
+      "start": 35.54,
+      "end": 35.78,
+      "startFrame": 1066,
+      "endFrame": 1073
+    },
+    {
+      "word": "you",
+      "start": 35.78,
+      "end": 35.9,
+      "startFrame": 1073,
+      "endFrame": 1077
+    },
+    {
+      "word": "instead",
+      "start": 35.9,
+      "end": 36.2,
+      "startFrame": 1077,
+      "endFrame": 1086
+    },
+    {
+      "word": "of",
+      "start": 36.2,
+      "end": 36.32,
+      "startFrame": 1086,
+      "endFrame": 1090
+    },
+    {
+      "word": "open",
+      "start": 36.32,
+      "end": 36.58,
+      "startFrame": 1090,
+      "endFrame": 1097
+    },
+    {
+      "word": "to",
+      "start": 36.58,
+      "end": 36.82,
+      "startFrame": 1097,
+      "endFrame": 1105
+    },
+    {
+      "word": "you.",
+      "start": 36.82,
+      "end": 36.98,
+      "startFrame": 1105,
+      "endFrame": 1109
+    },
+    {
+      "word": "Where",
+      "start": 37.34,
+      "end": 37.48,
+      "startFrame": 1120,
+      "endFrame": 1124
+    },
+    {
+      "word": "cute",
+      "start": 37.48,
+      "end": 37.62,
+      "startFrame": 1124,
+      "endFrame": 1129
+    },
+    {
+      "word": "eyes",
+      "start": 37.62,
+      "end": 37.88,
+      "startFrame": 1129,
+      "endFrame": 1136
+    },
+    {
+      "word": "feel",
+      "start": 37.88,
+      "end": 38.22,
+      "startFrame": 1136,
+      "endFrame": 1147
+    },
+    {
+      "word": "warm,",
+      "start": 38.22,
+      "end": 38.58,
+      "startFrame": 1147,
+      "endFrame": 1157
+    },
+    {
+      "word": "hot",
+      "start": 38.84,
+      "end": 38.96,
+      "startFrame": 1165,
+      "endFrame": 1169
+    },
+    {
+      "word": "eyes",
+      "start": 38.96,
+      "end": 39.4,
+      "startFrame": 1169,
+      "endFrame": 1182
+    },
+    {
+      "word": "feel",
+      "start": 39.4,
+      "end": 39.64,
+      "startFrame": 1182,
+      "endFrame": 1189
+    },
+    {
+      "word": "focused,",
+      "start": 39.64,
+      "end": 40.06,
+      "startFrame": 1189,
+      "endFrame": 1202
+    },
+    {
+      "word": "and",
+      "start": 40.56,
+      "end": 40.72,
+      "startFrame": 1217,
+      "endFrame": 1222
+    },
+    {
+      "word": "that",
+      "start": 40.72,
+      "end": 40.84,
+      "startFrame": 1222,
+      "endFrame": 1225
+    },
+    {
+      "word": "pulls",
+      "start": 40.84,
+      "end": 41.06,
+      "startFrame": 1225,
+      "endFrame": 1232
+    },
+    {
+      "word": "a",
+      "start": 41.06,
+      "end": 41.22,
+      "startFrame": 1232,
+      "endFrame": 1237
+    },
+    {
+      "word": "face",
+      "start": 41.22,
+      "end": 41.46,
+      "startFrame": 1237,
+      "endFrame": 1244
+    },
+    {
+      "word": "from",
+      "start": 41.46,
+      "end": 41.7,
+      "startFrame": 1244,
+      "endFrame": 1251
+    },
+    {
+      "word": "approachable",
+      "start": 41.7,
+      "end": 42.22,
+      "startFrame": 1251,
+      "endFrame": 1267
+    },
+    {
+      "word": "to",
+      "start": 42.22,
+      "end": 42.42,
+      "startFrame": 1267,
+      "endFrame": 1273
+    },
+    {
+      "word": "the",
+      "start": 42.42,
+      "end": 42.5,
+      "startFrame": 1273,
+      "endFrame": 1275
+    },
+    {
+      "word": "kind",
+      "start": 42.5,
+      "end": 42.78,
+      "startFrame": 1275,
+      "endFrame": 1283
+    },
+    {
+      "word": "you",
+      "start": 42.78,
+      "end": 43.06,
+      "startFrame": 1283,
+      "endFrame": 1292
+    },
+    {
+      "word": "cannot",
+      "start": 43.06,
+      "end": 43.22,
+      "startFrame": 1292,
+      "endFrame": 1297
+    },
+    {
+      "word": "look",
+      "start": 43.22,
+      "end": 43.54,
+      "startFrame": 1297,
+      "endFrame": 1306
+    },
+    {
+      "word": "away",
+      "start": 43.54,
+      "end": 43.74,
+      "startFrame": 1306,
+      "endFrame": 1312
+    },
+    {
+      "word": "from.",
+      "start": 43.74,
+      "end": 44.04,
+      "startFrame": 1312,
+      "endFrame": 1321
+    },
+    {
+      "word": "Think",
+      "start": 44.46,
+      "end": 44.56,
+      "startFrame": 1334,
+      "endFrame": 1337
+    },
+    {
+      "word": "of",
+      "start": 44.56,
+      "end": 44.66,
+      "startFrame": 1337,
+      "endFrame": 1340
+    },
+    {
+      "word": "the",
+      "start": 44.66,
+      "end": 44.76,
+      "startFrame": 1340,
+      "endFrame": 1343
+    },
+    {
+      "word": "friend",
+      "start": 44.76,
+      "end": 45.0,
+      "startFrame": 1343,
+      "endFrame": 1350
+    },
+    {
+      "word": "whose",
+      "start": 45.0,
+      "end": 45.26,
+      "startFrame": 1350,
+      "endFrame": 1358
+    },
+    {
+      "word": "photos",
+      "start": 45.26,
+      "end": 45.58,
+      "startFrame": 1358,
+      "endFrame": 1367
+    },
+    {
+      "word": "always",
+      "start": 45.58,
+      "end": 45.94,
+      "startFrame": 1367,
+      "endFrame": 1378
+    },
+    {
+      "word": "look",
+      "start": 45.94,
+      "end": 46.32,
+      "startFrame": 1378,
+      "endFrame": 1390
+    },
+    {
+      "word": "intense",
+      "start": 46.32,
+      "end": 46.66,
+      "startFrame": 1390,
+      "endFrame": 1400
+    },
+    {
+      "word": "and",
+      "start": 46.66,
+      "end": 46.96,
+      "startFrame": 1400,
+      "endFrame": 1409
+    },
+    {
+      "word": "serious,",
+      "start": 46.96,
+      "end": 47.24,
+      "startFrame": 1409,
+      "endFrame": 1417
+    },
+    {
+      "word": "like",
+      "start": 47.76,
+      "end": 47.92,
+      "startFrame": 1433,
+      "endFrame": 1438
+    },
+    {
+      "word": "a",
+      "start": 47.92,
+      "end": 48.02,
+      "startFrame": 1438,
+      "endFrame": 1441
+    },
+    {
+      "word": "model",
+      "start": 48.02,
+      "end": 48.32,
+      "startFrame": 1441,
+      "endFrame": 1450
+    },
+    {
+      "word": "without",
+      "start": 48.32,
+      "end": 48.56,
+      "startFrame": 1450,
+      "endFrame": 1457
+    },
+    {
+      "word": "trying.",
+      "start": 48.56,
+      "end": 48.94,
+      "startFrame": 1457,
+      "endFrame": 1468
+    },
+    {
+      "word": "Whether",
+      "start": 49.54,
+      "end": 49.6,
+      "startFrame": 1486,
+      "endFrame": 1488
+    },
+    {
+      "word": "cute",
+      "start": 49.6,
+      "end": 49.92,
+      "startFrame": 1488,
+      "endFrame": 1498
+    },
+    {
+      "word": "or",
+      "start": 49.92,
+      "end": 50.14,
+      "startFrame": 1498,
+      "endFrame": 1504
+    },
+    {
+      "word": "hot,",
+      "start": 50.14,
+      "end": 50.44,
+      "startFrame": 1504,
+      "endFrame": 1513
+    },
+    {
+      "word": "neither",
+      "start": 50.74,
+      "end": 50.84,
+      "startFrame": 1522,
+      "endFrame": 1525
+    },
+    {
+      "word": "is",
+      "start": 50.84,
+      "end": 51.14,
+      "startFrame": 1525,
+      "endFrame": 1534
+    },
+    {
+      "word": "particularly",
+      "start": 51.14,
+      "end": 51.44,
+      "startFrame": 1534,
+      "endFrame": 1543
+    },
+    {
+      "word": "better,",
+      "start": 51.44,
+      "end": 52.02,
+      "startFrame": 1543,
+      "endFrame": 1561
+    },
+    {
+      "word": "they",
+      "start": 52.32,
+      "end": 52.4,
+      "startFrame": 1570,
+      "endFrame": 1572
+    },
+    {
+      "word": "are",
+      "start": 52.4,
+      "end": 52.48,
+      "startFrame": 1572,
+      "endFrame": 1574
+    },
+    {
+      "word": "just",
+      "start": 52.48,
+      "end": 52.68,
+      "startFrame": 1574,
+      "endFrame": 1580
+    },
+    {
+      "word": "different.",
+      "start": 52.68,
+      "end": 52.98,
+      "startFrame": 1580,
+      "endFrame": 1589
+    },
+    {
+      "word": "So",
+      "start": 53.5,
+      "end": 53.58,
+      "startFrame": 1605,
+      "endFrame": 1607
+    },
+    {
+      "word": "which",
+      "start": 53.58,
+      "end": 53.68,
+      "startFrame": 1607,
+      "endFrame": 1610
+    },
+    {
+      "word": "one",
+      "start": 53.68,
+      "end": 53.84,
+      "startFrame": 1610,
+      "endFrame": 1615
+    },
+    {
+      "word": "are",
+      "start": 53.84,
+      "end": 53.94,
+      "startFrame": 1615,
+      "endFrame": 1618
+    },
+    {
+      "word": "you?",
+      "start": 53.94,
+      "end": 54.08,
+      "startFrame": 1618,
+      "endFrame": 1622
+    },
+    {
+      "word": "Comment",
+      "start": 54.62,
+      "end": 54.78,
+      "startFrame": 1639,
+      "endFrame": 1643
+    },
+    {
+      "word": "POTENTIAL",
+      "start": 54.78,
+      "end": 55.28,
+      "startFrame": 1643,
+      "endFrame": 1658
+    },
+    {
+      "word": "AI",
+      "start": 55.28,
+      "end": 55.54,
+      "startFrame": 1658,
+      "endFrame": 1666
+    },
+    {
+      "word": "for",
+      "start": 55.54,
+      "end": 55.98,
+      "startFrame": 1666,
+      "endFrame": 1679
+    },
+    {
+      "word": "your",
+      "start": 55.98,
+      "end": 56.1,
+      "startFrame": 1679,
+      "endFrame": 1683
+    },
+    {
+      "word": "personalized",
+      "start": 56.1,
+      "end": 56.4,
+      "startFrame": 1683,
+      "endFrame": 1692
+    },
+    {
+      "word": "facial",
+      "start": 56.4,
+      "end": 56.98,
+      "startFrame": 1692,
+      "endFrame": 1709
+    },
+    {
+      "word": "analysis.",
+      "start": 56.98,
+      "end": 57.32,
+      "startFrame": 1709,
+      "endFrame": 1720
+    }
+  ]
+}

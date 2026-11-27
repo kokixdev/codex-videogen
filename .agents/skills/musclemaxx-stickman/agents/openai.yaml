@@ -1,0 +1,4 @@
+interface:
+  display_name: "MuscleMaxx Stickman"
+  short_description: "Write and render MuscleMaxx stickman shorts"
+  default_prompt: "Use $musclemaxx-stickman to write and render a gym what-if short with a MuscleMaxx CTA."

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "hook",
+    "title": "Forearms show.",
+    "asset": "shirt",
+    "targetSeconds": 2.8,
+    "copy": "In a T-shirt, your forearms are what people see."
+  },
+  {
+    "id": "thin",
+    "title": "Thin?",
+    "asset": "shirt",
+    "targetSeconds": 2.7,
+    "copy": "If they're thin, your whole build can look smaller."
+  },
+  {
+    "id": "checklist",
+    "title": "Most arm days",
+    "asset": "biceps",
+    "targetSeconds": 3.4,
+    "copy": "Most lifters curl for biceps and skip the wrist and grip."
+  },
+  {
+    "id": "direct",
+    "title": "Direct work",
+    "asset": "redhook",
+    "targetSeconds": 3.5,
+    "copy": "But forearms need their own direct work, like any other muscle."
+  },
+  {
+    "id": "setup",
+    "title": "2 dumbbells",
+    "asset": "reverse",
+    "targetSeconds": 1.7,
+    "copy": "All you need is two dumbbells, twice a week."
+  },
+  {
+    "id": "reverse",
+    "number": "1",
+    "title": "Reverse Curl",
+    "cue": "PALMS DOWN",
+    "detail": "LOWER SLOWLY",
+    "dose": "3 × 12",
+    "asset": "reverse",
+    "targetSeconds": 4,
+    "copy": "One, reverse curl. Palms down, curl up slowly, lower even slower."
+  },
+  {
+    "id": "wrist",
+    "number": "2",
+    "title": "Wrist Curl",
+    "cue": "PALMS UP",
+    "detail": "WRISTS ONLY",
+    "dose": "3 × 15",
+    "asset": "wrist",
+    "targetSeconds": 4.2,
+    "copy": "Two, wrist curl. Forearms on your thighs, palms up, move only your wrists."
+  },
+  {
+    "id": "carry",
+    "number": "3",
+    "title": "Farmer Carry",
+    "cue": "HEAVY",
+    "detail": "STAND TALL",
+    "dose": "40 s walk",
+    "asset": "carry",
+    "targetSeconds": 4.5,
+    "copy": "Three, farmer carry. Grab heavy dumbbells, stand tall, and walk for forty seconds."
+  },
+  {
+    "id": "hammer",
+    "number": "4",
+    "title": "Hammer Curl",
+    "cue": "THUMBS UP",
+    "detail": "ELBOWS PINNED",
+    "dose": "3 × 12",
+    "asset": "hammer",
+    "targetSeconds": 3.7,
+    "copy": "Four, hammer curl. Thumbs up, elbows pinned, squeeze at the top."
+  },
+  {
+    "id": "plan",
+    "title": "Train With A Plan",
+    "asset": "redhook",
+    "targetSeconds": 2.6,
+    "copy": "Stop winging your workouts. Train with a plan."
+  },
+  {
+    "id": "outro",
+    "title": "Comment",
+    "asset": "outro",
+    "targetSeconds": 3.24,
+    "copy": "Comment MuscleMaxx and I'll send you the full plan."
+  }
+]

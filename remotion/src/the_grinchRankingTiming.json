@@ -1,0 +1,237 @@
+{
+  "audio": "the-grinch-ranking/audio.mp3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2849,
+  "durationSec": 94.97,
+  "scenes": [
+    {
+      "id": "hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 589,
+      "activeTier": "D",
+      "activeScore": "2.0",
+      "callouts": [
+        {
+          "text": "CAVE SOOT BLOAT",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 30,
+          "end": 579
+        },
+        {
+          "text": "BITTER PREY EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 60,
+          "end": 579
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 589,
+      "endFrame": 1039,
+      "activeTier": "C",
+      "activeScore": "4.5",
+      "wipe": {
+        "start": 585,
+        "end": 607
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 634,
+        "end": 654
+      },
+      "callouts": [
+        {
+          "text": "EMERALD GLASS FUR",
+          "target": {
+            "x": 540,
+            "y": 890
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 614,
+          "end": 1029
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1039,
+      "endFrame": 1435,
+      "activeTier": "B",
+      "activeScore": "6.5",
+      "wipe": {
+        "start": 1035,
+        "end": 1057
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1084,
+        "end": 1104
+      },
+      "callouts": [
+        {
+          "text": "SHARP SQUARE JAW",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 1064,
+          "end": 1425
+        },
+        {
+          "text": "TAUT MANDIBLE",
+          "target": {
+            "x": 730,
+            "y": 1120
+          },
+          "label": {
+            "x": 780,
+            "y": 1080
+          },
+          "start": 1094,
+          "end": 1425
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1435,
+      "endFrame": 1948,
+      "activeTier": "A",
+      "activeScore": "8.0",
+      "wipe": {
+        "start": 1431,
+        "end": 1453
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1480,
+        "end": 1500
+      },
+      "callouts": [
+        {
+          "text": "YELLOW HUNTER EYES",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 710
+          },
+          "start": 1460,
+          "end": 1938
+        },
+        {
+          "text": "POSITIVE CANTHAL",
+          "target": {
+            "x": 650,
+            "y": 750
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 1490,
+          "end": 1938
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1948,
+      "endFrame": 2416,
+      "activeTier": "S",
+      "activeScore": "9.8",
+      "wipe": {
+        "start": 1944,
+        "end": 1966
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 1993,
+        "end": 2013
+      },
+      "callouts": [
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 710,
+            "y": 950
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 1973,
+          "end": 2406
+        },
+        {
+          "text": "WHOVILLE SUPREME",
+          "target": {
+            "x": 540,
+            "y": 880
+          },
+          "label": {
+            "x": 780,
+            "y": 840
+          },
+          "start": 2003,
+          "end": 2406
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startFrame": 2416,
+      "endFrame": 2588,
+      "summaryBoard": {
+        "start": 2416,
+        "glideStart": 2418,
+        "glideEnd": 2446
+      }
+    },
+    {
+      "id": "cta",
+      "startFrame": 2588,
+      "endFrame": 2849,
+      "outroCTA": {
+        "start": 2588,
+        "badgeBounce": 2593,
+        "commentStagger": 15
+      }
+    }
+  ]
+}

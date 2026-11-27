@@ -1,0 +1,1767 @@
+{
+  "duration": 81.5935,
+  "fps": 30,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.08,
+      "startFrame": 0,
+      "endFrame": 182,
+      "text": "30 days. That's all Dale has until his cousin's wedding. He's the best man. Look at him, the acne,",
+      "words": [
+        {
+          "word": "30",
+          "start": 0.0,
+          "end": 0.14,
+          "startFrame": 0,
+          "endFrame": 4
+        },
+        {
+          "word": "days.",
+          "start": 0.14,
+          "end": 0.52,
+          "startFrame": 4,
+          "endFrame": 16
+        },
+        {
+          "word": "That's",
+          "start": 1.12,
+          "end": 1.36,
+          "startFrame": 34,
+          "endFrame": 41
+        },
+        {
+          "word": "all",
+          "start": 1.36,
+          "end": 1.6,
+          "startFrame": 41,
+          "endFrame": 48
+        },
+        {
+          "word": "Dale",
+          "start": 1.6,
+          "end": 1.88,
+          "startFrame": 48,
+          "endFrame": 56
+        },
+        {
+          "word": "has",
+          "start": 1.88,
+          "end": 2.26,
+          "startFrame": 56,
+          "endFrame": 68
+        },
+        {
+          "word": "until",
+          "start": 2.26,
+          "end": 2.54,
+          "startFrame": 68,
+          "endFrame": 76
+        },
+        {
+          "word": "his",
+          "start": 2.54,
+          "end": 2.74,
+          "startFrame": 76,
+          "endFrame": 82
+        },
+        {
+          "word": "cousin's",
+          "start": 2.74,
+          "end": 3.14,
+          "startFrame": 82,
+          "endFrame": 94
+        },
+        {
+          "word": "wedding.",
+          "start": 3.14,
+          "end": 3.32,
+          "startFrame": 94,
+          "endFrame": 100
+        },
+        {
+          "word": "He's",
+          "start": 3.74,
+          "end": 3.9,
+          "startFrame": 112,
+          "endFrame": 117
+        },
+        {
+          "word": "the",
+          "start": 3.9,
+          "end": 3.98,
+          "startFrame": 117,
+          "endFrame": 119
+        },
+        {
+          "word": "best",
+          "start": 3.98,
+          "end": 4.16,
+          "startFrame": 119,
+          "endFrame": 125
+        },
+        {
+          "word": "man.",
+          "start": 4.16,
+          "end": 4.44,
+          "startFrame": 125,
+          "endFrame": 133
+        },
+        {
+          "word": "Look",
+          "start": 4.84,
+          "end": 5.04,
+          "startFrame": 145,
+          "endFrame": 151
+        },
+        {
+          "word": "at",
+          "start": 5.04,
+          "end": 5.26,
+          "startFrame": 151,
+          "endFrame": 158
+        },
+        {
+          "word": "him,",
+          "start": 5.26,
+          "end": 5.44,
+          "startFrame": 158,
+          "endFrame": 163
+        },
+        {
+          "word": "the",
+          "start": 5.7,
+          "end": 5.8,
+          "startFrame": 171,
+          "endFrame": 174
+        },
+        {
+          "word": "acne,",
+          "start": 5.8,
+          "end": 6.08,
+          "startFrame": 174,
+          "endFrame": 182
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.66,
+      "end": 11.92,
+      "startFrame": 200,
+      "endFrame": 358,
+      "text": "the ear wax. You could light it. The Unibrow has a lease. His crocs have been to six festivals",
+      "words": [
+        {
+          "word": "the",
+          "start": 6.66,
+          "end": 6.76,
+          "startFrame": 200,
+          "endFrame": 203
+        },
+        {
+          "word": "ear",
+          "start": 6.76,
+          "end": 6.98,
+          "startFrame": 203,
+          "endFrame": 209
+        },
+        {
+          "word": "wax.",
+          "start": 6.98,
+          "end": 7.2,
+          "startFrame": 209,
+          "endFrame": 216
+        },
+        {
+          "word": "You",
+          "start": 7.72,
+          "end": 7.82,
+          "startFrame": 232,
+          "endFrame": 235
+        },
+        {
+          "word": "could",
+          "start": 7.82,
+          "end": 7.96,
+          "startFrame": 235,
+          "endFrame": 239
+        },
+        {
+          "word": "light",
+          "start": 7.96,
+          "end": 8.22,
+          "startFrame": 239,
+          "endFrame": 247
+        },
+        {
+          "word": "it.",
+          "start": 8.22,
+          "end": 8.4,
+          "startFrame": 247,
+          "endFrame": 252
+        },
+        {
+          "word": "The",
+          "start": 8.68,
+          "end": 8.74,
+          "startFrame": 260,
+          "endFrame": 262
+        },
+        {
+          "word": "Unibrow",
+          "start": 8.74,
+          "end": 9.16,
+          "startFrame": 262,
+          "endFrame": 275
+        },
+        {
+          "word": "has",
+          "start": 9.16,
+          "end": 9.42,
+          "startFrame": 275,
+          "endFrame": 283
+        },
+        {
+          "word": "a",
+          "start": 9.42,
+          "end": 9.52,
+          "startFrame": 283,
+          "endFrame": 286
+        },
+        {
+          "word": "lease.",
+          "start": 9.52,
+          "end": 9.72,
+          "startFrame": 286,
+          "endFrame": 292
+        },
+        {
+          "word": "His",
+          "start": 10.26,
+          "end": 10.34,
+          "startFrame": 308,
+          "endFrame": 310
+        },
+        {
+          "word": "crocs",
+          "start": 10.34,
+          "end": 10.8,
+          "startFrame": 310,
+          "endFrame": 324
+        },
+        {
+          "word": "have",
+          "start": 10.8,
+          "end": 10.92,
+          "startFrame": 324,
+          "endFrame": 328
+        },
+        {
+          "word": "been",
+          "start": 10.92,
+          "end": 11.08,
+          "startFrame": 328,
+          "endFrame": 332
+        },
+        {
+          "word": "to",
+          "start": 11.08,
+          "end": 11.2,
+          "startFrame": 332,
+          "endFrame": 336
+        },
+        {
+          "word": "six",
+          "start": 11.2,
+          "end": 11.44,
+          "startFrame": 336,
+          "endFrame": 343
+        },
+        {
+          "word": "festivals",
+          "start": 11.44,
+          "end": 11.92,
+          "startFrame": 343,
+          "endFrame": 358
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.92,
+      "end": 18.94,
+      "startFrame": 358,
+      "endFrame": 568,
+      "text": "and one swamp. Then Maya texts. Maya made of honor. His high school crush. She said hi to him once.",
+      "words": [
+        {
+          "word": "and",
+          "start": 11.92,
+          "end": 12.52,
+          "startFrame": 358,
+          "endFrame": 376
+        },
+        {
+          "word": "one",
+          "start": 12.52,
+          "end": 12.76,
+          "startFrame": 376,
+          "endFrame": 383
+        },
+        {
+          "word": "swamp.",
+          "start": 12.76,
+          "end": 13.06,
+          "startFrame": 383,
+          "endFrame": 392
+        },
+        {
+          "word": "Then",
+          "start": 13.68,
+          "end": 13.74,
+          "startFrame": 410,
+          "endFrame": 412
+        },
+        {
+          "word": "Maya",
+          "start": 13.74,
+          "end": 13.94,
+          "startFrame": 412,
+          "endFrame": 418
+        },
+        {
+          "word": "texts.",
+          "start": 13.94,
+          "end": 14.26,
+          "startFrame": 418,
+          "endFrame": 428
+        },
+        {
+          "word": "Maya",
+          "start": 14.98,
+          "end": 15.1,
+          "startFrame": 449,
+          "endFrame": 453
+        },
+        {
+          "word": "made",
+          "start": 15.1,
+          "end": 15.8,
+          "startFrame": 453,
+          "endFrame": 474
+        },
+        {
+          "word": "of",
+          "start": 15.8,
+          "end": 15.96,
+          "startFrame": 474,
+          "endFrame": 479
+        },
+        {
+          "word": "honor.",
+          "start": 15.96,
+          "end": 16.16,
+          "startFrame": 479,
+          "endFrame": 485
+        },
+        {
+          "word": "His",
+          "start": 16.6,
+          "end": 16.66,
+          "startFrame": 498,
+          "endFrame": 500
+        },
+        {
+          "word": "high",
+          "start": 16.66,
+          "end": 16.88,
+          "startFrame": 500,
+          "endFrame": 506
+        },
+        {
+          "word": "school",
+          "start": 16.88,
+          "end": 17.12,
+          "startFrame": 506,
+          "endFrame": 514
+        },
+        {
+          "word": "crush.",
+          "start": 17.12,
+          "end": 17.4,
+          "startFrame": 514,
+          "endFrame": 522
+        },
+        {
+          "word": "She",
+          "start": 17.96,
+          "end": 18.1,
+          "startFrame": 539,
+          "endFrame": 543
+        },
+        {
+          "word": "said",
+          "start": 18.1,
+          "end": 18.28,
+          "startFrame": 543,
+          "endFrame": 548
+        },
+        {
+          "word": "hi",
+          "start": 18.28,
+          "end": 18.46,
+          "startFrame": 548,
+          "endFrame": 554
+        },
+        {
+          "word": "to",
+          "start": 18.46,
+          "end": 18.6,
+          "startFrame": 554,
+          "endFrame": 558
+        },
+        {
+          "word": "him",
+          "start": 18.6,
+          "end": 18.72,
+          "startFrame": 558,
+          "endFrame": 562
+        },
+        {
+          "word": "once.",
+          "start": 18.72,
+          "end": 18.94,
+          "startFrame": 562,
+          "endFrame": 568
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 19.56,
+      "end": 25.68,
+      "startFrame": 587,
+      "endFrame": 770,
+      "text": "In 2014, he still thinks about it. In his head, they're engaged. Her text is now 40% forehead.",
+      "words": [
+        {
+          "word": "In",
+          "start": 19.56,
+          "end": 19.58,
+          "startFrame": 587,
+          "endFrame": 587
+        },
+        {
+          "word": "2014,",
+          "start": 19.58,
+          "end": 19.96,
+          "startFrame": 587,
+          "endFrame": 599
+        },
+        {
+          "word": "he",
+          "start": 20.68,
+          "end": 20.84,
+          "startFrame": 620,
+          "endFrame": 625
+        },
+        {
+          "word": "still",
+          "start": 20.84,
+          "end": 21.04,
+          "startFrame": 625,
+          "endFrame": 631
+        },
+        {
+          "word": "thinks",
+          "start": 21.04,
+          "end": 21.3,
+          "startFrame": 631,
+          "endFrame": 639
+        },
+        {
+          "word": "about",
+          "start": 21.3,
+          "end": 21.58,
+          "startFrame": 639,
+          "endFrame": 647
+        },
+        {
+          "word": "it.",
+          "start": 21.58,
+          "end": 21.72,
+          "startFrame": 647,
+          "endFrame": 652
+        },
+        {
+          "word": "In",
+          "start": 22.02,
+          "end": 22.08,
+          "startFrame": 661,
+          "endFrame": 662
+        },
+        {
+          "word": "his",
+          "start": 22.08,
+          "end": 22.2,
+          "startFrame": 662,
+          "endFrame": 666
+        },
+        {
+          "word": "head,",
+          "start": 22.2,
+          "end": 22.5,
+          "startFrame": 666,
+          "endFrame": 675
+        },
+        {
+          "word": "they're",
+          "start": 23.0,
+          "end": 23.14,
+          "startFrame": 690,
+          "endFrame": 694
+        },
+        {
+          "word": "engaged.",
+          "start": 23.14,
+          "end": 23.48,
+          "startFrame": 694,
+          "endFrame": 704
+        },
+        {
+          "word": "Her",
+          "start": 24.04,
+          "end": 24.12,
+          "startFrame": 721,
+          "endFrame": 724
+        },
+        {
+          "word": "text",
+          "start": 24.12,
+          "end": 24.36,
+          "startFrame": 724,
+          "endFrame": 731
+        },
+        {
+          "word": "is",
+          "start": 24.36,
+          "end": 24.58,
+          "startFrame": 731,
+          "endFrame": 737
+        },
+        {
+          "word": "now",
+          "start": 24.58,
+          "end": 24.74,
+          "startFrame": 737,
+          "endFrame": 742
+        },
+        {
+          "word": "40",
+          "start": 24.74,
+          "end": 25.06,
+          "startFrame": 742,
+          "endFrame": 752
+        },
+        {
+          "word": "%",
+          "start": 25.06,
+          "end": 25.4,
+          "startFrame": 752,
+          "endFrame": 762
+        },
+        {
+          "word": "forehead.",
+          "start": 25.4,
+          "end": 25.68,
+          "startFrame": 762,
+          "endFrame": 770
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 26.24,
+      "end": 32.8,
+      "startFrame": 787,
+      "endFrame": 984,
+      "text": "30 days to fix everything. Where do we even start? First stop? The mirror. The teeth. Everyone facing",
+      "words": [
+        {
+          "word": "30",
+          "start": 26.16,
+          "end": 26.4,
+          "startFrame": 785,
+          "endFrame": 792
+        },
+        {
+          "word": "days",
+          "start": 26.4,
+          "end": 26.76,
+          "startFrame": 792,
+          "endFrame": 803
+        },
+        {
+          "word": "to",
+          "start": 26.76,
+          "end": 26.98,
+          "startFrame": 803,
+          "endFrame": 809
+        },
+        {
+          "word": "fix",
+          "start": 26.98,
+          "end": 27.2,
+          "startFrame": 809,
+          "endFrame": 816
+        },
+        {
+          "word": "everything.",
+          "start": 27.2,
+          "end": 27.62,
+          "startFrame": 816,
+          "endFrame": 829
+        },
+        {
+          "word": "Where",
+          "start": 28.2,
+          "end": 28.32,
+          "startFrame": 846,
+          "endFrame": 850
+        },
+        {
+          "word": "do",
+          "start": 28.32,
+          "end": 28.42,
+          "startFrame": 850,
+          "endFrame": 853
+        },
+        {
+          "word": "we",
+          "start": 28.42,
+          "end": 28.52,
+          "startFrame": 853,
+          "endFrame": 856
+        },
+        {
+          "word": "even",
+          "start": 28.52,
+          "end": 28.72,
+          "startFrame": 856,
+          "endFrame": 862
+        },
+        {
+          "word": "start?",
+          "start": 28.72,
+          "end": 29.08,
+          "startFrame": 862,
+          "endFrame": 872
+        },
+        {
+          "word": "First",
+          "start": 29.56,
+          "end": 29.7,
+          "startFrame": 887,
+          "endFrame": 891
+        },
+        {
+          "word": "stop?",
+          "start": 29.7,
+          "end": 30.02,
+          "startFrame": 891,
+          "endFrame": 901
+        },
+        {
+          "word": "The",
+          "start": 30.5,
+          "end": 30.54,
+          "startFrame": 915,
+          "endFrame": 916
+        },
+        {
+          "word": "mirror.",
+          "start": 30.54,
+          "end": 30.74,
+          "startFrame": 916,
+          "endFrame": 922
+        },
+        {
+          "word": "The",
+          "start": 31.28,
+          "end": 31.32,
+          "startFrame": 938,
+          "endFrame": 940
+        },
+        {
+          "word": "teeth.",
+          "start": 31.32,
+          "end": 31.56,
+          "startFrame": 940,
+          "endFrame": 947
+        },
+        {
+          "word": "Everyone",
+          "start": 32.14,
+          "end": 32.38,
+          "startFrame": 964,
+          "endFrame": 971
+        },
+        {
+          "word": "facing",
+          "start": 32.38,
+          "end": 32.8,
+          "startFrame": 971,
+          "endFrame": 984
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 32.8,
+      "end": 38.76,
+      "startFrame": 984,
+      "endFrame": 1163,
+      "text": "a different country. The hairline. Halfway out the door. He smiles. The mirror cracks. Good start.",
+      "words": [
+        {
+          "word": "a",
+          "start": 32.8,
+          "end": 33.08,
+          "startFrame": 984,
+          "endFrame": 992
+        },
+        {
+          "word": "different",
+          "start": 33.08,
+          "end": 33.24,
+          "startFrame": 992,
+          "endFrame": 997
+        },
+        {
+          "word": "country.",
+          "start": 33.24,
+          "end": 33.66,
+          "startFrame": 997,
+          "endFrame": 1010
+        },
+        {
+          "word": "The",
+          "start": 34.12,
+          "end": 34.14,
+          "startFrame": 1024,
+          "endFrame": 1024
+        },
+        {
+          "word": "hairline.",
+          "start": 34.14,
+          "end": 34.58,
+          "startFrame": 1024,
+          "endFrame": 1037
+        },
+        {
+          "word": "Halfway",
+          "start": 35.02,
+          "end": 35.36,
+          "startFrame": 1051,
+          "endFrame": 1061
+        },
+        {
+          "word": "out",
+          "start": 35.36,
+          "end": 35.5,
+          "startFrame": 1061,
+          "endFrame": 1065
+        },
+        {
+          "word": "the",
+          "start": 35.5,
+          "end": 35.62,
+          "startFrame": 1065,
+          "endFrame": 1069
+        },
+        {
+          "word": "door.",
+          "start": 35.62,
+          "end": 35.86,
+          "startFrame": 1069,
+          "endFrame": 1076
+        },
+        {
+          "word": "He",
+          "start": 36.3,
+          "end": 36.32,
+          "startFrame": 1089,
+          "endFrame": 1090
+        },
+        {
+          "word": "smiles.",
+          "start": 36.32,
+          "end": 36.58,
+          "startFrame": 1090,
+          "endFrame": 1097
+        },
+        {
+          "word": "The",
+          "start": 37.32,
+          "end": 37.34,
+          "startFrame": 1120,
+          "endFrame": 1120
+        },
+        {
+          "word": "mirror",
+          "start": 37.34,
+          "end": 37.52,
+          "startFrame": 1120,
+          "endFrame": 1126
+        },
+        {
+          "word": "cracks.",
+          "start": 37.52,
+          "end": 37.84,
+          "startFrame": 1126,
+          "endFrame": 1135
+        },
+        {
+          "word": "Good",
+          "start": 38.48,
+          "end": 38.52,
+          "startFrame": 1154,
+          "endFrame": 1156
+        },
+        {
+          "word": "start.",
+          "start": 38.52,
+          "end": 38.76,
+          "startFrame": 1156,
+          "endFrame": 1163
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 39.28,
+      "end": 45.5,
+      "startFrame": 1178,
+      "endFrame": 1365,
+      "text": "Next, breakfast. The milk expired so long ago. It's yogurt. He eats it anyway. So he goes outside.",
+      "words": [
+        {
+          "word": "Next,",
+          "start": 39.28,
+          "end": 39.36,
+          "startFrame": 1178,
+          "endFrame": 1181
+        },
+        {
+          "word": "breakfast.",
+          "start": 40.0,
+          "end": 40.0,
+          "startFrame": 1200,
+          "endFrame": 1200
+        },
+        {
+          "word": "The",
+          "start": 40.7,
+          "end": 40.74,
+          "startFrame": 1221,
+          "endFrame": 1222
+        },
+        {
+          "word": "milk",
+          "start": 40.74,
+          "end": 40.94,
+          "startFrame": 1222,
+          "endFrame": 1228
+        },
+        {
+          "word": "expired",
+          "start": 40.94,
+          "end": 41.26,
+          "startFrame": 1228,
+          "endFrame": 1238
+        },
+        {
+          "word": "so",
+          "start": 41.26,
+          "end": 41.74,
+          "startFrame": 1238,
+          "endFrame": 1252
+        },
+        {
+          "word": "long",
+          "start": 41.74,
+          "end": 42.06,
+          "startFrame": 1252,
+          "endFrame": 1262
+        },
+        {
+          "word": "ago.",
+          "start": 42.06,
+          "end": 42.32,
+          "startFrame": 1262,
+          "endFrame": 1270
+        },
+        {
+          "word": "It's",
+          "start": 42.74,
+          "end": 42.96,
+          "startFrame": 1282,
+          "endFrame": 1289
+        },
+        {
+          "word": "yogurt.",
+          "start": 42.96,
+          "end": 43.2,
+          "startFrame": 1289,
+          "endFrame": 1296
+        },
+        {
+          "word": "He",
+          "start": 43.7,
+          "end": 43.78,
+          "startFrame": 1311,
+          "endFrame": 1313
+        },
+        {
+          "word": "eats",
+          "start": 43.78,
+          "end": 43.94,
+          "startFrame": 1313,
+          "endFrame": 1318
+        },
+        {
+          "word": "it",
+          "start": 43.94,
+          "end": 44.12,
+          "startFrame": 1318,
+          "endFrame": 1324
+        },
+        {
+          "word": "anyway.",
+          "start": 44.12,
+          "end": 44.28,
+          "startFrame": 1324,
+          "endFrame": 1328
+        },
+        {
+          "word": "So",
+          "start": 44.74,
+          "end": 44.94,
+          "startFrame": 1342,
+          "endFrame": 1348
+        },
+        {
+          "word": "he",
+          "start": 44.94,
+          "end": 45.06,
+          "startFrame": 1348,
+          "endFrame": 1352
+        },
+        {
+          "word": "goes",
+          "start": 45.06,
+          "end": 45.2,
+          "startFrame": 1352,
+          "endFrame": 1356
+        },
+        {
+          "word": "outside.",
+          "start": 45.2,
+          "end": 45.5,
+          "startFrame": 1356,
+          "endFrame": 1365
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 46.2,
+      "end": 52.62,
+      "startFrame": 1386,
+      "endFrame": 1579,
+      "text": "A pigeon lands on his head. Sniffs and leaves. Even the free hugs guy has limits. At the tuck shop,",
+      "words": [
+        {
+          "word": "A",
+          "start": 46.2,
+          "end": 46.22,
+          "startFrame": 1386,
+          "endFrame": 1387
+        },
+        {
+          "word": "pigeon",
+          "start": 46.22,
+          "end": 46.46,
+          "startFrame": 1387,
+          "endFrame": 1394
+        },
+        {
+          "word": "lands",
+          "start": 46.46,
+          "end": 46.76,
+          "startFrame": 1394,
+          "endFrame": 1403
+        },
+        {
+          "word": "on",
+          "start": 46.76,
+          "end": 46.96,
+          "startFrame": 1403,
+          "endFrame": 1409
+        },
+        {
+          "word": "his",
+          "start": 46.96,
+          "end": 47.08,
+          "startFrame": 1409,
+          "endFrame": 1412
+        },
+        {
+          "word": "head.",
+          "start": 47.08,
+          "end": 47.3,
+          "startFrame": 1412,
+          "endFrame": 1419
+        },
+        {
+          "word": "Sniffs",
+          "start": 47.88,
+          "end": 48.12,
+          "startFrame": 1436,
+          "endFrame": 1444
+        },
+        {
+          "word": "and",
+          "start": 48.12,
+          "end": 48.68,
+          "startFrame": 1444,
+          "endFrame": 1460
+        },
+        {
+          "word": "leaves.",
+          "start": 48.68,
+          "end": 48.88,
+          "startFrame": 1460,
+          "endFrame": 1466
+        },
+        {
+          "word": "Even",
+          "start": 49.64,
+          "end": 49.64,
+          "startFrame": 1489,
+          "endFrame": 1489
+        },
+        {
+          "word": "the",
+          "start": 49.64,
+          "end": 49.78,
+          "startFrame": 1489,
+          "endFrame": 1493
+        },
+        {
+          "word": "free",
+          "start": 49.78,
+          "end": 49.98,
+          "startFrame": 1493,
+          "endFrame": 1499
+        },
+        {
+          "word": "hugs",
+          "start": 49.98,
+          "end": 50.22,
+          "startFrame": 1499,
+          "endFrame": 1507
+        },
+        {
+          "word": "guy",
+          "start": 50.22,
+          "end": 50.54,
+          "startFrame": 1507,
+          "endFrame": 1516
+        },
+        {
+          "word": "has",
+          "start": 50.54,
+          "end": 51.08,
+          "startFrame": 1516,
+          "endFrame": 1532
+        },
+        {
+          "word": "limits.",
+          "start": 51.08,
+          "end": 51.38,
+          "startFrame": 1532,
+          "endFrame": 1541
+        },
+        {
+          "word": "At",
+          "start": 51.9,
+          "end": 51.96,
+          "startFrame": 1557,
+          "endFrame": 1559
+        },
+        {
+          "word": "the",
+          "start": 51.96,
+          "end": 52.1,
+          "startFrame": 1559,
+          "endFrame": 1563
+        },
+        {
+          "word": "tuck",
+          "start": 52.1,
+          "end": 52.34,
+          "startFrame": 1563,
+          "endFrame": 1570
+        },
+        {
+          "word": "shop,",
+          "start": 52.34,
+          "end": 52.62,
+          "startFrame": 1570,
+          "endFrame": 1579
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 52.62,
+      "end": 58.32,
+      "startFrame": 1579,
+      "endFrame": 1750,
+      "text": "the tape measure runs out. He ties on a second one. Hands him a tuck's. The tag says, good luck.",
+      "words": [
+        {
+          "word": "the",
+          "start": 52.62,
+          "end": 53.06,
+          "startFrame": 1579,
+          "endFrame": 1592
+        },
+        {
+          "word": "tape",
+          "start": 53.06,
+          "end": 53.26,
+          "startFrame": 1592,
+          "endFrame": 1598
+        },
+        {
+          "word": "measure",
+          "start": 53.26,
+          "end": 53.5,
+          "startFrame": 1598,
+          "endFrame": 1605
+        },
+        {
+          "word": "runs",
+          "start": 53.5,
+          "end": 53.76,
+          "startFrame": 1605,
+          "endFrame": 1613
+        },
+        {
+          "word": "out.",
+          "start": 53.76,
+          "end": 54.06,
+          "startFrame": 1613,
+          "endFrame": 1622
+        },
+        {
+          "word": "He",
+          "start": 54.44,
+          "end": 54.44,
+          "startFrame": 1633,
+          "endFrame": 1633
+        },
+        {
+          "word": "ties",
+          "start": 54.44,
+          "end": 54.66,
+          "startFrame": 1633,
+          "endFrame": 1640
+        },
+        {
+          "word": "on",
+          "start": 54.66,
+          "end": 54.88,
+          "startFrame": 1640,
+          "endFrame": 1646
+        },
+        {
+          "word": "a",
+          "start": 54.88,
+          "end": 54.96,
+          "startFrame": 1646,
+          "endFrame": 1649
+        },
+        {
+          "word": "second",
+          "start": 54.96,
+          "end": 55.24,
+          "startFrame": 1649,
+          "endFrame": 1657
+        },
+        {
+          "word": "one.",
+          "start": 55.24,
+          "end": 55.44,
+          "startFrame": 1657,
+          "endFrame": 1663
+        },
+        {
+          "word": "Hands",
+          "start": 55.78,
+          "end": 55.96,
+          "startFrame": 1673,
+          "endFrame": 1679
+        },
+        {
+          "word": "him",
+          "start": 55.96,
+          "end": 56.14,
+          "startFrame": 1679,
+          "endFrame": 1684
+        },
+        {
+          "word": "a",
+          "start": 56.14,
+          "end": 56.22,
+          "startFrame": 1684,
+          "endFrame": 1687
+        },
+        {
+          "word": "tuck's.",
+          "start": 56.22,
+          "end": 56.62,
+          "startFrame": 1687,
+          "endFrame": 1699
+        },
+        {
+          "word": "The",
+          "start": 56.94,
+          "end": 57.02,
+          "startFrame": 1708,
+          "endFrame": 1711
+        },
+        {
+          "word": "tag",
+          "start": 57.02,
+          "end": 57.2,
+          "startFrame": 1711,
+          "endFrame": 1716
+        },
+        {
+          "word": "says,",
+          "start": 57.2,
+          "end": 57.58,
+          "startFrame": 1716,
+          "endFrame": 1727
+        },
+        {
+          "word": "good",
+          "start": 57.96,
+          "end": 58.1,
+          "startFrame": 1739,
+          "endFrame": 1743
+        },
+        {
+          "word": "luck.",
+          "start": 58.1,
+          "end": 58.32,
+          "startFrame": 1743,
+          "endFrame": 1750
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 58.78,
+      "end": 64.36,
+      "startFrame": 1763,
+      "endFrame": 1931,
+      "text": "On the bus, he sees his reflection. It pulls the shade down. Back home. Time to reply. He types",
+      "words": [
+        {
+          "word": "On",
+          "start": 58.78,
+          "end": 58.88,
+          "startFrame": 1763,
+          "endFrame": 1766
+        },
+        {
+          "word": "the",
+          "start": 58.88,
+          "end": 59.0,
+          "startFrame": 1766,
+          "endFrame": 1770
+        },
+        {
+          "word": "bus,",
+          "start": 59.0,
+          "end": 59.24,
+          "startFrame": 1770,
+          "endFrame": 1777
+        },
+        {
+          "word": "he",
+          "start": 59.44,
+          "end": 59.52,
+          "startFrame": 1783,
+          "endFrame": 1786
+        },
+        {
+          "word": "sees",
+          "start": 59.52,
+          "end": 59.7,
+          "startFrame": 1786,
+          "endFrame": 1791
+        },
+        {
+          "word": "his",
+          "start": 59.7,
+          "end": 59.88,
+          "startFrame": 1791,
+          "endFrame": 1796
+        },
+        {
+          "word": "reflection.",
+          "start": 59.88,
+          "end": 60.2,
+          "startFrame": 1796,
+          "endFrame": 1806
+        },
+        {
+          "word": "It",
+          "start": 60.76,
+          "end": 60.86,
+          "startFrame": 1823,
+          "endFrame": 1826
+        },
+        {
+          "word": "pulls",
+          "start": 60.86,
+          "end": 61.06,
+          "startFrame": 1826,
+          "endFrame": 1832
+        },
+        {
+          "word": "the",
+          "start": 61.06,
+          "end": 61.32,
+          "startFrame": 1832,
+          "endFrame": 1840
+        },
+        {
+          "word": "shade",
+          "start": 61.32,
+          "end": 61.52,
+          "startFrame": 1840,
+          "endFrame": 1846
+        },
+        {
+          "word": "down.",
+          "start": 61.52,
+          "end": 61.84,
+          "startFrame": 1846,
+          "endFrame": 1855
+        },
+        {
+          "word": "Back",
+          "start": 62.14,
+          "end": 62.32,
+          "startFrame": 1864,
+          "endFrame": 1870
+        },
+        {
+          "word": "home.",
+          "start": 62.32,
+          "end": 62.6,
+          "startFrame": 1870,
+          "endFrame": 1878
+        },
+        {
+          "word": "Time",
+          "start": 63.02,
+          "end": 63.16,
+          "startFrame": 1891,
+          "endFrame": 1895
+        },
+        {
+          "word": "to",
+          "start": 63.16,
+          "end": 63.32,
+          "startFrame": 1895,
+          "endFrame": 1900
+        },
+        {
+          "word": "reply.",
+          "start": 63.32,
+          "end": 63.48,
+          "startFrame": 1900,
+          "endFrame": 1904
+        },
+        {
+          "word": "He",
+          "start": 64.14,
+          "end": 64.16,
+          "startFrame": 1924,
+          "endFrame": 1925
+        },
+        {
+          "word": "types",
+          "start": 64.16,
+          "end": 64.36,
+          "startFrame": 1925,
+          "endFrame": 1931
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 64.36,
+      "end": 72.18,
+      "startFrame": 1931,
+      "endFrame": 2165,
+      "text": "a paragraph, deletes it, types again, and sends K. She says, L-O-L-O-K. So here's where you come in.",
+      "words": [
+        {
+          "word": "a",
+          "start": 64.36,
+          "end": 64.56,
+          "startFrame": 1931,
+          "endFrame": 1937
+        },
+        {
+          "word": "paragraph,",
+          "start": 64.56,
+          "end": 64.8,
+          "startFrame": 1937,
+          "endFrame": 1944
+        },
+        {
+          "word": "deletes",
+          "start": 65.42,
+          "end": 65.78,
+          "startFrame": 1963,
+          "endFrame": 1973
+        },
+        {
+          "word": "it,",
+          "start": 65.78,
+          "end": 65.88,
+          "startFrame": 1973,
+          "endFrame": 1976
+        },
+        {
+          "word": "types",
+          "start": 66.14,
+          "end": 66.26,
+          "startFrame": 1984,
+          "endFrame": 1988
+        },
+        {
+          "word": "again,",
+          "start": 66.26,
+          "end": 66.62,
+          "startFrame": 1988,
+          "endFrame": 1999
+        },
+        {
+          "word": "and",
+          "start": 67.12,
+          "end": 67.22,
+          "startFrame": 2014,
+          "endFrame": 2017
+        },
+        {
+          "word": "sends",
+          "start": 67.22,
+          "end": 67.68,
+          "startFrame": 2017,
+          "endFrame": 2030
+        },
+        {
+          "word": "K.",
+          "start": 67.68,
+          "end": 68.2,
+          "startFrame": 2030,
+          "endFrame": 2046
+        },
+        {
+          "word": "She",
+          "start": 68.66,
+          "end": 68.84,
+          "startFrame": 2060,
+          "endFrame": 2065
+        },
+        {
+          "word": "says,",
+          "start": 68.84,
+          "end": 69.14,
+          "startFrame": 2065,
+          "endFrame": 2074
+        },
+        {
+          "word": "L",
+          "start": 69.42,
+          "end": 69.66,
+          "startFrame": 2083,
+          "endFrame": 2090
+        },
+        {
+          "word": "-O",
+          "start": 69.66,
+          "end": 69.86,
+          "startFrame": 2090,
+          "endFrame": 2096
+        },
+        {
+          "word": "-L",
+          "start": 69.86,
+          "end": 70.08,
+          "startFrame": 2096,
+          "endFrame": 2102
+        },
+        {
+          "word": "-O",
+          "start": 70.08,
+          "end": 70.22,
+          "startFrame": 2102,
+          "endFrame": 2107
+        },
+        {
+          "word": "-K.",
+          "start": 70.22,
+          "end": 70.42,
+          "startFrame": 2107,
+          "endFrame": 2113
+        },
+        {
+          "word": "So",
+          "start": 70.9,
+          "end": 71.2,
+          "startFrame": 2127,
+          "endFrame": 2136
+        },
+        {
+          "word": "here's",
+          "start": 71.2,
+          "end": 71.56,
+          "startFrame": 2136,
+          "endFrame": 2147
+        },
+        {
+          "word": "where",
+          "start": 71.56,
+          "end": 71.68,
+          "startFrame": 2147,
+          "endFrame": 2150
+        },
+        {
+          "word": "you",
+          "start": 71.68,
+          "end": 71.84,
+          "startFrame": 2150,
+          "endFrame": 2155
+        },
+        {
+          "word": "come",
+          "start": 71.84,
+          "end": 72.02,
+          "startFrame": 2155,
+          "endFrame": 2161
+        },
+        {
+          "word": "in.",
+          "start": 72.02,
+          "end": 72.18,
+          "startFrame": 2161,
+          "endFrame": 2165
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 72.56,
+      "end": 78.46,
+      "startFrame": 2177,
+      "endFrame": 2354,
+      "text": "Dale can only fix one thing tomorrow. A shower or braces? Comment one word. Top word wins.",
+      "words": [
+        {
+          "word": "Dale",
+          "start": 72.56,
+          "end": 72.66,
+          "startFrame": 2177,
+          "endFrame": 2180
+        },
+        {
+          "word": "can",
+          "start": 72.66,
+          "end": 72.9,
+          "startFrame": 2180,
+          "endFrame": 2187
+        },
+        {
+          "word": "only",
+          "start": 72.9,
+          "end": 73.04,
+          "startFrame": 2187,
+          "endFrame": 2191
+        },
+        {
+          "word": "fix",
+          "start": 73.04,
+          "end": 73.32,
+          "startFrame": 2191,
+          "endFrame": 2200
+        },
+        {
+          "word": "one",
+          "start": 73.32,
+          "end": 73.66,
+          "startFrame": 2200,
+          "endFrame": 2210
+        },
+        {
+          "word": "thing",
+          "start": 73.66,
+          "end": 73.9,
+          "startFrame": 2210,
+          "endFrame": 2217
+        },
+        {
+          "word": "tomorrow.",
+          "start": 73.9,
+          "end": 74.16,
+          "startFrame": 2217,
+          "endFrame": 2225
+        },
+        {
+          "word": "A",
+          "start": 74.7,
+          "end": 74.74,
+          "startFrame": 2241,
+          "endFrame": 2242
+        },
+        {
+          "word": "shower",
+          "start": 74.74,
+          "end": 74.96,
+          "startFrame": 2242,
+          "endFrame": 2249
+        },
+        {
+          "word": "or",
+          "start": 74.96,
+          "end": 75.62,
+          "startFrame": 2249,
+          "endFrame": 2269
+        },
+        {
+          "word": "braces?",
+          "start": 75.62,
+          "end": 75.88,
+          "startFrame": 2269,
+          "endFrame": 2276
+        },
+        {
+          "word": "Comment",
+          "start": 76.54,
+          "end": 76.78,
+          "startFrame": 2296,
+          "endFrame": 2303
+        },
+        {
+          "word": "one",
+          "start": 76.78,
+          "end": 77.1,
+          "startFrame": 2303,
+          "endFrame": 2313
+        },
+        {
+          "word": "word.",
+          "start": 77.1,
+          "end": 77.38,
+          "startFrame": 2313,
+          "endFrame": 2321
+        },
+        {
+          "word": "Top",
+          "start": 77.82,
+          "end": 77.9,
+          "startFrame": 2335,
+          "endFrame": 2337
+        },
+        {
+          "word": "word",
+          "start": 77.9,
+          "end": 78.2,
+          "startFrame": 2337,
+          "endFrame": 2346
+        },
+        {
+          "word": "wins.",
+          "start": 78.2,
+          "end": 78.46,
+          "startFrame": 2346,
+          "endFrame": 2354
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 78.46,
+      "end": 80.32,
+      "startFrame": 2354,
+      "endFrame": 2410,
+      "text": "Day two starts with your choice.",
+      "words": [
+        {
+          "word": "Day",
+          "start": 78.46,
+          "end": 79.12,
+          "startFrame": 2354,
+          "endFrame": 2374
+        },
+        {
+          "word": "two",
+          "start": 79.12,
+          "end": 79.38,
+          "startFrame": 2374,
+          "endFrame": 2381
+        },
+        {
+          "word": "starts",
+          "start": 79.38,
+          "end": 79.68,
+          "startFrame": 2381,
+          "endFrame": 2390
+        },
+        {
+          "word": "with",
+          "start": 79.68,
+          "end": 79.9,
+          "startFrame": 2390,
+          "endFrame": 2397
+        },
+        {
+          "word": "your",
+          "start": 79.9,
+          "end": 80.04,
+          "startFrame": 2397,
+          "endFrame": 2401
+        },
+        {
+          "word": "choice.",
+          "start": 80.04,
+          "end": 80.32,
+          "startFrame": 2401,
+          "endFrame": 2410
+        }
+      ]
+    }
+  ]
+}

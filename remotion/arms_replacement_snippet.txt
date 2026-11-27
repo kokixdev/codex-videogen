@@ -1,0 +1,524 @@
+<g id="arms-group" transform={`scale(${chestBreatheScaleX}, ${chestBreatheScaleY}) translateY(${shoulderLiftY}px)`} style={{ transformOrigin: '320px 480px' }}>
+          {/* Active weights for smooth crossfade */}
+          {(() => {
+            const leftActive = Math.max(pointStickerWeight, pinchNoseWeight, touchCurtainWeight, isPullingShirt ? 1 : 0, showSoap ? 1 : 0, applyDeoWeight);
+            const rightActive = Math.max(waveWeight, sniffWeight, swatWeight, pointSocksWeight, isPullingShirt ? 1 : 0, showPhone ? 1 : 0, applyDeoWeight);
+            return (
+              <>
+                {/* ========================================================= */}
+                {/* --- LEFT ARM GESTURES (HEFTY CARTOON VOLUME: 85-92px) --- */}
+                {/* ========================================================= */}
+
+                {/* 1. LEFT ARM RAISED: EXPOSING ARMPIT (apply_deodorant) */}
+                {applyDeoWeight > 0.01 && (
+                  <g id="left-arm-raised-deodorant" opacity={applyDeoWeight}>
+                    {/* SINGLE CONTINUOUS SOLID VOLUMETRIC CARTOON ARM (Zero seams, zero thin sticks) */}
+                    <path
+                      d="M 200,390
+                         C 150,370 105,335 75,290
+                         C 95,250 140,225 190,200
+                         L 230,240
+                         C 185,265 155,295 150,330
+                         C 160,370 180,420 195,475
+                         C 205,450 205,420 200,390
+                         Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    {/* Bicep muscle shadow crease */}
+                    <path d="M 120,315 Q 135,335 145,325" stroke={skinShadow} strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                    {/* Arm hairs along bicep contour */}
+                    <g stroke="#543A26" strokeWidth="2.8" strokeLinecap="round" fill="none">
+                      <path d="M 98,280 L 91,277" />
+                      <path d="M 130,245 L 124,241" />
+                    </g>
+
+                    {/* FULLY EXPOSED LEFT ARMPIT CAVITY WITH STUBBLE & WHITE CHALK STREAKS */}
+                    <path
+                      d="M 175,435 C 195,470 225,485 245,465 C 230,440 205,430 175,435 Z"
+                      fill="rgba(80, 40, 20, 0.45)"
+                    />
+                    {/* Armpit hair stubble */}
+                    <g stroke="#1F1B18" strokeWidth="2.5" strokeLinecap="round" fill="none">
+                      <path d="M 190,455 Q 194,448 198,456" />
+                      <path d="M 200,460 Q 206,452 210,462" />
+                      <path d="M 208,455 Q 214,449 218,458" />
+                    </g>
+                    {/* Applied White Chalk Streaks on skin */}
+                    <path d="M 185,445 Q 205,460 228,450" stroke="#FFFFFF" strokeWidth="8" strokeLinecap="round" opacity="0.88" />
+                    <path d="M 190,460 Q 210,472 230,462" stroke="#FFFFFF" strokeWidth="5.5" strokeLinecap="round" opacity="0.78" />
+
+                    {/* Meaty cartoon hand resting proudly on head */}
+                    <g transform="translate(205, 220)">
+                      <ellipse cx="0" cy="0" rx="20" ry="16" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <path d="M -12,-8 Q 0,-18 12,-8" stroke="#221C16" strokeWidth="3.5" fill="none" />
+                      <rect x="-8" y="-12" width="14" height="6.5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 2. LEFT ARM POINTING AT COMMENT STICKER (point_sticker) */}
+                {pointStickerWeight > 0.01 && (
+                  <g id="left-arm-point-sticker" opacity={pointStickerWeight}>
+                    {/* SINGLE CONTINUOUS SOLID VOLUMETRIC CARTOON ARM (~85px bicep, ~75px forearm) */}
+                    <path
+                      d="M 205,400
+                         C 160,370 120,340 85,295
+                         C 70,265 50,220 35,170
+                         L 105,140
+                         C 120,190 140,240 160,285
+                         C 175,320 185,380 195,470
+                         C 202,450 206,425 205,400
+                         Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    {/* Bicep & Elbow Crease & Forearm Hair Carets */}
+                    <path d="M 125,320 Q 140,338 155,328" stroke={skinShadow} strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                    <g stroke="#543A26" strokeWidth="2.8" strokeLinecap="round" fill="none">
+                      <path d="M 78,250 L 71,245" />
+                      <path d="M 68,220 L 61,215" />
+                      <path d="M 58,190 L 51,185" />
+                    </g>
+
+                    {/* Massive Cartoon Fist & Exaggerated Thick Pointing Finger */}
+                    <g transform="translate(70, 155) rotate(-35)">
+                      {/* Heavy Palm Base */}
+                      <ellipse cx="0" cy="0" rx="26" ry="22" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      {/* EXAGGERATED THICK CARTOON POINTING FINGER (width: 20px, length: 60px) */}
+                      <rect x="-10" y="-60" width="20" height="60" rx="10" fill={skin} stroke="#221C16" strokeWidth="4.5" />
+                      {/* Knuckle Crease Line */}
+                      <line x1="-8" y1="-30" x2="8" y2="-30" stroke="#221C16" strokeWidth="2.5" />
+                      {/* Fingernail Highlight */}
+                      <path d="M -6,-54 Q 0,-58 6,-54" stroke="#FFFFFF" strokeWidth="2.2" fill="none" opacity="0.8" />
+                      {/* Curled Thumb Over Palm */}
+                      <path
+                        d="M -14,6 C -20,-2 -14,-10 -4,-8 C 4,-6 4,4 -2,8 Z"
+                        fill={skin}
+                        stroke="#221C16"
+                        strokeWidth="4"
+                      />
+                      {/* Curled Finger Rolls with 3 Thick Gold Knuckle Rings */}
+                      <path d="M -16,10 C -18,18 -10,24 0,22" stroke="#221C16" strokeWidth="4" fill="none" />
+                      <path d="M -6,14 C -6,22 4,26 12,24" stroke="#221C16" strokeWidth="4" fill="none" />
+                      <rect x="-14" y="14" width="9" height="7.5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                      <rect x="-3" y="16" width="9.5" height="7.5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                      <rect x="8" y="16" width="9.5" height="7.5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 3. LEFT ARM PINCH NOSE (pinch_nose) */}
+                {pinchNoseWeight > 0.01 && (
+                  <g id="left-arm-pinch-nose" transform={`rotate(${(1 - pinchNoseWeight) * -35} 188 416)`} opacity={pinchNoseWeight}>
+                    <path
+                      d="M 188,416 C 160,420 140,445 135,475 C 145,430 175,370 260,330 L 285,365 C 205,395 185,445 180,485 C 188,460 188,440 188,416 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <g transform="translate(285, 335)">
+                      <ellipse cx="0" cy="0" rx="18" ry="15" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <path d="M-10,-16 Q0,-26 10,-16 Q0,-8 -10,-16" fill={skin} stroke="#221C16" strokeWidth="4" />
+                      <rect x="-10" y="-3" width="18" height="7" rx="1.8" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 4. LEFT ARM TOUCH CURTAIN (touch_curtain) */}
+                {touchCurtainWeight > 0.01 && (
+                  <g id="left-arm-touch-curtain" transform={`rotate(${(1 - touchCurtainWeight) * 30} 188 416)`} opacity={touchCurtainWeight}>
+                    <path
+                      d="M 188,416 C 150,425 120,445 100,475 C 80,495 65,510 50,500 L 90,445 C 125,430 160,435 188,445 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <g transform={`translate(${65 + Math.sin(frame * 2.0) * 4}, 505)`}>
+                      <ellipse cx="0" cy="0" rx="16" ry="13" fill={skin} stroke="#221C16" strokeWidth="4.5" />
+                      <line x1="0" y1="0" x2="-28" y2="12" stroke={skin} strokeWidth="10" strokeLinecap="round" />
+                      <line x1="0" y1="0" x2="-28" y2="12" stroke="#221C16" strokeWidth="5" strokeLinecap="round" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 5. LEFT ARM PULL SHIRT */}
+                {isPullingShirt && (
+                  <g id="left-arm-pull-shirt">
+                    <path
+                      d="M 188,416 C 160,425 140,445 135,470 C 150,490 175,495 215,495 L 215,455 C 185,455 170,445 158,435 C 176,425 188,420 188,416 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <g transform="translate(215, 480)">
+                      <ellipse cx="0" cy="0" rx="16" ry="14" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <rect x="-9" y="-5" width="18" height="7" rx="1.8" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 6. LEFT ARM SOAP (Chunky Cartoon Geometry ~88px bicep, ~78px forearm) */}
+                {showSoap && (
+                  <g id="left-arm-soap">
+                    <path
+                      d="M 205,410
+                         C 150,425 115,455 95,490
+                         C 80,525 65,550 60,565
+                         L 135,545
+                         C 150,520 165,495 180,480
+                         C 195,470 205,445 205,410
+                         Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <path d="M 135,480 Q 150,495 162,488" stroke={skinShadow} strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                    <g stroke="#543A26" strokeWidth="2.8" strokeLinecap="round" fill="none">
+                      <path d="M 110,475 L 104,472" />
+                      <path d="M 105,510 L 108,503 L 112,510" />
+                      <path d="M 130,495 L 133,488 L 137,495" />
+                    </g>
+                    <g transform="translate(68, 545)">
+                      <ellipse cx="6" cy="6" rx="18" ry="15" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <g transform="rotate(-15)">
+                        <rect x="-34" y="-14" width="50" height="32" rx="9" fill="#047857" stroke="#064E3B" strokeWidth="3.5" />
+                        <rect x="-30" y="-11" width="42" height="7" rx="3.5" fill="#10B981" opacity="0.8" />
+                        <text x="-9" y="8" textAnchor="middle" fontSize="8" fontWeight="900" fill="#ECFDF5" fontFamily="Arial Black, Impact, sans-serif">IRISH</text>
+                        {/* Suds / Bubbles */}
+                        <circle cx="10" cy="-6" r="5" fill="#FFFFFF" opacity="0.9" />
+                        <circle cx="14" cy="2" r="4" fill="#FFFFFF" opacity="0.85" />
+                        <circle cx="-28" cy="12" r="4.5" fill="#FFFFFF" opacity="0.8" />
+                      </g>
+                      <rect x="-14" y="11" width="7" height="5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+                      <rect x="-2" y="13" width="7" height="5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+                      <rect x="8" y="13" width="7" height="5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 7. RESTING LEFT ARM (Massive ~85px bicep, ~75px forearm, big fist with 3 rings) */}
+                {leftActive < 0.99 && (
+                  <g id="left-arm-resting" opacity={1 - leftActive}>
+                    <path
+                      d={
+                        isShirtless
+                          ? "M 188,416 C 150,422 122,442 112,472 C 100,508 100,540 124,575 L 168,575 C 182,540 182,502 188,480 C 192,458 192,434 188,416 Z"
+                          : "M 126,470 C 106,505 102,540 124,575 L 168,575 C 182,540 182,500 188,480 Z"
+                      }
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    {isShirtless && (
+                      <path d="M 158,436 Q 142,458 148,476" stroke={skinShadow} strokeWidth="3" fill="none" strokeLinecap="round" />
+                    )}
+                    <path d="M 116,526 Q 132,530 144,522" stroke={skinShadow} strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                    <g stroke="#543A26" strokeWidth="2.8" strokeLinecap="round" fill="none">
+                      {isShirtless && (
+                        <>
+                          <path d="M 128,452 L 120,449" />
+                          <path d="M 122,472 L 114,469" />
+                        </>
+                      )}
+                      <path d="M 110,505 L 102,502" />
+                      <path d="M 107,525 L 99,522" />
+                      <path d="M 110,545 L 102,542" />
+                      <path d="M 116,565 L 108,562" />
+                    </g>
+                    <g id="left-hand">
+                      <path
+                        d="M 124,575 C 106,578 100,592 102,606 C 104,620 120,624 136,624 C 150,624 162,616 162,598 C 162,580 148,574 124,575 Z"
+                        fill={skin}
+                        stroke="#221C16"
+                        strokeWidth="5"
+                        strokeLinejoin="round"
+                      />
+                      <path d="M 118,605 L 118,620" stroke="#221C16" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M 130,605 L 130,620" stroke="#221C16" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M 142,603 L 142,618" stroke="#221C16" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M 146,582 C 156,586 158,596 150,604" fill={skin} stroke="#221C16" strokeWidth="4" strokeLinecap="round" />
+                      <rect x="108" y="605" width="8.5" height="7" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                      <rect x="120" y="607" width="9" height="7" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                      <rect x="132" y="607" width="9" height="7" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+
+                {/* ========================================================= */}
+                {/* --- RIGHT ARM GESTURES (HEFTY CARTOON VOLUME: 85-95px) -- */}
+                {/* ========================================================= */}
+
+                {/* 8. RIGHT ARM APPLY DEODORANT (MASSIVE CONTINUOUS BENT ARM CROSSING CHEST) */}
+                {applyDeoWeight > 0.01 && (
+                  <g id="right-arm-apply-deodorant" opacity={applyDeoWeight}>
+                    {/* SINGLE CONTINUOUS SOLID VOLUMETRIC CARTOON ARM (Deltoid -> Bicep -> Elbow -> Forearm -> Wrist) */}
+                    <path
+                      d="M 452,400
+                         C 530,430 550,480 540,530
+                         C 530,565 420,575 280,510
+                         L 230,470
+                         L 215,395
+                         C 330,420 420,440 450,470
+                         C 455,450 455,420 452,400
+                         Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    {/* Elbow Crease Shadow Arc */}
+                    <path d="M 490,520 Q 510,540 525,515" stroke={skinShadow} strokeWidth="4" fill="none" strokeLinecap="round" />
+
+                    {/* Forearm hair carets along top edge */}
+                    <g stroke="#543A26" strokeWidth="2.8" strokeLinecap="round" fill="none">
+                      <path d="M 390,460 L 394,453 L 398,460" />
+                      <path d="M 340,445 L 344,438 L 348,445" />
+                      <path d="M 290,430 L 294,423 L 298,430" />
+                    </g>
+
+                    {/* HAND & VINTAGE OLD SPICE DEODORANT STICK (Vigorous Rubbing Against Left Armpit) */}
+                    {(() => {
+                      const rubY = Math.sin(frame * 0.9) * 14;
+                      const rubAngle = Math.cos(frame * 0.9) * 8;
+                      return (
+                        <g id="hand-holding-old-spice" transform={`translate(210, ${435 + rubY}) rotate(${15 + rubAngle})`}>
+                          {/* The Old Spice Deodorant Stick */}
+                          {/* Royal Blue Main Barrel */}
+                          <rect x="-24" y="-35" width="48" height="74" rx="10" fill="#1D4ED8" stroke="#0F172A" strokeWidth="4" />
+                          {/* Red Center Old Spice Emblem Band */}
+                          <rect x="-20" y="-18" width="40" height="24" rx="4" fill="#DC2626" />
+                          {/* Golden Sailboat Icon */}
+                          <path d="M-8,-6 L0,-15 L0,-4 Z" fill="#FACC15" />
+                          <path d="M2,-12 L8,-6 L2,-6 Z" fill="#FACC15" />
+                          <text x="0" y="2" textAnchor="middle" fontSize="6" fontWeight="900" fill="#FFFFFF" fontFamily="Arial Black, Impact, sans-serif">
+                            OLD SPICE
+                          </text>
+                          {/* White Petrified Chalk Stick Protruding Out Top */}
+                          <path d="M-18,-35 C-18,-52 18,-52 18,-35 Z" fill="#F8FAFC" stroke="#334155" strokeWidth="3" />
+                          {/* Chalk Crack Line */}
+                          <path d="M-6,-45 L2,-39 L-2,-35" stroke="#94A3B8" strokeWidth="2" fill="none" strokeLinecap="round" />
+                          {/* Bottom Dial Wheel */}
+                          <rect x="-18" y="39" width="36" height="12" rx="3" fill="#0F172A" stroke="#1E293B" strokeWidth="2" />
+
+                          {/* Massive Cartoon Fist Wrapping Around Stick */}
+                          <ellipse cx="4" cy="6" rx="25" ry="20" fill={skin} stroke="#221C16" strokeWidth="5" />
+                          {/* 4 Thick Cartoon Fingers Gripping Barrel with 3 Gold Rings */}
+                          <path d="M -16,-2 C -18,6 -12,12 -4,10" stroke="#221C16" strokeWidth="4" fill={skin} />
+                          <path d="M -16,8 C -18,16 -12,22 -4,20" stroke="#221C16" strokeWidth="4" fill={skin} />
+                          <path d="M -14,18 C -16,26 -10,32 -2,30" stroke="#221C16" strokeWidth="4" fill={skin} />
+                          <rect x="-12" y="3" width="7.5" height="6" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+                          <rect x="-12" y="13" width="7.5" height="6" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+                          <rect x="-10" y="23" width="7.5" height="6" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+
+                          {/* Flying Chalk Dust Motes & Frost Particles */}
+                          <circle cx="-26" cy="-48" r="4.5" fill="#FFFFFF" opacity="0.9" />
+                          <circle cx="-32" cy="-35" r="3" fill="#BAE6FD" opacity="0.85" />
+                          <circle cx="-20" cy="-60" r="3.5" fill="#FFFFFF" opacity="0.9" />
+                        </g>
+                      );
+                    })()}
+                  </g>
+                )}
+
+                {/* 9. RIGHT ARM SNIFF: DRAMATIC RAISED POSE & TEST SNIFF (sniff_armpit) */}
+                {sniffWeight > 0.01 && (
+                  <g id="right-arm-sniff" opacity={sniffWeight}>
+                    {/* SINGLE CONTINUOUS SOLID VOLUMETRIC CARTOON ARM */}
+                    <path
+                      d="M 435,400
+                         C 480,370 520,340 555,295
+                         C 540,265 510,220 445,170
+                         L 400,215
+                         C 435,245 460,280 475,315
+                         C 470,350 460,400 450,470
+                         C 445,450 440,420 435,400
+                         Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    {/* Bicep shadow crease */}
+                    <path d="M 505,315 Q 495,335 485,325" stroke={skinShadow} strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                    {/* Exposed Right Armpit Cavity with Dark Stink Shadow */}
+                    <path
+                      d="M 465,435 C 445,470 415,485 395,465 C 410,440 435,430 465,435 Z"
+                      fill="rgba(80, 40, 20, 0.45)"
+                    />
+                    {/* Stink hair stubble */}
+                    <g stroke="#1F1B18" strokeWidth="2.5" strokeLinecap="round" fill="none">
+                      <path d="M 450,455 Q 446,448 442,456" />
+                      <path d="M 440,460 Q 434,452 430,462" />
+                    </g>
+                    {/* Meaty fist behind head */}
+                    <g transform="translate(425, 205)">
+                      <ellipse cx="0" cy="0" rx="20" ry="16" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <path d="M -10,-8 Q 0,-18 10,-8" stroke="#221C16" strokeWidth="3.5" fill="none" />
+                      <rect x="-8" y="-4" width="16" height="6.5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 10. RIGHT ARM SWAT (swat_flies) */}
+                {swatWeight > 0.01 && (
+                  <g id="right-arm-swat" transform={`translate(450, 430) rotate(${swatAngle}) translate(-450, -430)`} opacity={swatWeight}>
+                    <path
+                      d="M 452,416 C 440,380 380,340 290,315 L 305,275 C 385,300 455,350 495,415 C 475,425 460,420 452,416 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <g transform="translate(290, 295)">
+                      <ellipse cx="0" cy="0" rx="22" ry="18" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <path d="M-12,-14 L-16,-30 M-3,-16 L-3,-34 M7,-14 L9,-32 M16,-10 L22,-26" stroke="#221C16" strokeWidth="4.5" strokeLinecap="round" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 11. RIGHT ARM POINT SOCKS (point_socks) */}
+                {pointSocksWeight > 0.01 && (
+                  <g id="right-arm-point-socks" transform={`rotate(${(1 - pointSocksWeight) * -30} 452 416)`} opacity={pointSocksWeight}>
+                    <path
+                      d="M 452,416 C 490,424 515,450 510,490 C 505,545 495,605 475,665 L 435,660 C 450,580 450,510 454,480 C 454,455 452,434 452,416 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <g transform="translate(455, 675)">
+                      <ellipse cx="0" cy="0" rx="16" ry="14" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <rect x="-6" y="0" width="12" height="38" rx="6" fill={skin} stroke="#221C16" strokeWidth="4.5" />
+                      <rect x="-8" y="7" width="16" height="7" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 12. RIGHT ARM PULL SHIRT */}
+                {isPullingShirt && (
+                  <g id="right-arm-pull-shirt">
+                    <path
+                      d="M 452,416 C 444,435 434,445 424,460 C 419,460 410,470 394,485 L 394,450 C 419,450 434,445 444,435 C 450,425 452,420 452,416 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <g transform="translate(394, 475)">
+                      <ellipse cx="0" cy="0" rx="16" ry="14" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <rect x="-8" y="-4" width="16" height="6.5" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.2" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 13. RIGHT ARM WAVING (isWaving) */}
+                {waveWeight > 0.01 && (
+                  <g id="right-arm-waving" transform={`rotate(${(1 - waveWeight) * -40} 452 416)`} opacity={waveWeight}>
+                    <path
+                      d="M 452,416 C 485,420 518,426 534,412 C 546,388 544,342 540,320 L 490,314 C 492,350 488,388 474,412 C 462,432 448,452 452,480 C 452,455 450,434 452,416 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <path d="M 505,410 Q 520,418 528,408" stroke={skinShadow} strokeWidth="3.5" strokeLinecap="round" fill="none" />
+                    <g stroke="#543A26" strokeWidth="2.8" strokeLinecap="round" fill="none">
+                      <path d="M500 375 L503 368 L507 375" />
+                      <path d="M518 355 L521 348 L525 355" />
+                    </g>
+                    <g id="waving-hand" transform={`translate(520, 312) rotate(${-6 + waveOsc})`}>
+                      <ellipse cx="0" cy="0" rx="20" ry="16" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <path d="M -8,-22 L -10,-42 C -10,-47 -2,-47 -2,-42 L -1,-24" fill={skin} stroke="#221C16" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+                      <path d="M 0,-24 L 1,-46 C 1,-51 9,-51 9,-46 L 7,-24" fill={skin} stroke="#221C16" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+                      <path d="M 8,-23 L 11,-43 C 11,-48 19,-48 19,-43 L 15,-20" fill={skin} stroke="#221C16" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+                      <rect x="1" y="-33" width="8" height="6.5" rx="1.5" fill="#FACC15" stroke="#92400E" strokeWidth="1.2" />
+                      <rect x="10" y="-30" width="8" height="6.5" rx="1.5" fill="#FACC15" stroke="#92400E" strokeWidth="1.2" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 14. RIGHT ARM PHONE (showPhone) */}
+                {showPhone && (
+                  <g id="arm-phone">
+                    <path
+                      d="M 452,416 C 485,422 518,442 525,470 C 538,495 538,525 520,538 C 500,548 468,535 442,485 C 430,460 418,435 408,405 L 388,385 C 406,420 422,450 442,475 C 458,495 474,500 484,490 C 488,475 470,470 454,480 C 450,455 448,435 452,416 Z"
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    <g transform="translate(378, 335) rotate(-12)">
+                      <rect x="0" y="0" width="46" height="82" rx="10" fill="#0F172A" stroke="#334155" strokeWidth="2.5" />
+                      <rect x="3" y="4" width="40" height="74" rx="7" fill="#60A5FA" />
+                      <rect x="8" y="10" width="24" height="8" rx="4" fill="#E2E8F0" />
+                    </g>
+                    <g id="hand-holding-phone">
+                      <ellipse cx="408" cy="396" rx="18" ry="16" fill={skin} stroke="#221C16" strokeWidth="5" />
+                      <rect x="396" y="363" width="6" height="8" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                      <rect x="398" y="373" width="6" height="8" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+
+                {/* 15. RESTING RIGHT ARM (Massive ~85px bicep, ~75px forearm, big fist with 3 rings) */}
+                {rightActive < 0.99 && (
+                  <g id="right-arm-resting" opacity={1 - rightActive}>
+                    <path
+                      d={
+                        isShirtless
+                          ? "M 452,416 C 490,422 518,442 528,472 C 540,508 540,540 516,575 L 472,575 C 458,540 458,502 452,480 C 448,458 448,434 452,416 Z"
+                          : "M 514,470 C 534,505 538,540 516,575 L 472,575 C 458,540 458,500 452,480 Z"
+                      }
+                      fill={skin}
+                      stroke="#221C16"
+                      strokeWidth="5.5"
+                      strokeLinejoin="round"
+                    />
+                    {isShirtless && (
+                      <path d="M 482,436 Q 498,458 492,476" stroke={skinShadow} strokeWidth="3" fill="none" strokeLinecap="round" />
+                    )}
+                    <path d="M 524,526 Q 508,530 496,522" stroke={skinShadow} strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                    <g stroke="#543A26" strokeWidth="2.8" strokeLinecap="round" fill="none">
+                      {isShirtless && (
+                        <>
+                          <path d="M 512,452 L 520,449" />
+                          <path d="M 518,472 L 526,469" />
+                        </>
+                      )}
+                      <path d="M 530,505 L 538,502" />
+                      <path d="M 533,525 L 541,522" />
+                      <path d="M 530,545 L 538,542" />
+                      <path d="M 524,565 L 532,562" />
+                    </g>
+                    <g id="right-hand">
+                      <path
+                        d="M 516,575 C 534,578 540,592 538,606 C 536,620 520,624 504,624 C 490,624 478,616 478,598 C 478,580 492,574 516,575 Z"
+                        fill={skin}
+                        stroke="#221C16"
+                        strokeWidth="5"
+                        strokeLinejoin="round"
+                      />
+                      <path d="M 522,605 L 522,620" stroke="#221C16" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M 510,605 L 510,620" stroke="#221C16" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M 498,603 L 498,618" stroke="#221C16" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M 494,582 C 484,586 482,596 490,604" fill={skin} stroke="#221C16" strokeWidth="4" strokeLinecap="round" />
+                      <rect x="522" y="605" width="8.5" height="7" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                      <rect x="510" y="607" width="9" height="7" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                      <rect x="498" y="607" width="9" height="7" rx="1.5" fill="#FACC15" stroke="#78350F" strokeWidth="1.5" />
+                    </g>
+                  </g>
+                )}
+              </>
+            );
+          })()}
+        </g>

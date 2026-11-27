@@ -1,0 +1,198 @@
+{
+  "fps": 30,
+  "totalFrames": 2579,
+  "audioDuration": 85.97866666666667,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 567,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "FLUID RETENTION\nPUFFY CHEEKS",
+          "target": {
+            "x": 580,
+            "y": 620
+          },
+          "label": {
+            "x": 780,
+            "y": 600
+          },
+          "start": 30,
+          "end": 567
+        },
+        {
+          "text": "DEHYDRATED DULL\nTIRED UNDER-EYES",
+          "target": {
+            "x": 520,
+            "y": 480
+          },
+          "label": {
+            "x": 780,
+            "y": 460
+          },
+          "start": 50,
+          "end": 567
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 567,
+      "endFrame": 1032,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 567,
+        "end": 587
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 903,
+        "end": 921
+      },
+      "callouts": [
+        {
+          "text": "LYMPHATIC DRAINAGE\nDEWY BARRIER GLOW",
+          "target": {
+            "x": 560,
+            "y": 550
+          },
+          "label": {
+            "x": 780,
+            "y": 530
+          },
+          "start": 582,
+          "end": 1032
+        }
+      ]
+    },
+    {
+      "id": "scene3_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1032,
+      "endFrame": 1548,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 1032,
+        "end": 1052
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1419,
+        "end": 1437
+      },
+      "callouts": [
+        {
+          "text": "SNATCHED NOSE CONTOUR\nCHEEK HOLLOW SCULPT",
+          "target": {
+            "x": 540,
+            "y": 520
+          },
+          "label": {
+            "x": 780,
+            "y": 500
+          },
+          "start": 1047,
+          "end": 1548
+        }
+      ]
+    },
+    {
+      "id": "scene4_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1548,
+      "endFrame": 1872,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1548,
+        "end": 1568
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1883,
+        "end": 1901
+      },
+      "callouts": [
+        {
+          "text": "ELECTRIC FELINE\nHUNTER EYE GAZE",
+          "target": {
+            "x": 580,
+            "y": 420
+          },
+          "label": {
+            "x": 780,
+            "y": 400
+          },
+          "start": 1563,
+          "end": 1872
+        }
+      ]
+    },
+    {
+      "id": "scene5_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1872,
+      "endFrame": 2321,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1872,
+        "end": 1892
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2270,
+        "end": 2288
+      },
+      "callouts": [
+        {
+          "text": "MET GALA BARBIE\nZENITH MOGGER",
+          "target": {
+            "x": 540,
+            "y": 440
+          },
+          "label": {
+            "x": 780,
+            "y": 420
+          },
+          "start": 1887,
+          "end": 2321
+        },
+        {
+          "text": "GOLDEN RATIO\nPORCELAIN GLASS SKIN",
+          "target": {
+            "x": 580,
+            "y": 580
+          },
+          "label": {
+            "x": 780,
+            "y": 560
+          },
+          "start": 1902,
+          "end": 2321
+        }
+      ]
+    },
+    {
+      "id": "scene6_summary",
+      "startFrame": 2321,
+      "endFrame": 2435
+    },
+    {
+      "id": "scene7_outro",
+      "startFrame": 2435,
+      "endFrame": 2579
+    }
+  ]
+}

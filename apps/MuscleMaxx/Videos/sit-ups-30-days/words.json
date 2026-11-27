@@ -1,0 +1,582 @@
+[
+  {
+    "word": "What",
+    "start": 0,
+    "end": 0.174
+  },
+  {
+    "word": "if",
+    "start": 0.209,
+    "end": 0.279
+  },
+  {
+    "word": "you",
+    "start": 0.313,
+    "end": 0.383
+  },
+  {
+    "word": "did",
+    "start": 0.43,
+    "end": 0.557
+  },
+  {
+    "word": "100",
+    "start": 0.627,
+    "end": 0.894
+  },
+  {
+    "word": "sit-ups",
+    "start": 0.94,
+    "end": 1.265
+  },
+  {
+    "word": "every",
+    "start": 1.3,
+    "end": 1.497
+  },
+  {
+    "word": "day",
+    "start": 1.544,
+    "end": 1.683
+  },
+  {
+    "word": "for",
+    "start": 1.741,
+    "end": 1.834
+  },
+  {
+    "word": "30",
+    "start": 1.915,
+    "end": 2.171
+  },
+  {
+    "word": "days?",
+    "start": 2.229,
+    "end": 2.705
+  },
+  {
+    "word": "Day",
+    "start": 3.146,
+    "end": 3.413
+  },
+  {
+    "word": "one,",
+    "start": 3.506,
+    "end": 3.843
+  },
+  {
+    "word": "you",
+    "start": 4.052,
+    "end": 4.156
+  },
+  {
+    "word": "crank",
+    "start": 4.226,
+    "end": 4.493
+  },
+  {
+    "word": "out",
+    "start": 4.551,
+    "end": 4.69
+  },
+  {
+    "word": "reps",
+    "start": 4.783,
+    "end": 5.05
+  },
+  {
+    "word": "as",
+    "start": 5.085,
+    "end": 5.166
+  },
+  {
+    "word": "fast",
+    "start": 5.259,
+    "end": 5.549
+  },
+  {
+    "word": "as",
+    "start": 5.584,
+    "end": 5.642
+  },
+  {
+    "word": "you",
+    "start": 5.689,
+    "end": 5.758
+  },
+  {
+    "word": "can.",
+    "start": 5.793,
+    "end": 6.246
+  },
+  {
+    "word": "Your",
+    "start": 6.757,
+    "end": 6.943
+  },
+  {
+    "word": "abs",
+    "start": 7.001,
+    "end": 7.186
+  },
+  {
+    "word": "burn,",
+    "start": 7.244,
+    "end": 7.616
+  },
+  {
+    "word": "but",
+    "start": 7.709,
+    "end": 7.86
+  },
+  {
+    "word": "your",
+    "start": 7.906,
+    "end": 8.011
+  },
+  {
+    "word": "neck",
+    "start": 8.069,
+    "end": 8.231
+  },
+  {
+    "word": "aches.",
+    "start": 8.301,
+    "end": 8.684
+  },
+  {
+    "word": "By",
+    "start": 9.067,
+    "end": 9.276
+  },
+  {
+    "word": "day",
+    "start": 9.369,
+    "end": 9.543
+  },
+  {
+    "word": "seven,",
+    "start": 9.625,
+    "end": 10.042
+  },
+  {
+    "word": "your",
+    "start": 10.251,
+    "end": 10.402
+  },
+  {
+    "word": "lower",
+    "start": 10.46,
+    "end": 10.693
+  },
+  {
+    "word": "back",
+    "start": 10.751,
+    "end": 10.913
+  },
+  {
+    "word": "is",
+    "start": 10.983,
+    "end": 11.076
+  },
+  {
+    "word": "stiff",
+    "start": 11.134,
+    "end": 11.494
+  },
+  {
+    "word": "and",
+    "start": 11.703,
+    "end": 11.877
+  },
+  {
+    "word": "your",
+    "start": 11.935,
+    "end": 12.039
+  },
+  {
+    "word": "hip",
+    "start": 12.074,
+    "end": 12.214
+  },
+  {
+    "word": "flexors",
+    "start": 12.272,
+    "end": 12.643
+  },
+  {
+    "word": "feel",
+    "start": 12.701,
+    "end": 12.875
+  },
+  {
+    "word": "like",
+    "start": 12.922,
+    "end": 13.061
+  },
+  {
+    "word": "fire.",
+    "start": 13.107,
+    "end": 13.607
+  },
+  {
+    "word": "That's",
+    "start": 14.048,
+    "end": 14.303
+  },
+  {
+    "word": "your",
+    "start": 14.338,
+    "end": 14.454
+  },
+  {
+    "word": "warning.",
+    "start": 14.489,
+    "end": 14.988
+  },
+  {
+    "word": "You're",
+    "start": 15.429,
+    "end": 15.662
+  },
+  {
+    "word": "not",
+    "start": 15.708,
+    "end": 15.847
+  },
+  {
+    "word": "curling",
+    "start": 15.964,
+    "end": 16.416
+  },
+  {
+    "word": "your",
+    "start": 16.474,
+    "end": 16.579
+  },
+  {
+    "word": "spine—you're",
+    "start": 16.614,
+    "end": 17.728
+  },
+  {
+    "word": "just",
+    "start": 17.763,
+    "end": 17.914
+  },
+  {
+    "word": "pulling",
+    "start": 17.995,
+    "end": 18.32
+  },
+  {
+    "word": "with",
+    "start": 18.378,
+    "end": 18.518
+  },
+  {
+    "word": "your",
+    "start": 18.553,
+    "end": 18.657
+  },
+  {
+    "word": "hips.",
+    "start": 18.704,
+    "end": 19.168
+  },
+  {
+    "word": "So",
+    "start": 19.772,
+    "end": 19.934
+  },
+  {
+    "word": "you",
+    "start": 20.004,
+    "end": 20.073
+  },
+  {
+    "word": "stop",
+    "start": 20.143,
+    "end": 20.364
+  },
+  {
+    "word": "rushing.",
+    "start": 20.433,
+    "end": 20.956
+  },
+  {
+    "word": "You",
+    "start": 21.339,
+    "end": 21.467
+  },
+  {
+    "word": "glue",
+    "start": 21.548,
+    "end": 21.815
+  },
+  {
+    "word": "your",
+    "start": 21.861,
+    "end": 21.989
+  },
+  {
+    "word": "lower",
+    "start": 22.036,
+    "end": 22.245
+  },
+  {
+    "word": "back",
+    "start": 22.303,
+    "end": 22.454
+  },
+  {
+    "word": "to",
+    "start": 22.512,
+    "end": 22.57
+  },
+  {
+    "word": "the",
+    "start": 22.616,
+    "end": 22.686
+  },
+  {
+    "word": "mat",
+    "start": 22.721,
+    "end": 22.976
+  },
+  {
+    "word": "and",
+    "start": 23.127,
+    "end": 23.29
+  },
+  {
+    "word": "tuck",
+    "start": 23.348,
+    "end": 23.545
+  },
+  {
+    "word": "your",
+    "start": 23.615,
+    "end": 23.708
+  },
+  {
+    "word": "chin.",
+    "start": 23.743,
+    "end": 24.195
+  },
+  {
+    "word": "Day",
+    "start": 24.637,
+    "end": 24.857
+  },
+  {
+    "word": "14,",
+    "start": 24.904,
+    "end": 25.565
+  },
+  {
+    "word": "you",
+    "start": 25.74,
+    "end": 25.844
+  },
+  {
+    "word": "curl",
+    "start": 25.914,
+    "end": 26.169
+  },
+  {
+    "word": "rib",
+    "start": 26.262,
+    "end": 26.448
+  },
+  {
+    "word": "to",
+    "start": 26.506,
+    "end": 26.575
+  },
+  {
+    "word": "pelvis",
+    "start": 26.645,
+    "end": 27.017
+  },
+  {
+    "word": "with",
+    "start": 27.075,
+    "end": 27.214
+  },
+  {
+    "word": "pure",
+    "start": 27.284,
+    "end": 27.597
+  },
+  {
+    "word": "core",
+    "start": 27.644,
+    "end": 27.876
+  },
+  {
+    "word": "control.",
+    "start": 27.911,
+    "end": 28.456
+  },
+  {
+    "word": "No",
+    "start": 28.967,
+    "end": 29.141
+  },
+  {
+    "word": "momentum.",
+    "start": 29.223,
+    "end": 29.849
+  },
+  {
+    "word": "By",
+    "start": 30.233,
+    "end": 30.395
+  },
+  {
+    "word": "day",
+    "start": 30.453,
+    "end": 30.639
+  },
+  {
+    "word": "30,",
+    "start": 30.72,
+    "end": 31.034
+  },
+  {
+    "word": "in",
+    "start": 31.057,
+    "end": 31.115
+  },
+  {
+    "word": "this",
+    "start": 31.15,
+    "end": 31.277
+  },
+  {
+    "word": "example,",
+    "start": 31.336,
+    "end": 31.928
+  },
+  {
+    "word": "your",
+    "start": 32.102,
+    "end": 32.229
+  },
+  {
+    "word": "core",
+    "start": 32.276,
+    "end": 32.601
+  },
+  {
+    "word": "is",
+    "start": 32.671,
+    "end": 32.833
+  },
+  {
+    "word": "rock",
+    "start": 32.949,
+    "end": 33.17
+  },
+  {
+    "word": "solid",
+    "start": 33.251,
+    "end": 33.658
+  },
+  {
+    "word": "and",
+    "start": 33.716,
+    "end": 33.82
+  },
+  {
+    "word": "your",
+    "start": 33.878,
+    "end": 33.971
+  },
+  {
+    "word": "spine",
+    "start": 33.994,
+    "end": 34.343
+  },
+  {
+    "word": "feels",
+    "start": 34.377,
+    "end": 34.61
+  },
+  {
+    "word": "great.",
+    "start": 34.668,
+    "end": 35.109
+  },
+  {
+    "word": "Quality",
+    "start": 35.712,
+    "end": 36.107
+  },
+  {
+    "word": "beats",
+    "start": 36.188,
+    "end": 36.456
+  },
+  {
+    "word": "endless",
+    "start": 36.572,
+    "end": 36.943
+  },
+  {
+    "word": "reps",
+    "start": 37.013,
+    "end": 37.28
+  },
+  {
+    "word": "every",
+    "start": 37.431,
+    "end": 37.698
+  },
+  {
+    "word": "time.",
+    "start": 37.756,
+    "end": 38.278
+  },
+  {
+    "word": "Want",
+    "start": 38.719,
+    "end": 38.928
+  },
+  {
+    "word": "to",
+    "start": 38.952,
+    "end": 38.998
+  },
+  {
+    "word": "build",
+    "start": 39.045,
+    "end": 39.23
+  },
+  {
+    "word": "your",
+    "start": 39.277,
+    "end": 39.37
+  },
+  {
+    "word": "next",
+    "start": 39.393,
+    "end": 39.567
+  },
+  {
+    "word": "workout?",
+    "start": 39.613,
+    "end": 40.147
+  },
+  {
+    "word": "Try",
+    "start": 40.589,
+    "end": 40.809
+  },
+  {
+    "word": "MuscleMaxx.",
+    "start": 40.891,
+    "end": 41.796
+  }
+]

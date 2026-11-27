@@ -1,0 +1,185 @@
+{
+  "fps": 30,
+  "totalFrames": 2570,
+  "audioDuration": 85.66133333333333,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 565,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "CARIBBEAN RUM BLOAT\nSUN DEHYDRATION",
+          "target": {
+            "x": 510,
+            "y": 640
+          },
+          "label": {
+            "x": 780,
+            "y": 610
+          },
+          "start": 30,
+          "end": 565
+        },
+        {
+          "text": "DROOPY PIRATE EYES\nPREY EYE APERTURE",
+          "target": {
+            "x": 540,
+            "y": 790
+          },
+          "label": {
+            "x": 780,
+            "y": 770
+          },
+          "start": 50,
+          "end": 565
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 565,
+      "endFrame": 1007,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 565,
+        "end": 585
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 899,
+        "end": 917
+      },
+      "callouts": [
+        {
+          "text": "ICE DEBLOAT FLUSH\nHYDRATED GLASS SKIN",
+          "target": {
+            "x": 550,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 580,
+          "end": 1007
+        }
+      ]
+    },
+    {
+      "id": "scene3_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1007,
+      "endFrame": 1399,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 1007,
+        "end": 1027
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1413,
+        "end": 1431
+      },
+      "callouts": [
+        {
+          "text": "ROGUE MANDIBLE\nSQUARE JAW DEFINITION",
+          "target": {
+            "x": 530,
+            "y": 910
+          },
+          "label": {
+            "x": 780,
+            "y": 890
+          },
+          "start": 1022,
+          "end": 1399
+        }
+      ]
+    },
+    {
+      "id": "scene4_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1399,
+      "endFrame": 1863,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1399,
+        "end": 1419
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1876,
+        "end": 1894
+      },
+      "callouts": [
+        {
+          "text": "HOODED HUNTER EYES\nPOSITIVE CANTHAL TILT",
+          "target": {
+            "x": 510,
+            "y": 600
+          },
+          "label": {
+            "x": 780,
+            "y": 570
+          },
+          "start": 1414,
+          "end": 1863
+        }
+      ]
+    },
+    {
+      "id": "scene5_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1863,
+      "endFrame": 2313,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1863,
+        "end": 1883
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2261,
+        "end": 2279
+      },
+      "callouts": [
+        {
+          "text": "ULTIMATE PIRATE MOGGER\nSCULPTED HOLLOW CHEEKS",
+          "target": {
+            "x": 530,
+            "y": 530
+          },
+          "label": {
+            "x": 780,
+            "y": 510
+          },
+          "start": 1878,
+          "end": 2313
+        }
+      ]
+    },
+    {
+      "id": "scene6_summary",
+      "startFrame": 2313,
+      "endFrame": 2408
+    },
+    {
+      "id": "scene7_outro",
+      "startFrame": 2408,
+      "endFrame": 2570
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+playwright
+kokoro-onnx
+soundfile
+faster-whisper
+edge-tts
+numpy
+Pillow
+imageio-ffmpeg

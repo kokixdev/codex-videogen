@@ -1,0 +1,265 @@
+{
+  "fps": 30,
+  "totalFrames": 2724,
+  "durationSec": 90.8,
+  "audio": "spider-man-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 679,
+      "startFrame": 0,
+      "endFrame": 679,
+      "callouts": [
+        {
+          "text": "TIRED PREY EYES",
+          "target": {
+            "x": 590,
+            "y": 580
+          },
+          "label": {
+            "x": 780,
+            "y": 560
+          },
+          "start": 35,
+          "end": 660
+        },
+        {
+          "text": "FACIAL BLOAT",
+          "target": {
+            "x": 630,
+            "y": 760
+          },
+          "label": {
+            "x": 780,
+            "y": 740
+          },
+          "start": 50,
+          "end": 660
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 679,
+      "end": 1164,
+      "startFrame": 679,
+      "endFrame": 1164,
+      "wipe": {
+        "start": 679,
+        "end": 703
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 700,
+        "end": 724
+      },
+      "callouts": [
+        {
+          "text": "PORCELAIN GLASS SKIN",
+          "target": {
+            "x": 620,
+            "y": 740
+          },
+          "label": {
+            "x": 780,
+            "y": 720
+          },
+          "start": 699,
+          "end": 1145
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 CHISELED JAW",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 1164,
+      "end": 1595,
+      "startFrame": 1164,
+      "endFrame": 1595,
+      "wipe": {
+        "start": 1164,
+        "end": 1188
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1185,
+        "end": 1209
+      },
+      "callouts": [
+        {
+          "text": "FORWARD JAW GROWTH",
+          "target": {
+            "x": 620,
+            "y": 810
+          },
+          "label": {
+            "x": 780,
+            "y": 790
+          },
+          "start": 1184,
+          "end": 1575
+        },
+        {
+          "text": "SHARP NECK CONTOUR",
+          "target": {
+            "x": 570,
+            "y": 920
+          },
+          "label": {
+            "x": 780,
+            "y": 900
+          },
+          "start": 1190,
+          "end": 1575
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 HOODED HUNTER EYES",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1595,
+      "end": 2022,
+      "startFrame": 1595,
+      "endFrame": 2022,
+      "wipe": {
+        "start": 1595,
+        "end": 1619
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1616,
+        "end": 1640
+      },
+      "callouts": [
+        {
+          "text": "HOODED HUNTER EYES",
+          "target": {
+            "x": 580,
+            "y": 490
+          },
+          "label": {
+            "x": 780,
+            "y": 470
+          },
+          "start": 1615,
+          "end": 2005
+        },
+        {
+          "text": "POSITIVE CANTHAL TILT",
+          "target": {
+            "x": 620,
+            "y": 500
+          },
+          "label": {
+            "x": 780,
+            "y": 550
+          },
+          "start": 1621,
+          "end": 2005
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 BRITISH MOGGER",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 2022,
+      "end": 2386,
+      "startFrame": 2022,
+      "endFrame": 2386,
+      "wipe": {
+        "start": 2022,
+        "end": 2046
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2043,
+        "end": 2067
+      },
+      "callouts": [
+        {
+          "text": "TEXTURED CROP FLOW",
+          "target": {
+            "x": 500,
+            "y": 240
+          },
+          "label": {
+            "x": 780,
+            "y": 160
+          },
+          "start": 2042,
+          "end": 2370
+        },
+        {
+          "text": "HOLLOW CHEEKBONES",
+          "target": {
+            "x": 640,
+            "y": 690
+          },
+          "label": {
+            "x": 780,
+            "y": 670
+          },
+          "start": 2048,
+          "end": 2370
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "start": 2386,
+      "end": 2553,
+      "startFrame": 2386,
+      "endFrame": 2553,
+      "activeScore": "10",
+      "activeTier": "S"
+    },
+    {
+      "id": "cta",
+      "start": 2553,
+      "end": 2724,
+      "startFrame": 2553,
+      "endFrame": 2724,
+      "activeScore": "10",
+      "activeTier": "S"
+    }
+  ]
+}

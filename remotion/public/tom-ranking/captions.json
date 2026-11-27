@@ -1,0 +1,1994 @@
+[
+  {
+    "text": "could Tom the",
+    "startFrame": 0,
+    "endFrame": 15,
+    "words": [
+      {
+        "word": "could",
+        "start": 0.0,
+        "end": 0.1
+      },
+      {
+        "word": "Tom",
+        "start": 0.1,
+        "end": 0.32
+      },
+      {
+        "word": "the",
+        "start": 0.32,
+        "end": 0.5
+      }
+    ]
+  },
+  {
+    "text": "cat stop chasing",
+    "startFrame": 15,
+    "endFrame": 44,
+    "words": [
+      {
+        "word": "cat",
+        "start": 0.5,
+        "end": 0.64
+      },
+      {
+        "word": "stop",
+        "start": 0.64,
+        "end": 0.98
+      },
+      {
+        "word": "chasing",
+        "start": 0.98,
+        "end": 1.46
+      }
+    ]
+  },
+  {
+    "text": "Jerry and actually",
+    "startFrame": 44,
+    "endFrame": 80,
+    "words": [
+      {
+        "word": "Jerry",
+        "start": 1.46,
+        "end": 1.7
+      },
+      {
+        "word": "and",
+        "start": 1.7,
+        "end": 2.36
+      },
+      {
+        "word": "actually",
+        "start": 2.36,
+        "end": 2.66
+      }
+    ]
+  },
+  {
+    "text": "become the undisputed",
+    "startFrame": 80,
+    "endFrame": 116,
+    "words": [
+      {
+        "word": "become",
+        "start": 2.66,
+        "end": 3.06
+      },
+      {
+        "word": "the",
+        "start": 3.06,
+        "end": 3.24
+      },
+      {
+        "word": "undisputed",
+        "start": 3.24,
+        "end": 3.86
+      }
+    ]
+  },
+  {
+    "text": "apex jogger of",
+    "startFrame": 116,
+    "endFrame": 148,
+    "words": [
+      {
+        "word": "apex",
+        "start": 3.86,
+        "end": 4.16
+      },
+      {
+        "word": "jogger",
+        "start": 4.16,
+        "end": 4.84
+      },
+      {
+        "word": "of",
+        "start": 4.84,
+        "end": 4.94
+      }
+    ]
+  },
+  {
+    "text": "the household. Right",
+    "startFrame": 148,
+    "endFrame": 181,
+    "words": [
+      {
+        "word": "the",
+        "start": 4.94,
+        "end": 5.02
+      },
+      {
+        "word": "household.",
+        "start": 5.02,
+        "end": 5.24
+      },
+      {
+        "word": "Right",
+        "start": 5.96,
+        "end": 6.04
+      }
+    ]
+  },
+  {
+    "text": "now, Tom is",
+    "startFrame": 181,
+    "endFrame": 204,
+    "words": [
+      {
+        "word": "now,",
+        "start": 6.04,
+        "end": 6.26
+      },
+      {
+        "word": "Tom",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "word": "is",
+        "start": 6.64,
+        "end": 6.8
+      }
+    ]
+  },
+  {
+    "text": "sitting at an",
+    "startFrame": 204,
+    "endFrame": 217,
+    "words": [
+      {
+        "word": "sitting",
+        "start": 6.8,
+        "end": 7.0
+      },
+      {
+        "word": "at",
+        "start": 7.0,
+        "end": 7.16
+      },
+      {
+        "word": "an",
+        "start": 7.16,
+        "end": 7.24
+      }
+    ]
+  },
+  {
+    "text": "embarrassing two in",
+    "startFrame": 217,
+    "endFrame": 247,
+    "words": [
+      {
+        "word": "embarrassing",
+        "start": 7.24,
+        "end": 7.56
+      },
+      {
+        "word": "two",
+        "start": 7.56,
+        "end": 8.0
+      },
+      {
+        "word": "in",
+        "start": 8.0,
+        "end": 8.22
+      }
+    ]
+  },
+  {
+    "text": "D tier. Heavy",
+    "startFrame": 247,
+    "endFrame": 278,
+    "words": [
+      {
+        "word": "D",
+        "start": 8.22,
+        "end": 8.38
+      },
+      {
+        "word": "tier.",
+        "start": 8.38,
+        "end": 8.6
+      },
+      {
+        "word": "Heavy",
+        "start": 9.06,
+        "end": 9.26
+      }
+    ]
+  },
+  {
+    "text": "dairy bloat, drooping",
+    "startFrame": 278,
+    "endFrame": 312,
+    "words": [
+      {
+        "word": "dairy",
+        "start": 9.26,
+        "end": 9.44
+      },
+      {
+        "word": "bloat,",
+        "start": 9.44,
+        "end": 9.84
+      },
+      {
+        "word": "drooping",
+        "start": 10.08,
+        "end": 10.4
+      }
+    ]
+  },
+  {
+    "text": "asymmetrical whiskers and",
+    "startFrame": 312,
+    "endFrame": 354,
+    "words": [
+      {
+        "word": "asymmetrical",
+        "start": 10.4,
+        "end": 10.94
+      },
+      {
+        "word": "whiskers",
+        "start": 10.94,
+        "end": 11.48
+      },
+      {
+        "word": "and",
+        "start": 11.48,
+        "end": 11.8
+      }
+    ]
+  },
+  {
+    "text": "terrified wide prey",
+    "startFrame": 354,
+    "endFrame": 388,
+    "words": [
+      {
+        "word": "terrified",
+        "start": 11.8,
+        "end": 12.1
+      },
+      {
+        "word": "wide",
+        "start": 12.1,
+        "end": 12.62
+      },
+      {
+        "word": "prey",
+        "start": 12.62,
+        "end": 12.94
+      }
+    ]
+  },
+  {
+    "text": "feline eyes. He",
+    "startFrame": 388,
+    "endFrame": 431,
+    "words": [
+      {
+        "word": "feline",
+        "start": 12.94,
+        "end": 13.38
+      },
+      {
+        "word": "eyes.",
+        "start": 13.38,
+        "end": 13.74
+      },
+      {
+        "word": "He",
+        "start": 14.3,
+        "end": 14.38
+      }
+    ]
+  },
+  {
+    "text": "is completely cooked,",
+    "startFrame": 431,
+    "endFrame": 457,
+    "words": [
+      {
+        "word": "is",
+        "start": 14.38,
+        "end": 14.48
+      },
+      {
+        "word": "completely",
+        "start": 14.48,
+        "end": 14.8
+      },
+      {
+        "word": "cooked,",
+        "start": 14.8,
+        "end": 15.22
+      }
+    ]
+  },
+  {
+    "text": "or does he",
+    "startFrame": 468,
+    "endFrame": 479,
+    "words": [
+      {
+        "word": "or",
+        "start": 15.6,
+        "end": 15.76
+      },
+      {
+        "word": "does",
+        "start": 15.76,
+        "end": 15.88
+      },
+      {
+        "word": "he",
+        "start": 15.88,
+        "end": 15.96
+      }
+    ]
+  },
+  {
+    "text": "just need to",
+    "startFrame": 479,
+    "endFrame": 496,
+    "words": [
+      {
+        "word": "just",
+        "start": 15.96,
+        "end": 16.16
+      },
+      {
+        "word": "need",
+        "start": 16.16,
+        "end": 16.36
+      },
+      {
+        "word": "to",
+        "start": 16.36,
+        "end": 16.54
+      }
+    ]
+  },
+  {
+    "text": "looks max? Let's",
+    "startFrame": 496,
+    "endFrame": 529,
+    "words": [
+      {
+        "word": "looks",
+        "start": 16.54,
+        "end": 16.7
+      },
+      {
+        "word": "max?",
+        "start": 16.7,
+        "end": 16.9
+      },
+      {
+        "word": "Let's",
+        "start": 17.5,
+        "end": 17.64
+      }
+    ]
+  },
+  {
+    "text": "fix one floor",
+    "startFrame": 529,
+    "endFrame": 547,
+    "words": [
+      {
+        "word": "fix",
+        "start": 17.64,
+        "end": 17.76
+      },
+      {
+        "word": "one",
+        "start": 17.76,
+        "end": 18.04
+      },
+      {
+        "word": "floor",
+        "start": 18.04,
+        "end": 18.24
+      }
+    ]
+  },
+  {
+    "text": "at a time",
+    "startFrame": 547,
+    "endFrame": 565,
+    "words": [
+      {
+        "word": "at",
+        "start": 18.24,
+        "end": 18.46
+      },
+      {
+        "word": "a",
+        "start": 18.46,
+        "end": 18.52
+      },
+      {
+        "word": "time",
+        "start": 18.52,
+        "end": 18.84
+      }
+    ]
+  },
+  {
+    "text": "and see how",
+    "startFrame": 565,
+    "endFrame": 585,
+    "words": [
+      {
+        "word": "and",
+        "start": 18.84,
+        "end": 19.14
+      },
+      {
+        "word": "see",
+        "start": 19.14,
+        "end": 19.28
+      },
+      {
+        "word": "how",
+        "start": 19.28,
+        "end": 19.5
+      }
+    ]
+  },
+  {
+    "text": "far he ascends.",
+    "startFrame": 585,
+    "endFrame": 605,
+    "words": [
+      {
+        "word": "far",
+        "start": 19.5,
+        "end": 19.7
+      },
+      {
+        "word": "he",
+        "start": 19.7,
+        "end": 19.86
+      },
+      {
+        "word": "ascends.",
+        "start": 19.86,
+        "end": 20.16
+      }
+    ]
+  },
+  {
+    "text": "Step one, flush",
+    "startFrame": 626,
+    "endFrame": 645,
+    "words": [
+      {
+        "word": "Step",
+        "start": 20.86,
+        "end": 20.86
+      },
+      {
+        "word": "one,",
+        "start": 20.86,
+        "end": 21.1
+      },
+      {
+        "word": "flush",
+        "start": 21.34,
+        "end": 21.5
+      }
+    ]
+  },
+  {
+    "text": "out the dairy",
+    "startFrame": 645,
+    "endFrame": 661,
+    "words": [
+      {
+        "word": "out",
+        "start": 21.5,
+        "end": 21.72
+      },
+      {
+        "word": "the",
+        "start": 21.72,
+        "end": 21.84
+      },
+      {
+        "word": "dairy",
+        "start": 21.84,
+        "end": 22.02
+      }
+    ]
+  },
+  {
+    "text": "water retention and",
+    "startFrame": 661,
+    "endFrame": 701,
+    "words": [
+      {
+        "word": "water",
+        "start": 22.02,
+        "end": 22.34
+      },
+      {
+        "word": "retention",
+        "start": 22.34,
+        "end": 22.64
+      },
+      {
+        "word": "and",
+        "start": 22.64,
+        "end": 23.36
+      }
+    ]
+  },
+  {
+    "text": "devload the feline",
+    "startFrame": 701,
+    "endFrame": 725,
+    "words": [
+      {
+        "word": "devload",
+        "start": 23.36,
+        "end": 23.66
+      },
+      {
+        "word": "the",
+        "start": 23.66,
+        "end": 23.82
+      },
+      {
+        "word": "feline",
+        "start": 23.82,
+        "end": 24.18
+      }
+    ]
+  },
+  {
+    "text": "facial tissue. Deep",
+    "startFrame": 725,
+    "endFrame": 766,
+    "words": [
+      {
+        "word": "facial",
+        "start": 24.18,
+        "end": 24.46
+      },
+      {
+        "word": "tissue.",
+        "start": 24.46,
+        "end": 24.9
+      },
+      {
+        "word": "Deep",
+        "start": 25.52,
+        "end": 25.54
+      }
+    ]
+  },
+  {
+    "text": "grooming and ionic",
+    "startFrame": 766,
+    "endFrame": 793,
+    "words": [
+      {
+        "word": "grooming",
+        "start": 25.54,
+        "end": 25.76
+      },
+      {
+        "word": "and",
+        "start": 25.76,
+        "end": 26.04
+      },
+      {
+        "word": "ionic",
+        "start": 26.04,
+        "end": 26.44
+      }
+    ]
+  },
+  {
+    "text": "hydration unlocks sleek",
+    "startFrame": 793,
+    "endFrame": 831,
+    "words": [
+      {
+        "word": "hydration",
+        "start": 26.44,
+        "end": 26.96
+      },
+      {
+        "word": "unlocks",
+        "start": 26.96,
+        "end": 27.24
+      },
+      {
+        "word": "sleek",
+        "start": 27.24,
+        "end": 27.7
+      }
+    ]
+  },
+  {
+    "text": "lustrous midnight blue",
+    "startFrame": 831,
+    "endFrame": 875,
+    "words": [
+      {
+        "word": "lustrous",
+        "start": 27.7,
+        "end": 28.54
+      },
+      {
+        "word": "midnight",
+        "start": 28.54,
+        "end": 28.78
+      },
+      {
+        "word": "blue",
+        "start": 28.78,
+        "end": 29.16
+      }
+    ]
+  },
+  {
+    "text": "glass fur. His",
+    "startFrame": 875,
+    "endFrame": 911,
+    "words": [
+      {
+        "word": "glass",
+        "start": 29.16,
+        "end": 29.48
+      },
+      {
+        "word": "fur.",
+        "start": 29.48,
+        "end": 29.74
+      },
+      {
+        "word": "His",
+        "start": 30.28,
+        "end": 30.38
+      }
+    ]
+  },
+  {
+    "text": "predatory skull structure",
+    "startFrame": 911,
+    "endFrame": 950,
+    "words": [
+      {
+        "word": "predatory",
+        "start": 30.38,
+        "end": 30.64
+      },
+      {
+        "word": "skull",
+        "start": 30.64,
+        "end": 31.12
+      },
+      {
+        "word": "structure",
+        "start": 31.12,
+        "end": 31.66
+      }
+    ]
+  },
+  {
+    "text": "begins to awaken,",
+    "startFrame": 950,
+    "endFrame": 977,
+    "words": [
+      {
+        "word": "begins",
+        "start": 31.66,
+        "end": 31.98
+      },
+      {
+        "word": "to",
+        "start": 31.98,
+        "end": 32.26
+      },
+      {
+        "word": "awaken,",
+        "start": 32.26,
+        "end": 32.56
+      }
+    ]
+  },
+  {
+    "text": "jumping him straight",
+    "startFrame": 992,
+    "endFrame": 1016,
+    "words": [
+      {
+        "word": "jumping",
+        "start": 33.08,
+        "end": 33.34
+      },
+      {
+        "word": "him",
+        "start": 33.34,
+        "end": 33.62
+      },
+      {
+        "word": "straight",
+        "start": 33.62,
+        "end": 33.88
+      }
+    ]
+  },
+  {
+    "text": "to a four",
+    "startFrame": 1016,
+    "endFrame": 1033,
+    "words": [
+      {
+        "word": "to",
+        "start": 33.88,
+        "end": 34.14
+      },
+      {
+        "word": "a",
+        "start": 34.14,
+        "end": 34.2
+      },
+      {
+        "word": "four",
+        "start": 34.2,
+        "end": 34.42
+      }
+    ]
+  },
+  {
+    "text": "in C tier.",
+    "startFrame": 1033,
+    "endFrame": 1051,
+    "words": [
+      {
+        "word": "in",
+        "start": 34.42,
+        "end": 34.62
+      },
+      {
+        "word": "C",
+        "start": 34.62,
+        "end": 34.8
+      },
+      {
+        "word": "tier.",
+        "start": 34.8,
+        "end": 35.02
+      }
+    ]
+  },
+  {
+    "text": "Step two, the",
+    "startFrame": 1068,
+    "endFrame": 1087,
+    "words": [
+      {
+        "word": "Step",
+        "start": 35.6,
+        "end": 35.74
+      },
+      {
+        "word": "two,",
+        "start": 35.74,
+        "end": 36.0
+      },
+      {
+        "word": "the",
+        "start": 36.16,
+        "end": 36.24
+      }
+    ]
+  },
+  {
+    "text": "predator mandible, proper",
+    "startFrame": 1087,
+    "endFrame": 1127,
+    "words": [
+      {
+        "word": "predator",
+        "start": 36.24,
+        "end": 36.44
+      },
+      {
+        "word": "mandible,",
+        "start": 36.44,
+        "end": 37.0
+      },
+      {
+        "word": "proper",
+        "start": 37.34,
+        "end": 37.56
+      }
+    ]
+  },
+  {
+    "text": "tongue posture and",
+    "startFrame": 1127,
+    "endFrame": 1158,
+    "words": [
+      {
+        "word": "tongue",
+        "start": 37.56,
+        "end": 37.9
+      },
+      {
+        "word": "posture",
+        "start": 37.9,
+        "end": 38.32
+      },
+      {
+        "word": "and",
+        "start": 38.32,
+        "end": 38.6
+      }
+    ]
+  },
+  {
+    "text": "feline jaw sculpting,",
+    "startFrame": 1158,
+    "endFrame": 1197,
+    "words": [
+      {
+        "word": "feline",
+        "start": 38.6,
+        "end": 38.94
+      },
+      {
+        "word": "jaw",
+        "start": 38.94,
+        "end": 39.24
+      },
+      {
+        "word": "sculpting,",
+        "start": 39.24,
+        "end": 39.9
+      }
+    ]
+  },
+  {
+    "text": "carve out a",
+    "startFrame": 1203,
+    "endFrame": 1220,
+    "words": [
+      {
+        "word": "carve",
+        "start": 40.1,
+        "end": 40.36
+      },
+      {
+        "word": "out",
+        "start": 40.36,
+        "end": 40.62
+      },
+      {
+        "word": "a",
+        "start": 40.62,
+        "end": 40.68
+      }
+    ]
+  },
+  {
+    "text": "razor sharp squared",
+    "startFrame": 1220,
+    "endFrame": 1248,
+    "words": [
+      {
+        "word": "razor",
+        "start": 40.68,
+        "end": 40.84
+      },
+      {
+        "word": "sharp",
+        "start": 40.84,
+        "end": 41.22
+      },
+      {
+        "word": "squared",
+        "start": 41.22,
+        "end": 41.6
+      }
+    ]
+  },
+  {
+    "text": "jaw and prominent",
+    "startFrame": 1248,
+    "endFrame": 1277,
+    "words": [
+      {
+        "word": "jaw",
+        "start": 41.6,
+        "end": 41.9
+      },
+      {
+        "word": "and",
+        "start": 41.9,
+        "end": 42.28
+      },
+      {
+        "word": "prominent",
+        "start": 42.28,
+        "end": 42.58
+      }
+    ]
+  },
+  {
+    "text": "chin projection. Zero",
+    "startFrame": 1277,
+    "endFrame": 1326,
+    "words": [
+      {
+        "word": "chin",
+        "start": 42.58,
+        "end": 42.9
+      },
+      {
+        "word": "projection.",
+        "start": 42.9,
+        "end": 43.32
+      },
+      {
+        "word": "Zero",
+        "start": 43.9,
+        "end": 44.2
+      }
+    ]
+  },
+  {
+    "text": "softness left under",
+    "startFrame": 1326,
+    "endFrame": 1355,
+    "words": [
+      {
+        "word": "softness",
+        "start": 44.2,
+        "end": 44.76
+      },
+      {
+        "word": "left",
+        "start": 44.76,
+        "end": 44.96
+      },
+      {
+        "word": "under",
+        "start": 44.96,
+        "end": 45.18
+      }
+    ]
+  },
+  {
+    "text": "the chin. Now",
+    "startFrame": 1355,
+    "endFrame": 1385,
+    "words": [
+      {
+        "word": "the",
+        "start": 45.18,
+        "end": 45.32
+      },
+      {
+        "word": "chin.",
+        "start": 45.32,
+        "end": 45.52
+      },
+      {
+        "word": "Now",
+        "start": 46.0,
+        "end": 46.18
+      }
+    ]
+  },
+  {
+    "text": "he is locked",
+    "startFrame": 1385,
+    "endFrame": 1400,
+    "words": [
+      {
+        "word": "he",
+        "start": 46.18,
+        "end": 46.34
+      },
+      {
+        "word": "is",
+        "start": 46.34,
+        "end": 46.44
+      },
+      {
+        "word": "locked",
+        "start": 46.44,
+        "end": 46.66
+      }
+    ]
+  },
+  {
+    "text": "in at a",
+    "startFrame": 1400,
+    "endFrame": 1412,
+    "words": [
+      {
+        "word": "in",
+        "start": 46.66,
+        "end": 46.88
+      },
+      {
+        "word": "at",
+        "start": 46.88,
+        "end": 46.98
+      },
+      {
+        "word": "a",
+        "start": 46.98,
+        "end": 47.06
+      }
+    ]
+  },
+  {
+    "text": "six in B",
+    "startFrame": 1412,
+    "endFrame": 1430,
+    "words": [
+      {
+        "word": "six",
+        "start": 47.06,
+        "end": 47.26
+      },
+      {
+        "word": "in",
+        "start": 47.26,
+        "end": 47.5
+      },
+      {
+        "word": "B",
+        "start": 47.5,
+        "end": 47.68
+      }
+    ]
+  },
+  {
+    "text": "tier. Step three,",
+    "startFrame": 1430,
+    "endFrame": 1466,
+    "words": [
+      {
+        "word": "tier.",
+        "start": 47.68,
+        "end": 47.88
+      },
+      {
+        "word": "Step",
+        "start": 48.48,
+        "end": 48.58
+      },
+      {
+        "word": "three,",
+        "start": 48.58,
+        "end": 48.88
+      }
+    ]
+  },
+  {
+    "text": "the apex hunter",
+    "startFrame": 1467,
+    "endFrame": 1489,
+    "words": [
+      {
+        "word": "the",
+        "start": 48.9,
+        "end": 49.08
+      },
+      {
+        "word": "apex",
+        "start": 49.08,
+        "end": 49.3
+      },
+      {
+        "word": "hunter",
+        "start": 49.3,
+        "end": 49.64
+      }
+    ]
+  },
+  {
+    "text": "eyes. We compact",
+    "startFrame": 1489,
+    "endFrame": 1523,
+    "words": [
+      {
+        "word": "eyes.",
+        "start": 49.64,
+        "end": 50.0
+      },
+      {
+        "word": "We",
+        "start": 50.44,
+        "end": 50.58
+      },
+      {
+        "word": "compact",
+        "start": 50.58,
+        "end": 50.76
+      }
+    ]
+  },
+  {
+    "text": "the brow ridge,",
+    "startFrame": 1523,
+    "endFrame": 1549,
+    "words": [
+      {
+        "word": "the",
+        "start": 50.76,
+        "end": 51.1
+      },
+      {
+        "word": "brow",
+        "start": 51.1,
+        "end": 51.26
+      },
+      {
+        "word": "ridge,",
+        "start": 51.26,
+        "end": 51.64
+      }
+    ]
+  },
+  {
+    "text": "eliminate wide prey,",
+    "startFrame": 1562,
+    "endFrame": 1593,
+    "words": [
+      {
+        "word": "eliminate",
+        "start": 52.08,
+        "end": 52.3
+      },
+      {
+        "word": "wide",
+        "start": 52.3,
+        "end": 52.78
+      },
+      {
+        "word": "prey,",
+        "start": 52.78,
+        "end": 53.1
+      }
+    ]
+  },
+  {
+    "text": "clear exposure and",
+    "startFrame": 1598,
+    "endFrame": 1635,
+    "words": [
+      {
+        "word": "clear",
+        "start": 53.28,
+        "end": 53.4
+      },
+      {
+        "word": "exposure",
+        "start": 53.4,
+        "end": 53.88
+      },
+      {
+        "word": "and",
+        "start": 53.88,
+        "end": 54.5
+      }
+    ]
+  },
+  {
+    "text": "lock in an",
+    "startFrame": 1635,
+    "endFrame": 1649,
+    "words": [
+      {
+        "word": "lock",
+        "start": 54.5,
+        "end": 54.76
+      },
+      {
+        "word": "in",
+        "start": 54.76,
+        "end": 54.92
+      },
+      {
+        "word": "an",
+        "start": 54.92,
+        "end": 54.98
+      }
+    ]
+  },
+  {
+    "text": "aggressive positive canthal",
+    "startFrame": 1649,
+    "endFrame": 1692,
+    "words": [
+      {
+        "word": "aggressive",
+        "start": 54.98,
+        "end": 55.22
+      },
+      {
+        "word": "positive",
+        "start": 55.22,
+        "end": 55.88
+      },
+      {
+        "word": "canthal",
+        "start": 55.88,
+        "end": 56.4
+      }
+    ]
+  },
+  {
+    "text": "tilt. Those panic",
+    "startFrame": 1692,
+    "endFrame": 1726,
+    "words": [
+      {
+        "word": "tilt.",
+        "start": 56.4,
+        "end": 56.56
+      },
+      {
+        "word": "Those",
+        "start": 57.14,
+        "end": 57.26
+      },
+      {
+        "word": "panic",
+        "start": 57.26,
+        "end": 57.52
+      }
+    ]
+  },
+  {
+    "text": "prey eyes are",
+    "startFrame": 1726,
+    "endFrame": 1752,
+    "words": [
+      {
+        "word": "prey",
+        "start": 57.52,
+        "end": 57.8
+      },
+      {
+        "word": "eyes",
+        "start": 57.8,
+        "end": 58.2
+      },
+      {
+        "word": "are",
+        "start": 58.2,
+        "end": 58.4
+      }
+    ]
+  },
+  {
+    "text": "now icy emerald",
+    "startFrame": 1752,
+    "endFrame": 1784,
+    "words": [
+      {
+        "word": "now",
+        "start": 58.4,
+        "end": 58.58
+      },
+      {
+        "word": "icy",
+        "start": 58.58,
+        "end": 58.88
+      },
+      {
+        "word": "emerald",
+        "start": 58.88,
+        "end": 59.46
+      }
+    ]
+  },
+  {
+    "text": "hooded hunter eyes",
+    "startFrame": 1784,
+    "endFrame": 1810,
+    "words": [
+      {
+        "word": "hooded",
+        "start": 59.46,
+        "end": 59.74
+      },
+      {
+        "word": "hunter",
+        "start": 59.74,
+        "end": 59.9
+      },
+      {
+        "word": "eyes",
+        "start": 59.9,
+        "end": 60.34
+      }
+    ]
+  },
+  {
+    "text": "locked dead forward.",
+    "startFrame": 1810,
+    "endFrame": 1843,
+    "words": [
+      {
+        "word": "locked",
+        "start": 60.34,
+        "end": 60.76
+      },
+      {
+        "word": "dead",
+        "start": 60.76,
+        "end": 61.08
+      },
+      {
+        "word": "forward.",
+        "start": 61.08,
+        "end": 61.42
+      }
+    ]
+  },
+  {
+    "text": "That is an",
+    "startFrame": 1859,
+    "endFrame": 1868,
+    "words": [
+      {
+        "word": "That",
+        "start": 61.98,
+        "end": 62.08
+      },
+      {
+        "word": "is",
+        "start": 62.08,
+        "end": 62.16
+      },
+      {
+        "word": "an",
+        "start": 62.16,
+        "end": 62.28
+      }
+    ]
+  },
+  {
+    "text": "instant jump to",
+    "startFrame": 1868,
+    "endFrame": 1893,
+    "words": [
+      {
+        "word": "instant",
+        "start": 62.28,
+        "end": 62.58
+      },
+      {
+        "word": "jump",
+        "start": 62.58,
+        "end": 62.86
+      },
+      {
+        "word": "to",
+        "start": 62.86,
+        "end": 63.1
+      }
+    ]
+  },
+  {
+    "text": "an eight in",
+    "startFrame": 1893,
+    "endFrame": 1906,
+    "words": [
+      {
+        "word": "an",
+        "start": 63.1,
+        "end": 63.16
+      },
+      {
+        "word": "eight",
+        "start": 63.16,
+        "end": 63.34
+      },
+      {
+        "word": "in",
+        "start": 63.34,
+        "end": 63.54
+      }
+    ]
+  },
+  {
+    "text": "a tier. Finally,",
+    "startFrame": 1906,
+    "endFrame": 1940,
+    "words": [
+      {
+        "word": "a",
+        "start": 63.54,
+        "end": 63.62
+      },
+      {
+        "word": "tier.",
+        "start": 63.62,
+        "end": 63.8
+      },
+      {
+        "word": "Finally,",
+        "start": 64.36,
+        "end": 64.66
+      }
+    ]
+  },
+  {
+    "text": "the aesthetic synergy,",
+    "startFrame": 1942,
+    "endFrame": 1970,
+    "words": [
+      {
+        "word": "the",
+        "start": 64.74,
+        "end": 64.96
+      },
+      {
+        "word": "aesthetic",
+        "start": 64.96,
+        "end": 65.18
+      },
+      {
+        "word": "synergy,",
+        "start": 65.18,
+        "end": 65.66
+      }
+    ]
+  },
+  {
+    "text": "aerodynamic ear symmetry,",
+    "startFrame": 1986,
+    "endFrame": 2020,
+    "words": [
+      {
+        "word": "aerodynamic",
+        "start": 66.2,
+        "end": 66.68
+      },
+      {
+        "word": "ear",
+        "start": 66.68,
+        "end": 67.06
+      },
+      {
+        "word": "symmetry,",
+        "start": 67.06,
+        "end": 67.34
+      }
+    ]
+  },
+  {
+    "text": "deep sculpted cheekbone",
+    "startFrame": 2036,
+    "endFrame": 2066,
+    "words": [
+      {
+        "word": "deep",
+        "start": 67.86,
+        "end": 67.98
+      },
+      {
+        "word": "sculpted",
+        "start": 67.98,
+        "end": 68.5
+      },
+      {
+        "word": "cheekbone",
+        "start": 68.5,
+        "end": 68.88
+      }
+    ]
+  },
+  {
+    "text": "hollows and textbook",
+    "startFrame": 2066,
+    "endFrame": 2104,
+    "words": [
+      {
+        "word": "hollows",
+        "start": 68.88,
+        "end": 69.44
+      },
+      {
+        "word": "and",
+        "start": 69.44,
+        "end": 69.82
+      },
+      {
+        "word": "textbook",
+        "start": 69.82,
+        "end": 70.12
+      }
+    ]
+  },
+  {
+    "text": "feline golden ratio",
+    "startFrame": 2104,
+    "endFrame": 2139,
+    "words": [
+      {
+        "word": "feline",
+        "start": 70.12,
+        "end": 70.66
+      },
+      {
+        "word": "golden",
+        "start": 70.66,
+        "end": 70.94
+      },
+      {
+        "word": "ratio",
+        "start": 70.94,
+        "end": 71.3
+      }
+    ]
+  },
+  {
+    "text": "symmetry. Jerry never",
+    "startFrame": 2139,
+    "endFrame": 2186,
+    "words": [
+      {
+        "word": "symmetry.",
+        "start": 71.3,
+        "end": 71.88
+      },
+      {
+        "word": "Jerry",
+        "start": 72.48,
+        "end": 72.62
+      },
+      {
+        "word": "never",
+        "start": 72.62,
+        "end": 72.88
+      }
+    ]
+  },
+  {
+    "text": "stood a chance.",
+    "startFrame": 2186,
+    "endFrame": 2207,
+    "words": [
+      {
+        "word": "stood",
+        "start": 72.88,
+        "end": 73.16
+      },
+      {
+        "word": "a",
+        "start": 73.16,
+        "end": 73.3
+      },
+      {
+        "word": "chance.",
+        "start": 73.3,
+        "end": 73.56
+      }
+    ]
+  },
+  {
+    "text": "Tom just achieved",
+    "startFrame": 2221,
+    "endFrame": 2242,
+    "words": [
+      {
+        "word": "Tom",
+        "start": 74.04,
+        "end": 74.16
+      },
+      {
+        "word": "just",
+        "start": 74.16,
+        "end": 74.44
+      },
+      {
+        "word": "achieved",
+        "start": 74.44,
+        "end": 74.74
+      }
+    ]
+  },
+  {
+    "text": "certified gigachad feline",
+    "startFrame": 2242,
+    "endFrame": 2295,
+    "words": [
+      {
+        "word": "certified",
+        "start": 74.74,
+        "end": 75.26
+      },
+      {
+        "word": "gigachad",
+        "start": 75.26,
+        "end": 76.06
+      },
+      {
+        "word": "feline",
+        "start": 76.06,
+        "end": 76.5
+      }
+    ]
+  },
+  {
+    "text": "mogger status. That",
+    "startFrame": 2295,
+    "endFrame": 2335,
+    "words": [
+      {
+        "word": "mogger",
+        "start": 76.5,
+        "end": 76.88
+      },
+      {
+        "word": "status.",
+        "start": 76.88,
+        "end": 77.06
+      },
+      {
+        "word": "That",
+        "start": 77.76,
+        "end": 77.82
+      }
+    ]
+  },
+  {
+    "text": "is a 10",
+    "startFrame": 2335,
+    "endFrame": 2348,
+    "words": [
+      {
+        "word": "is",
+        "start": 77.82,
+        "end": 77.94
+      },
+      {
+        "word": "a",
+        "start": 77.94,
+        "end": 78.04
+      },
+      {
+        "word": "10",
+        "start": 78.04,
+        "end": 78.28
+      }
+    ]
+  },
+  {
+    "text": "in S tier",
+    "startFrame": 2348,
+    "endFrame": 2365,
+    "words": [
+      {
+        "word": "in",
+        "start": 78.28,
+        "end": 78.46
+      },
+      {
+        "word": "S",
+        "start": 78.46,
+        "end": 78.6
+      },
+      {
+        "word": "tier",
+        "start": 78.6,
+        "end": 78.82
+      }
+    ]
+  },
+  {
+    "text": "from a two",
+    "startFrame": 2365,
+    "endFrame": 2390,
+    "words": [
+      {
+        "word": "from",
+        "start": 78.82,
+        "end": 79.4
+      },
+      {
+        "word": "a",
+        "start": 79.4,
+        "end": 79.48
+      },
+      {
+        "word": "two",
+        "start": 79.48,
+        "end": 79.66
+      }
+    ]
+  },
+  {
+    "text": "D tier to",
+    "startFrame": 2390,
+    "endFrame": 2407,
+    "words": [
+      {
+        "word": "D",
+        "start": 79.66,
+        "end": 79.82
+      },
+      {
+        "word": "tier",
+        "start": 79.82,
+        "end": 80.04
+      },
+      {
+        "word": "to",
+        "start": 80.04,
+        "end": 80.22
+      }
+    ]
+  },
+  {
+    "text": "a 10 S",
+    "startFrame": 2407,
+    "endFrame": 2422,
+    "words": [
+      {
+        "word": "a",
+        "start": 80.22,
+        "end": 80.32
+      },
+      {
+        "word": "10",
+        "start": 80.32,
+        "end": 80.54
+      },
+      {
+        "word": "S",
+        "start": 80.54,
+        "end": 80.72
+      }
+    ]
+  },
+  {
+    "text": "tier proof that",
+    "startFrame": 2422,
+    "endFrame": 2453,
+    "words": [
+      {
+        "word": "tier",
+        "start": 80.72,
+        "end": 81.06
+      },
+      {
+        "word": "proof",
+        "start": 81.06,
+        "end": 81.5
+      },
+      {
+        "word": "that",
+        "start": 81.5,
+        "end": 81.78
+      }
+    ]
+  },
+  {
+    "text": "you are never",
+    "startFrame": 2453,
+    "endFrame": 2466,
+    "words": [
+      {
+        "word": "you",
+        "start": 81.78,
+        "end": 81.92
+      },
+      {
+        "word": "are",
+        "start": 81.92,
+        "end": 82.02
+      },
+      {
+        "word": "never",
+        "start": 82.02,
+        "end": 82.2
+      }
+    ]
+  },
+  {
+    "text": "cooked. You just",
+    "startFrame": 2466,
+    "endFrame": 2487,
+    "words": [
+      {
+        "word": "cooked.",
+        "start": 82.2,
+        "end": 82.46
+      },
+      {
+        "word": "You",
+        "start": 82.7,
+        "end": 82.7
+      },
+      {
+        "word": "just",
+        "start": 82.7,
+        "end": 82.9
+      }
+    ]
+  },
+  {
+    "text": "need to look",
+    "startFrame": 2487,
+    "endFrame": 2501,
+    "words": [
+      {
+        "word": "need",
+        "start": 82.9,
+        "end": 83.06
+      },
+      {
+        "word": "to",
+        "start": 83.06,
+        "end": 83.22
+      },
+      {
+        "word": "look",
+        "start": 83.22,
+        "end": 83.38
+      }
+    ]
+  },
+  {
+    "text": "smacks. Comment potential",
+    "startFrame": 2501,
+    "endFrame": 2542,
+    "words": [
+      {
+        "word": "smacks.",
+        "start": 83.38,
+        "end": 83.74
+      },
+      {
+        "word": "Comment",
+        "start": 84.38,
+        "end": 84.38
+      },
+      {
+        "word": "potential",
+        "start": 84.38,
+        "end": 84.72
+      }
+    ]
+  },
+  {
+    "text": "AI below to",
+    "startFrame": 2542,
+    "endFrame": 2579,
+    "words": [
+      {
+        "word": "AI",
+        "start": 84.72,
+        "end": 85.26
+      },
+      {
+        "word": "below",
+        "start": 85.26,
+        "end": 85.74
+      },
+      {
+        "word": "to",
+        "start": 85.74,
+        "end": 85.98
+      }
+    ]
+  },
+  {
+    "text": "scan your facial",
+    "startFrame": 2579,
+    "endFrame": 2596,
+    "words": [
+      {
+        "word": "scan",
+        "start": 85.98,
+        "end": 86.18
+      },
+      {
+        "word": "your",
+        "start": 86.18,
+        "end": 86.38
+      },
+      {
+        "word": "facial",
+        "start": 86.38,
+        "end": 86.54
+      }
+    ]
+  },
+  {
+    "text": "rating and see",
+    "startFrame": 2596,
+    "endFrame": 2631,
+    "words": [
+      {
+        "word": "rating",
+        "start": 86.54,
+        "end": 86.92
+      },
+      {
+        "word": "and",
+        "start": 86.92,
+        "end": 87.54
+      },
+      {
+        "word": "see",
+        "start": 87.54,
+        "end": 87.7
+      }
+    ]
+  },
+  {
+    "text": "your true genetic",
+    "startFrame": 2631,
+    "endFrame": 2650,
+    "words": [
+      {
+        "word": "your",
+        "start": 87.7,
+        "end": 87.86
+      },
+      {
+        "word": "true",
+        "start": 87.86,
+        "end": 88.1
+      },
+      {
+        "word": "genetic",
+        "start": 88.1,
+        "end": 88.34
+      }
+    ]
+  },
+  {
+    "text": "ceiling.",
+    "startFrame": 2650,
+    "endFrame": 2665,
+    "words": [
+      {
+        "word": "ceiling.",
+        "start": 88.34,
+        "end": 88.84
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {bundle} from '@remotion/bundler';
+import {renderStill,selectComposition} from '@remotion/renderer';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const stage=path.join(here,'public-render-final-180-184');
+const entryPoint=path.join(here,'src/index.ts');
+const chrome='C:/Program Files/Google/Chrome/Application/chrome.exe';
+console.log('Rebundling the corrected Post 180 slide...');
+const serveUrl=await bundle({entryPoint,publicDir:stage,onProgress:p=>{if(p%20===0||p===100)console.log(`Bundle ${p}%`)}});
+const composition=await selectComposition({serveUrl,id:'PotentialAIPostureMuscles180',browserExecutable:chrome});
+const output='C:/Users/myoun/Desktop/codex-videogen/apps/Output/Potential AI Post 180/slide-05.png';
+await renderStill({composition,serveUrl,output,frame:4,browserExecutable:chrome});
+console.log('Updated Post 180 slide 5.');

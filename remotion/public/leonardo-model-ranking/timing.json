@@ -1,0 +1,2013 @@
+{
+  "duration": 97.392,
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.3,
+      "startFrame": 0,
+      "endFrame": 9,
+      "probability": 0.741
+    },
+    {
+      "word": "Leonardo",
+      "start": 0.3,
+      "end": 0.5,
+      "startFrame": 9,
+      "endFrame": 15,
+      "probability": 0.995
+    },
+    {
+      "word": "actually",
+      "start": 0.5,
+      "end": 1.24,
+      "startFrame": 15,
+      "endFrame": 37,
+      "probability": 0.995
+    },
+    {
+      "word": "pull",
+      "start": 1.24,
+      "end": 1.5,
+      "startFrame": 37,
+      "endFrame": 45,
+      "probability": 0.998
+    },
+    {
+      "word": "off",
+      "start": 1.5,
+      "end": 1.74,
+      "startFrame": 45,
+      "endFrame": 52,
+      "probability": 0.964
+    },
+    {
+      "word": "Peak",
+      "start": 1.74,
+      "end": 1.94,
+      "startFrame": 52,
+      "endFrame": 58,
+      "probability": 0.336
+    },
+    {
+      "word": "90's",
+      "start": 1.94,
+      "end": 2.5,
+      "startFrame": 58,
+      "endFrame": 75,
+      "probability": 0.786
+    },
+    {
+      "word": "supermodel",
+      "start": 2.5,
+      "end": 2.9,
+      "startFrame": 75,
+      "endFrame": 87,
+      "probability": 0.797
+    },
+    {
+      "word": "status?",
+      "start": 2.9,
+      "end": 3.34,
+      "startFrame": 87,
+      "endFrame": 100,
+      "probability": 0.995
+    },
+    {
+      "word": "Right",
+      "start": 4.42,
+      "end": 4.6,
+      "startFrame": 133,
+      "endFrame": 138,
+      "probability": 0.989
+    },
+    {
+      "word": "now,",
+      "start": 4.6,
+      "end": 4.92,
+      "startFrame": 138,
+      "endFrame": 148,
+      "probability": 0.998
+    },
+    {
+      "word": "he's",
+      "start": 5.28,
+      "end": 5.44,
+      "startFrame": 158,
+      "endFrame": 163,
+      "probability": 0.991
+    },
+    {
+      "word": "sitting",
+      "start": 5.44,
+      "end": 5.62,
+      "startFrame": 163,
+      "endFrame": 169,
+      "probability": 0.998
+    },
+    {
+      "word": "at",
+      "start": 5.62,
+      "end": 5.82,
+      "startFrame": 169,
+      "endFrame": 175,
+      "probability": 0.995
+    },
+    {
+      "word": "a",
+      "start": 5.82,
+      "end": 5.88,
+      "startFrame": 175,
+      "endFrame": 176,
+      "probability": 0.99
+    },
+    {
+      "word": "2.0",
+      "start": 5.88,
+      "end": 6.66,
+      "startFrame": 176,
+      "endFrame": 200,
+      "probability": 0.988
+    },
+    {
+      "word": "in",
+      "start": 6.66,
+      "end": 6.88,
+      "startFrame": 200,
+      "endFrame": 206,
+      "probability": 0.931
+    },
+    {
+      "word": "D",
+      "start": 6.88,
+      "end": 7.02,
+      "startFrame": 206,
+      "endFrame": 211,
+      "probability": 0.606
+    },
+    {
+      "word": "tier.",
+      "start": 7.02,
+      "end": 7.22,
+      "startFrame": 211,
+      "endFrame": 217,
+      "probability": 0.344
+    },
+    {
+      "word": "Recessed",
+      "start": 8.24,
+      "end": 8.66,
+      "startFrame": 247,
+      "endFrame": 260,
+      "probability": 0.743
+    },
+    {
+      "word": "jawline,",
+      "start": 8.66,
+      "end": 9.2,
+      "startFrame": 260,
+      "endFrame": 276,
+      "probability": 0.919
+    },
+    {
+      "word": "heavy",
+      "start": 9.54,
+      "end": 9.7,
+      "startFrame": 286,
+      "endFrame": 291,
+      "probability": 0.955
+    },
+    {
+      "word": "facial",
+      "start": 9.7,
+      "end": 9.98,
+      "startFrame": 291,
+      "endFrame": 299,
+      "probability": 0.995
+    },
+    {
+      "word": "bloat,",
+      "start": 9.98,
+      "end": 10.38,
+      "startFrame": 299,
+      "endFrame": 311,
+      "probability": 0.926
+    },
+    {
+      "word": "and",
+      "start": 10.64,
+      "end": 10.74,
+      "startFrame": 319,
+      "endFrame": 322,
+      "probability": 0.995
+    },
+    {
+      "word": "tired,",
+      "start": 10.74,
+      "end": 11.02,
+      "startFrame": 322,
+      "endFrame": 331,
+      "probability": 0.987
+    },
+    {
+      "word": "downward",
+      "start": 11.48,
+      "end": 11.7,
+      "startFrame": 344,
+      "endFrame": 351,
+      "probability": 0.992
+    },
+    {
+      "word": "sloping",
+      "start": 11.7,
+      "end": 12.18,
+      "startFrame": 351,
+      "endFrame": 365,
+      "probability": 0.785
+    },
+    {
+      "word": "prey",
+      "start": 12.18,
+      "end": 12.34,
+      "startFrame": 365,
+      "endFrame": 370,
+      "probability": 0.92
+    },
+    {
+      "word": "eyes.",
+      "start": 12.34,
+      "end": 12.7,
+      "startFrame": 370,
+      "endFrame": 381,
+      "probability": 0.991
+    },
+    {
+      "word": "He's",
+      "start": 13.64,
+      "end": 14.06,
+      "startFrame": 409,
+      "endFrame": 422,
+      "probability": 0.996
+    },
+    {
+      "word": "completely",
+      "start": 14.06,
+      "end": 14.36,
+      "startFrame": 422,
+      "endFrame": 431,
+      "probability": 0.998
+    },
+    {
+      "word": "cooked,",
+      "start": 14.36,
+      "end": 14.8,
+      "startFrame": 431,
+      "endFrame": 444,
+      "probability": 0.989
+    },
+    {
+      "word": "or",
+      "start": 15.12,
+      "end": 15.28,
+      "startFrame": 454,
+      "endFrame": 458,
+      "probability": 0.999
+    },
+    {
+      "word": "is",
+      "start": 15.28,
+      "end": 15.42,
+      "startFrame": 458,
+      "endFrame": 463,
+      "probability": 0.993
+    },
+    {
+      "word": "he",
+      "start": 15.42,
+      "end": 15.54,
+      "startFrame": 463,
+      "endFrame": 466,
+      "probability": 1.0
+    },
+    {
+      "word": "just",
+      "start": 15.54,
+      "end": 15.76,
+      "startFrame": 466,
+      "endFrame": 473,
+      "probability": 0.999
+    },
+    {
+      "word": "untuned?",
+      "start": 15.76,
+      "end": 16.22,
+      "startFrame": 473,
+      "endFrame": 487,
+      "probability": 0.967
+    },
+    {
+      "word": "Let's",
+      "start": 17.26,
+      "end": 17.52,
+      "startFrame": 518,
+      "endFrame": 526,
+      "probability": 0.995
+    },
+    {
+      "word": "fix",
+      "start": 17.52,
+      "end": 17.7,
+      "startFrame": 526,
+      "endFrame": 531,
+      "probability": 0.997
+    },
+    {
+      "word": "one",
+      "start": 17.7,
+      "end": 18.0,
+      "startFrame": 531,
+      "endFrame": 540,
+      "probability": 0.984
+    },
+    {
+      "word": "flaw",
+      "start": 18.0,
+      "end": 18.26,
+      "startFrame": 540,
+      "endFrame": 548,
+      "probability": 0.998
+    },
+    {
+      "word": "at",
+      "start": 18.26,
+      "end": 18.58,
+      "startFrame": 548,
+      "endFrame": 557,
+      "probability": 0.998
+    },
+    {
+      "word": "a",
+      "start": 18.58,
+      "end": 18.6,
+      "startFrame": 557,
+      "endFrame": 558,
+      "probability": 0.998
+    },
+    {
+      "word": "time",
+      "start": 18.6,
+      "end": 18.94,
+      "startFrame": 558,
+      "endFrame": 568,
+      "probability": 1.0
+    },
+    {
+      "word": "and",
+      "start": 18.94,
+      "end": 19.08,
+      "startFrame": 568,
+      "endFrame": 572,
+      "probability": 0.997
+    },
+    {
+      "word": "see",
+      "start": 19.08,
+      "end": 19.26,
+      "startFrame": 572,
+      "endFrame": 578,
+      "probability": 0.999
+    },
+    {
+      "word": "how",
+      "start": 19.26,
+      "end": 19.48,
+      "startFrame": 578,
+      "endFrame": 584,
+      "probability": 1.0
+    },
+    {
+      "word": "far",
+      "start": 19.48,
+      "end": 19.68,
+      "startFrame": 584,
+      "endFrame": 590,
+      "probability": 0.999
+    },
+    {
+      "word": "he",
+      "start": 19.68,
+      "end": 19.92,
+      "startFrame": 590,
+      "endFrame": 598,
+      "probability": 0.999
+    },
+    {
+      "word": "ascends.",
+      "start": 19.92,
+      "end": 20.28,
+      "startFrame": 598,
+      "endFrame": 608,
+      "probability": 0.976
+    },
+    {
+      "word": "Step",
+      "start": 21.64,
+      "end": 21.64,
+      "startFrame": 649,
+      "endFrame": 649,
+      "probability": 0.934
+    },
+    {
+      "word": "1,",
+      "start": 21.64,
+      "end": 21.9,
+      "startFrame": 649,
+      "endFrame": 657,
+      "probability": 0.723
+    },
+    {
+      "word": "ditch",
+      "start": 22.22,
+      "end": 22.38,
+      "startFrame": 667,
+      "endFrame": 671,
+      "probability": 0.879
+    },
+    {
+      "word": "the",
+      "start": 22.38,
+      "end": 22.56,
+      "startFrame": 671,
+      "endFrame": 677,
+      "probability": 0.999
+    },
+    {
+      "word": "patchy",
+      "start": 22.56,
+      "end": 22.96,
+      "startFrame": 677,
+      "endFrame": 689,
+      "probability": 0.992
+    },
+    {
+      "word": "beard",
+      "start": 22.96,
+      "end": 23.12,
+      "startFrame": 689,
+      "endFrame": 694,
+      "probability": 0.997
+    },
+    {
+      "word": "and",
+      "start": 23.12,
+      "end": 23.42,
+      "startFrame": 694,
+      "endFrame": 703,
+      "probability": 0.992
+    },
+    {
+      "word": "strip",
+      "start": 23.42,
+      "end": 23.62,
+      "startFrame": 703,
+      "endFrame": 709,
+      "probability": 0.994
+    },
+    {
+      "word": "out",
+      "start": 23.62,
+      "end": 23.84,
+      "startFrame": 709,
+      "endFrame": 715,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 23.84,
+      "end": 23.96,
+      "startFrame": 715,
+      "endFrame": 719,
+      "probability": 0.999
+    },
+    {
+      "word": "facial",
+      "start": 23.96,
+      "end": 24.18,
+      "startFrame": 719,
+      "endFrame": 725,
+      "probability": 0.997
+    },
+    {
+      "word": "water",
+      "start": 24.18,
+      "end": 24.56,
+      "startFrame": 725,
+      "endFrame": 737,
+      "probability": 0.984
+    },
+    {
+      "word": "retention.",
+      "start": 24.56,
+      "end": 24.88,
+      "startFrame": 737,
+      "endFrame": 746,
+      "probability": 1.0
+    },
+    {
+      "word": "A",
+      "start": 24.88,
+      "end": 25.88,
+      "startFrame": 746,
+      "endFrame": 776,
+      "probability": 0.068
+    },
+    {
+      "word": "clean",
+      "start": 25.88,
+      "end": 26.38,
+      "startFrame": 776,
+      "endFrame": 791,
+      "probability": 0.94
+    },
+    {
+      "word": "barrier",
+      "start": 26.38,
+      "end": 26.72,
+      "startFrame": 791,
+      "endFrame": 802,
+      "probability": 0.97
+    },
+    {
+      "word": "reset",
+      "start": 26.72,
+      "end": 27.16,
+      "startFrame": 802,
+      "endFrame": 815,
+      "probability": 0.969
+    },
+    {
+      "word": "and",
+      "start": 27.16,
+      "end": 27.46,
+      "startFrame": 815,
+      "endFrame": 824,
+      "probability": 0.857
+    },
+    {
+      "word": "ice",
+      "start": 27.46,
+      "end": 27.62,
+      "startFrame": 824,
+      "endFrame": 829,
+      "probability": 0.539
+    },
+    {
+      "word": "debloating",
+      "start": 27.62,
+      "end": 28.2,
+      "startFrame": 829,
+      "endFrame": 846,
+      "probability": 0.619
+    },
+    {
+      "word": "brings",
+      "start": 28.2,
+      "end": 28.38,
+      "startFrame": 846,
+      "endFrame": 851,
+      "probability": 0.995
+    },
+    {
+      "word": "out",
+      "start": 28.38,
+      "end": 28.66,
+      "startFrame": 851,
+      "endFrame": 860,
+      "probability": 0.998
+    },
+    {
+      "word": "fresh",
+      "start": 28.66,
+      "end": 28.94,
+      "startFrame": 860,
+      "endFrame": 868,
+      "probability": 0.993
+    },
+    {
+      "word": "glass",
+      "start": 28.94,
+      "end": 29.2,
+      "startFrame": 868,
+      "endFrame": 876,
+      "probability": 0.974
+    },
+    {
+      "word": "skin.",
+      "start": 29.2,
+      "end": 29.58,
+      "startFrame": 876,
+      "endFrame": 887,
+      "probability": 0.997
+    },
+    {
+      "word": "His",
+      "start": 30.62,
+      "end": 30.74,
+      "startFrame": 919,
+      "endFrame": 922,
+      "probability": 0.894
+    },
+    {
+      "word": "facial",
+      "start": 30.74,
+      "end": 30.94,
+      "startFrame": 922,
+      "endFrame": 928,
+      "probability": 0.991
+    },
+    {
+      "word": "structure",
+      "start": 30.94,
+      "end": 31.36,
+      "startFrame": 928,
+      "endFrame": 941,
+      "probability": 0.999
+    },
+    {
+      "word": "is",
+      "start": 31.36,
+      "end": 31.68,
+      "startFrame": 941,
+      "endFrame": 950,
+      "probability": 0.999
+    },
+    {
+      "word": "already",
+      "start": 31.68,
+      "end": 31.96,
+      "startFrame": 950,
+      "endFrame": 959,
+      "probability": 0.998
+    },
+    {
+      "word": "coming",
+      "start": 31.96,
+      "end": 32.28,
+      "startFrame": 959,
+      "endFrame": 968,
+      "probability": 0.999
+    },
+    {
+      "word": "through,",
+      "start": 32.28,
+      "end": 32.58,
+      "startFrame": 968,
+      "endFrame": 977,
+      "probability": 0.994
+    },
+    {
+      "word": "jumping",
+      "start": 32.9,
+      "end": 33.08,
+      "startFrame": 987,
+      "endFrame": 992,
+      "probability": 0.996
+    },
+    {
+      "word": "him",
+      "start": 33.08,
+      "end": 33.36,
+      "startFrame": 992,
+      "endFrame": 1001,
+      "probability": 0.998
+    },
+    {
+      "word": "straight",
+      "start": 33.36,
+      "end": 33.58,
+      "startFrame": 1001,
+      "endFrame": 1007,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 33.58,
+      "end": 33.8,
+      "startFrame": 1007,
+      "endFrame": 1014,
+      "probability": 0.997
+    },
+    {
+      "word": "a",
+      "start": 33.8,
+      "end": 33.9,
+      "startFrame": 1014,
+      "endFrame": 1017,
+      "probability": 0.985
+    },
+    {
+      "word": "4.5",
+      "start": 33.9,
+      "end": 34.74,
+      "startFrame": 1017,
+      "endFrame": 1042,
+      "probability": 0.97
+    },
+    {
+      "word": "in",
+      "start": 34.74,
+      "end": 34.88,
+      "startFrame": 1042,
+      "endFrame": 1046,
+      "probability": 0.855
+    },
+    {
+      "word": "C",
+      "start": 34.88,
+      "end": 35.04,
+      "startFrame": 1046,
+      "endFrame": 1051,
+      "probability": 0.469
+    },
+    {
+      "word": "tier.",
+      "start": 35.04,
+      "end": 35.26,
+      "startFrame": 1051,
+      "endFrame": 1058,
+      "probability": 0.331
+    },
+    {
+      "word": "Step",
+      "start": 36.38,
+      "end": 36.54,
+      "startFrame": 1091,
+      "endFrame": 1096,
+      "probability": 0.79
+    },
+    {
+      "word": "2,",
+      "start": 36.54,
+      "end": 36.86,
+      "startFrame": 1096,
+      "endFrame": 1106,
+      "probability": 0.753
+    },
+    {
+      "word": "rebuild",
+      "start": 37.5,
+      "end": 37.5,
+      "startFrame": 1125,
+      "endFrame": 1125,
+      "probability": 0.828
+    },
+    {
+      "word": "the",
+      "start": 37.5,
+      "end": 37.76,
+      "startFrame": 1125,
+      "endFrame": 1133,
+      "probability": 0.999
+    },
+    {
+      "word": "jawline.",
+      "start": 37.76,
+      "end": 38.2,
+      "startFrame": 1133,
+      "endFrame": 1146,
+      "probability": 0.943
+    },
+    {
+      "word": "Proper",
+      "start": 38.96,
+      "end": 39.28,
+      "startFrame": 1169,
+      "endFrame": 1178,
+      "probability": 0.958
+    },
+    {
+      "word": "tongue",
+      "start": 39.28,
+      "end": 39.68,
+      "startFrame": 1178,
+      "endFrame": 1190,
+      "probability": 0.993
+    },
+    {
+      "word": "posture",
+      "start": 39.68,
+      "end": 40.08,
+      "startFrame": 1190,
+      "endFrame": 1202,
+      "probability": 0.99
+    },
+    {
+      "word": "and",
+      "start": 40.08,
+      "end": 40.32,
+      "startFrame": 1202,
+      "endFrame": 1210,
+      "probability": 0.991
+    },
+    {
+      "word": "forward",
+      "start": 40.32,
+      "end": 40.56,
+      "startFrame": 1210,
+      "endFrame": 1217,
+      "probability": 0.99
+    },
+    {
+      "word": "growth",
+      "start": 40.56,
+      "end": 40.86,
+      "startFrame": 1217,
+      "endFrame": 1226,
+      "probability": 0.997
+    },
+    {
+      "word": "tighten",
+      "start": 40.86,
+      "end": 41.16,
+      "startFrame": 1226,
+      "endFrame": 1235,
+      "probability": 0.986
+    },
+    {
+      "word": "up",
+      "start": 41.16,
+      "end": 41.38,
+      "startFrame": 1235,
+      "endFrame": 1241,
+      "probability": 0.984
+    },
+    {
+      "word": "the",
+      "start": 41.38,
+      "end": 41.52,
+      "startFrame": 1241,
+      "endFrame": 1246,
+      "probability": 0.999
+    },
+    {
+      "word": "neck",
+      "start": 41.52,
+      "end": 41.7,
+      "startFrame": 1246,
+      "endFrame": 1251,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 41.7,
+      "end": 41.88,
+      "startFrame": 1251,
+      "endFrame": 1256,
+      "probability": 0.995
+    },
+    {
+      "word": "carve",
+      "start": 41.88,
+      "end": 42.14,
+      "startFrame": 1256,
+      "endFrame": 1264,
+      "probability": 0.999
+    },
+    {
+      "word": "out",
+      "start": 42.14,
+      "end": 42.4,
+      "startFrame": 1264,
+      "endFrame": 1272,
+      "probability": 0.994
+    },
+    {
+      "word": "a",
+      "start": 42.4,
+      "end": 42.46,
+      "startFrame": 1272,
+      "endFrame": 1274,
+      "probability": 0.996
+    },
+    {
+      "word": "razor",
+      "start": 42.46,
+      "end": 42.62,
+      "startFrame": 1274,
+      "endFrame": 1279,
+      "probability": 0.974
+    },
+    {
+      "word": "sharp",
+      "start": 42.62,
+      "end": 42.96,
+      "startFrame": 1279,
+      "endFrame": 1289,
+      "probability": 0.727
+    },
+    {
+      "word": "jawline.",
+      "start": 42.96,
+      "end": 43.44,
+      "startFrame": 1289,
+      "endFrame": 1303,
+      "probability": 0.997
+    },
+    {
+      "word": "No",
+      "start": 44.02,
+      "end": 44.58,
+      "startFrame": 1321,
+      "endFrame": 1337,
+      "probability": 0.701
+    },
+    {
+      "word": "more",
+      "start": 44.58,
+      "end": 44.82,
+      "startFrame": 1337,
+      "endFrame": 1345,
+      "probability": 0.984
+    },
+    {
+      "word": "mouth",
+      "start": 44.82,
+      "end": 45.06,
+      "startFrame": 1345,
+      "endFrame": 1352,
+      "probability": 0.985
+    },
+    {
+      "word": "breather",
+      "start": 45.06,
+      "end": 45.46,
+      "startFrame": 1352,
+      "endFrame": 1364,
+      "probability": 0.943
+    },
+    {
+      "word": "silhouette.",
+      "start": 45.46,
+      "end": 45.74,
+      "startFrame": 1364,
+      "endFrame": 1372,
+      "probability": 0.948
+    },
+    {
+      "word": "Now",
+      "start": 46.84,
+      "end": 47.08,
+      "startFrame": 1405,
+      "endFrame": 1412,
+      "probability": 0.99
+    },
+    {
+      "word": "he's",
+      "start": 47.08,
+      "end": 47.36,
+      "startFrame": 1412,
+      "endFrame": 1421,
+      "probability": 0.969
+    },
+    {
+      "word": "locked",
+      "start": 47.36,
+      "end": 47.54,
+      "startFrame": 1421,
+      "endFrame": 1426,
+      "probability": 0.995
+    },
+    {
+      "word": "in",
+      "start": 47.54,
+      "end": 47.76,
+      "startFrame": 1426,
+      "endFrame": 1433,
+      "probability": 0.991
+    },
+    {
+      "word": "at",
+      "start": 47.76,
+      "end": 47.88,
+      "startFrame": 1433,
+      "endFrame": 1436,
+      "probability": 0.988
+    },
+    {
+      "word": "a",
+      "start": 47.88,
+      "end": 47.96,
+      "startFrame": 1436,
+      "endFrame": 1439,
+      "probability": 0.996
+    },
+    {
+      "word": "6.5",
+      "start": 47.96,
+      "end": 48.8,
+      "startFrame": 1439,
+      "endFrame": 1464,
+      "probability": 0.978
+    },
+    {
+      "word": "in",
+      "start": 48.8,
+      "end": 48.96,
+      "startFrame": 1464,
+      "endFrame": 1469,
+      "probability": 0.996
+    },
+    {
+      "word": "B",
+      "start": 48.96,
+      "end": 49.06,
+      "startFrame": 1469,
+      "endFrame": 1472,
+      "probability": 0.945
+    },
+    {
+      "word": "tier.",
+      "start": 49.06,
+      "end": 49.26,
+      "startFrame": 1472,
+      "endFrame": 1478,
+      "probability": 0.954
+    },
+    {
+      "word": "Step",
+      "start": 50.42,
+      "end": 50.56,
+      "startFrame": 1513,
+      "endFrame": 1517,
+      "probability": 0.959
+    },
+    {
+      "word": "3,",
+      "start": 50.56,
+      "end": 50.92,
+      "startFrame": 1517,
+      "endFrame": 1528,
+      "probability": 0.974
+    },
+    {
+      "word": "the",
+      "start": 51.28,
+      "end": 51.38,
+      "startFrame": 1538,
+      "endFrame": 1541,
+      "probability": 0.907
+    },
+    {
+      "word": "eye",
+      "start": 51.38,
+      "end": 51.56,
+      "startFrame": 1541,
+      "endFrame": 1547,
+      "probability": 0.499
+    },
+    {
+      "word": "area.",
+      "start": 51.56,
+      "end": 51.86,
+      "startFrame": 1547,
+      "endFrame": 1556,
+      "probability": 0.987
+    },
+    {
+      "word": "We",
+      "start": 52.46,
+      "end": 53.02,
+      "startFrame": 1574,
+      "endFrame": 1591,
+      "probability": 0.248
+    },
+    {
+      "word": "drop",
+      "start": 53.02,
+      "end": 53.24,
+      "startFrame": 1591,
+      "endFrame": 1597,
+      "probability": 0.775
+    },
+    {
+      "word": "the",
+      "start": 53.24,
+      "end": 53.44,
+      "startFrame": 1597,
+      "endFrame": 1603,
+      "probability": 0.996
+    },
+    {
+      "word": "brow",
+      "start": 53.44,
+      "end": 53.62,
+      "startFrame": 1603,
+      "endFrame": 1609,
+      "probability": 0.886
+    },
+    {
+      "word": "down,",
+      "start": 53.62,
+      "end": 53.94,
+      "startFrame": 1609,
+      "endFrame": 1618,
+      "probability": 0.956
+    },
+    {
+      "word": "get",
+      "start": 54.28,
+      "end": 54.42,
+      "startFrame": 1628,
+      "endFrame": 1633,
+      "probability": 0.99
+    },
+    {
+      "word": "rid",
+      "start": 54.42,
+      "end": 54.6,
+      "startFrame": 1633,
+      "endFrame": 1638,
+      "probability": 0.997
+    },
+    {
+      "word": "of",
+      "start": 54.6,
+      "end": 54.74,
+      "startFrame": 1638,
+      "endFrame": 1642,
+      "probability": 0.999
+    },
+    {
+      "word": "upper",
+      "start": 54.74,
+      "end": 54.9,
+      "startFrame": 1642,
+      "endFrame": 1647,
+      "probability": 0.991
+    },
+    {
+      "word": "eyelid",
+      "start": 54.9,
+      "end": 55.36,
+      "startFrame": 1647,
+      "endFrame": 1661,
+      "probability": 0.973
+    },
+    {
+      "word": "exposure,",
+      "start": 55.36,
+      "end": 55.6,
+      "startFrame": 1661,
+      "endFrame": 1668,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 56.1,
+      "end": 56.24,
+      "startFrame": 1683,
+      "endFrame": 1687,
+      "probability": 0.996
+    },
+    {
+      "word": "lock",
+      "start": 56.24,
+      "end": 56.44,
+      "startFrame": 1687,
+      "endFrame": 1693,
+      "probability": 0.996
+    },
+    {
+      "word": "in",
+      "start": 56.44,
+      "end": 56.66,
+      "startFrame": 1693,
+      "endFrame": 1700,
+      "probability": 0.994
+    },
+    {
+      "word": "a",
+      "start": 56.66,
+      "end": 56.7,
+      "startFrame": 1700,
+      "endFrame": 1701,
+      "probability": 0.999
+    },
+    {
+      "word": "positive",
+      "start": 56.7,
+      "end": 57.08,
+      "startFrame": 1701,
+      "endFrame": 1712,
+      "probability": 0.996
+    },
+    {
+      "word": "canful",
+      "start": 57.08,
+      "end": 57.52,
+      "startFrame": 1712,
+      "endFrame": 1726,
+      "probability": 0.663
+    },
+    {
+      "word": "tilt.",
+      "start": 57.52,
+      "end": 57.68,
+      "startFrame": 1726,
+      "endFrame": 1730,
+      "probability": 0.99
+    },
+    {
+      "word": "Those",
+      "start": 58.58,
+      "end": 58.96,
+      "startFrame": 1757,
+      "endFrame": 1769,
+      "probability": 0.987
+    },
+    {
+      "word": "tired",
+      "start": 58.96,
+      "end": 59.28,
+      "startFrame": 1769,
+      "endFrame": 1778,
+      "probability": 0.963
+    },
+    {
+      "word": "prey",
+      "start": 59.28,
+      "end": 59.56,
+      "startFrame": 1778,
+      "endFrame": 1787,
+      "probability": 0.693
+    },
+    {
+      "word": "eyes",
+      "start": 59.56,
+      "end": 59.98,
+      "startFrame": 1787,
+      "endFrame": 1799,
+      "probability": 0.994
+    },
+    {
+      "word": "are",
+      "start": 59.98,
+      "end": 60.16,
+      "startFrame": 1799,
+      "endFrame": 1805,
+      "probability": 0.998
+    },
+    {
+      "word": "now",
+      "start": 60.16,
+      "end": 60.32,
+      "startFrame": 1805,
+      "endFrame": 1810,
+      "probability": 0.997
+    },
+    {
+      "word": "hooded",
+      "start": 60.32,
+      "end": 60.66,
+      "startFrame": 1810,
+      "endFrame": 1820,
+      "probability": 0.997
+    },
+    {
+      "word": "hunter",
+      "start": 60.66,
+      "end": 60.82,
+      "startFrame": 1820,
+      "endFrame": 1825,
+      "probability": 0.71
+    },
+    {
+      "word": "eyes",
+      "start": 60.82,
+      "end": 61.22,
+      "startFrame": 1825,
+      "endFrame": 1837,
+      "probability": 0.956
+    },
+    {
+      "word": "with",
+      "start": 61.22,
+      "end": 61.42,
+      "startFrame": 1837,
+      "endFrame": 1843,
+      "probability": 0.995
+    },
+    {
+      "word": "an",
+      "start": 61.42,
+      "end": 61.5,
+      "startFrame": 1843,
+      "endFrame": 1845,
+      "probability": 0.995
+    },
+    {
+      "word": "intense,",
+      "start": 61.5,
+      "end": 61.8,
+      "startFrame": 1845,
+      "endFrame": 1854,
+      "probability": 0.994
+    },
+    {
+      "word": "piercing",
+      "start": 62.26,
+      "end": 62.52,
+      "startFrame": 1868,
+      "endFrame": 1876,
+      "probability": 0.995
+    },
+    {
+      "word": "gaze.",
+      "start": 62.52,
+      "end": 62.8,
+      "startFrame": 1876,
+      "endFrame": 1884,
+      "probability": 0.999
+    },
+    {
+      "word": "That's",
+      "start": 63.92,
+      "end": 64.18,
+      "startFrame": 1918,
+      "endFrame": 1925,
+      "probability": 0.98
+    },
+    {
+      "word": "an",
+      "start": 64.18,
+      "end": 64.26,
+      "startFrame": 1925,
+      "endFrame": 1928,
+      "probability": 0.997
+    },
+    {
+      "word": "instant",
+      "start": 64.26,
+      "end": 64.5,
+      "startFrame": 1928,
+      "endFrame": 1935,
+      "probability": 0.99
+    },
+    {
+      "word": "jump",
+      "start": 64.5,
+      "end": 64.82,
+      "startFrame": 1935,
+      "endFrame": 1945,
+      "probability": 0.997
+    },
+    {
+      "word": "to",
+      "start": 64.82,
+      "end": 65.04,
+      "startFrame": 1945,
+      "endFrame": 1951,
+      "probability": 0.998
+    },
+    {
+      "word": "an",
+      "start": 65.04,
+      "end": 65.14,
+      "startFrame": 1951,
+      "endFrame": 1954,
+      "probability": 0.987
+    },
+    {
+      "word": "8.0",
+      "start": 65.14,
+      "end": 65.92,
+      "startFrame": 1954,
+      "endFrame": 1978,
+      "probability": 0.964
+    },
+    {
+      "word": "in",
+      "start": 65.92,
+      "end": 66.14,
+      "startFrame": 1978,
+      "endFrame": 1984,
+      "probability": 0.958
+    },
+    {
+      "word": "A",
+      "start": 66.14,
+      "end": 66.28,
+      "startFrame": 1984,
+      "endFrame": 1988,
+      "probability": 0.748
+    },
+    {
+      "word": "tier.",
+      "start": 66.28,
+      "end": 66.44,
+      "startFrame": 1988,
+      "endFrame": 1993,
+      "probability": 0.456
+    },
+    {
+      "word": "Finally,",
+      "start": 67.54,
+      "end": 67.9,
+      "startFrame": 2026,
+      "endFrame": 2037,
+      "probability": 0.978
+    },
+    {
+      "word": "the",
+      "start": 68.2,
+      "end": 68.26,
+      "startFrame": 2046,
+      "endFrame": 2048,
+      "probability": 0.979
+    },
+    {
+      "word": "aesthetic",
+      "start": 68.26,
+      "end": 68.5,
+      "startFrame": 2048,
+      "endFrame": 2055,
+      "probability": 0.876
+    },
+    {
+      "word": "synergy.",
+      "start": 68.5,
+      "end": 68.9,
+      "startFrame": 2055,
+      "endFrame": 2067,
+      "probability": 0.966
+    },
+    {
+      "word": "We",
+      "start": 70.1,
+      "end": 70.24,
+      "startFrame": 2103,
+      "endFrame": 2107,
+      "probability": 0.994
+    },
+    {
+      "word": "add",
+      "start": 70.24,
+      "end": 70.44,
+      "startFrame": 2107,
+      "endFrame": 2113,
+      "probability": 0.98
+    },
+    {
+      "word": "that",
+      "start": 70.44,
+      "end": 70.64,
+      "startFrame": 2113,
+      "endFrame": 2119,
+      "probability": 0.996
+    },
+    {
+      "word": "iconic",
+      "start": 70.64,
+      "end": 70.82,
+      "startFrame": 2119,
+      "endFrame": 2125,
+      "probability": 0.885
+    },
+    {
+      "word": "90's",
+      "start": 70.82,
+      "end": 71.56,
+      "startFrame": 2125,
+      "endFrame": 2147,
+      "probability": 0.49
+    },
+    {
+      "word": "blonde",
+      "start": 71.56,
+      "end": 71.76,
+      "startFrame": 2147,
+      "endFrame": 2153,
+      "probability": 0.668
+    },
+    {
+      "word": "curtain",
+      "start": 71.76,
+      "end": 72.12,
+      "startFrame": 2153,
+      "endFrame": 2164,
+      "probability": 0.929
+    },
+    {
+      "word": "flow",
+      "start": 72.12,
+      "end": 72.42,
+      "startFrame": 2164,
+      "endFrame": 2173,
+      "probability": 0.761
+    },
+    {
+      "word": "haircut",
+      "start": 72.42,
+      "end": 72.74,
+      "startFrame": 2173,
+      "endFrame": 2182,
+      "probability": 0.986
+    },
+    {
+      "word": "to",
+      "start": 72.74,
+      "end": 73.06,
+      "startFrame": 2182,
+      "endFrame": 2192,
+      "probability": 0.996
+    },
+    {
+      "word": "frame",
+      "start": 73.06,
+      "end": 73.22,
+      "startFrame": 2192,
+      "endFrame": 2197,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 73.22,
+      "end": 73.42,
+      "startFrame": 2197,
+      "endFrame": 2203,
+      "probability": 0.994
+    },
+    {
+      "word": "face,",
+      "start": 73.42,
+      "end": 73.64,
+      "startFrame": 2203,
+      "endFrame": 2209,
+      "probability": 0.999
+    },
+    {
+      "word": "revealing",
+      "start": 74.04,
+      "end": 74.3,
+      "startFrame": 2221,
+      "endFrame": 2229,
+      "probability": 0.998
+    },
+    {
+      "word": "deep",
+      "start": 74.3,
+      "end": 74.68,
+      "startFrame": 2229,
+      "endFrame": 2240,
+      "probability": 0.996
+    },
+    {
+      "word": "hollow",
+      "start": 74.68,
+      "end": 74.96,
+      "startFrame": 2240,
+      "endFrame": 2249,
+      "probability": 0.964
+    },
+    {
+      "word": "cheekbones",
+      "start": 74.96,
+      "end": 75.5,
+      "startFrame": 2249,
+      "endFrame": 2265,
+      "probability": 0.918
+    },
+    {
+      "word": "and",
+      "start": 75.5,
+      "end": 75.74,
+      "startFrame": 2265,
+      "endFrame": 2272,
+      "probability": 0.993
+    },
+    {
+      "word": "effortless",
+      "start": 75.74,
+      "end": 76.16,
+      "startFrame": 2272,
+      "endFrame": 2285,
+      "probability": 0.997
+    },
+    {
+      "word": "high",
+      "start": 76.16,
+      "end": 76.36,
+      "startFrame": 2285,
+      "endFrame": 2291,
+      "probability": 0.93
+    },
+    {
+      "word": "-fashion",
+      "start": 76.36,
+      "end": 76.72,
+      "startFrame": 2291,
+      "endFrame": 2302,
+      "probability": 0.739
+    },
+    {
+      "word": "symmetry.",
+      "start": 76.72,
+      "end": 77.08,
+      "startFrame": 2302,
+      "endFrame": 2312,
+      "probability": 0.989
+    },
+    {
+      "word": "He",
+      "start": 77.9,
+      "end": 78.32,
+      "startFrame": 2337,
+      "endFrame": 2350,
+      "probability": 0.991
+    },
+    {
+      "word": "just",
+      "start": 78.32,
+      "end": 78.5,
+      "startFrame": 2350,
+      "endFrame": 2355,
+      "probability": 0.998
+    },
+    {
+      "word": "achieved",
+      "start": 78.5,
+      "end": 78.84,
+      "startFrame": 2355,
+      "endFrame": 2365,
+      "probability": 0.998
+    },
+    {
+      "word": "certified",
+      "start": 78.84,
+      "end": 79.24,
+      "startFrame": 2365,
+      "endFrame": 2377,
+      "probability": 0.95
+    },
+    {
+      "word": "90's",
+      "start": 79.24,
+      "end": 79.96,
+      "startFrame": 2377,
+      "endFrame": 2399,
+      "probability": 0.969
+    },
+    {
+      "word": "jogger",
+      "start": 79.96,
+      "end": 80.28,
+      "startFrame": 2399,
+      "endFrame": 2408,
+      "probability": 0.502
+    },
+    {
+      "word": "status.",
+      "start": 80.28,
+      "end": 80.44,
+      "startFrame": 2408,
+      "endFrame": 2413,
+      "probability": 0.998
+    },
+    {
+      "word": "That",
+      "start": 81.42,
+      "end": 81.9,
+      "startFrame": 2443,
+      "endFrame": 2457,
+      "probability": 0.215
+    },
+    {
+      "word": "is",
+      "start": 81.9,
+      "end": 82.04,
+      "startFrame": 2457,
+      "endFrame": 2461,
+      "probability": 0.984
+    },
+    {
+      "word": "a",
+      "start": 82.04,
+      "end": 82.14,
+      "startFrame": 2461,
+      "endFrame": 2464,
+      "probability": 0.963
+    },
+    {
+      "word": "9.8",
+      "start": 82.14,
+      "end": 82.92,
+      "startFrame": 2464,
+      "endFrame": 2488,
+      "probability": 0.984
+    },
+    {
+      "word": "in",
+      "start": 82.92,
+      "end": 83.12,
+      "startFrame": 2488,
+      "endFrame": 2494,
+      "probability": 0.865
+    },
+    {
+      "word": "S",
+      "start": 83.12,
+      "end": 83.22,
+      "startFrame": 2494,
+      "endFrame": 2497,
+      "probability": 0.381
+    },
+    {
+      "word": "tier.",
+      "start": 83.22,
+      "end": 83.42,
+      "startFrame": 2497,
+      "endFrame": 2503,
+      "probability": 0.519
+    },
+    {
+      "word": "From",
+      "start": 84.42,
+      "end": 84.6,
+      "startFrame": 2533,
+      "endFrame": 2538,
+      "probability": 0.883
+    },
+    {
+      "word": "a",
+      "start": 84.6,
+      "end": 84.74,
+      "startFrame": 2538,
+      "endFrame": 2542,
+      "probability": 0.997
+    },
+    {
+      "word": "2.0",
+      "start": 84.74,
+      "end": 85.5,
+      "startFrame": 2542,
+      "endFrame": 2565,
+      "probability": 0.994
+    },
+    {
+      "word": "D",
+      "start": 85.5,
+      "end": 85.68,
+      "startFrame": 2565,
+      "endFrame": 2570,
+      "probability": 0.764
+    },
+    {
+      "word": "tier",
+      "start": 85.68,
+      "end": 85.96,
+      "startFrame": 2570,
+      "endFrame": 2579,
+      "probability": 0.972
+    },
+    {
+      "word": "to",
+      "start": 85.96,
+      "end": 86.24,
+      "startFrame": 2579,
+      "endFrame": 2587,
+      "probability": 0.987
+    },
+    {
+      "word": "a",
+      "start": 86.24,
+      "end": 86.32,
+      "startFrame": 2587,
+      "endFrame": 2590,
+      "probability": 0.996
+    },
+    {
+      "word": "9.8",
+      "start": 86.32,
+      "end": 87.02,
+      "startFrame": 2590,
+      "endFrame": 2611,
+      "probability": 0.992
+    },
+    {
+      "word": "S",
+      "start": 87.02,
+      "end": 87.16,
+      "startFrame": 2611,
+      "endFrame": 2615,
+      "probability": 0.961
+    },
+    {
+      "word": "tier.",
+      "start": 87.16,
+      "end": 87.44,
+      "startFrame": 2615,
+      "endFrame": 2623,
+      "probability": 0.997
+    },
+    {
+      "word": "Proof",
+      "start": 88.22,
+      "end": 88.52,
+      "startFrame": 2647,
+      "endFrame": 2656,
+      "probability": 0.853
+    },
+    {
+      "word": "that",
+      "start": 88.52,
+      "end": 88.78,
+      "startFrame": 2656,
+      "endFrame": 2663,
+      "probability": 0.996
+    },
+    {
+      "word": "you're",
+      "start": 88.78,
+      "end": 88.92,
+      "startFrame": 2663,
+      "endFrame": 2668,
+      "probability": 0.972
+    },
+    {
+      "word": "never",
+      "start": 88.92,
+      "end": 89.14,
+      "startFrame": 2668,
+      "endFrame": 2674,
+      "probability": 0.998
+    },
+    {
+      "word": "cooked,",
+      "start": 89.14,
+      "end": 89.42,
+      "startFrame": 2674,
+      "endFrame": 2683,
+      "probability": 0.979
+    },
+    {
+      "word": "you're",
+      "start": 89.88,
+      "end": 90.0,
+      "startFrame": 2696,
+      "endFrame": 2700,
+      "probability": 0.986
+    },
+    {
+      "word": "just",
+      "start": 90.0,
+      "end": 90.24,
+      "startFrame": 2700,
+      "endFrame": 2707,
+      "probability": 0.998
+    },
+    {
+      "word": "untuned.",
+      "start": 90.24,
+      "end": 90.72,
+      "startFrame": 2707,
+      "endFrame": 2722,
+      "probability": 0.911
+    },
+    {
+      "word": "Comment",
+      "start": 92.04,
+      "end": 92.04,
+      "startFrame": 2761,
+      "endFrame": 2761,
+      "probability": 0.985
+    },
+    {
+      "word": "potential",
+      "start": 92.04,
+      "end": 92.44,
+      "startFrame": 2761,
+      "endFrame": 2773,
+      "probability": 0.6
+    },
+    {
+      "word": "AI",
+      "start": 92.44,
+      "end": 92.76,
+      "startFrame": 2773,
+      "endFrame": 2783,
+      "probability": 0.915
+    },
+    {
+      "word": "below",
+      "start": 92.76,
+      "end": 93.2,
+      "startFrame": 2783,
+      "endFrame": 2796,
+      "probability": 0.994
+    },
+    {
+      "word": "to",
+      "start": 93.2,
+      "end": 93.5,
+      "startFrame": 2796,
+      "endFrame": 2805,
+      "probability": 0.999
+    },
+    {
+      "word": "scan",
+      "start": 93.5,
+      "end": 93.68,
+      "startFrame": 2805,
+      "endFrame": 2810,
+      "probability": 0.998
+    },
+    {
+      "word": "your",
+      "start": 93.68,
+      "end": 93.9,
+      "startFrame": 2810,
+      "endFrame": 2817,
+      "probability": 0.998
+    },
+    {
+      "word": "facial",
+      "start": 93.9,
+      "end": 94.1,
+      "startFrame": 2817,
+      "endFrame": 2823,
+      "probability": 0.912
+    },
+    {
+      "word": "rating",
+      "start": 94.1,
+      "end": 94.5,
+      "startFrame": 2823,
+      "endFrame": 2835,
+      "probability": 0.993
+    },
+    {
+      "word": "and",
+      "start": 94.5,
+      "end": 94.8,
+      "startFrame": 2835,
+      "endFrame": 2844,
+      "probability": 0.995
+    },
+    {
+      "word": "see",
+      "start": 94.8,
+      "end": 95.0,
+      "startFrame": 2844,
+      "endFrame": 2850,
+      "probability": 0.997
+    },
+    {
+      "word": "how",
+      "start": 95.0,
+      "end": 95.24,
+      "startFrame": 2850,
+      "endFrame": 2857,
+      "probability": 0.999
+    },
+    {
+      "word": "high",
+      "start": 95.24,
+      "end": 95.44,
+      "startFrame": 2857,
+      "endFrame": 2863,
+      "probability": 0.625
+    },
+    {
+      "word": "your",
+      "start": 95.44,
+      "end": 95.56,
+      "startFrame": 2863,
+      "endFrame": 2867,
+      "probability": 0.998
+    },
+    {
+      "word": "features",
+      "start": 95.56,
+      "end": 95.78,
+      "startFrame": 2867,
+      "endFrame": 2873,
+      "probability": 0.998
+    },
+    {
+      "word": "can",
+      "start": 95.78,
+      "end": 96.1,
+      "startFrame": 2873,
+      "endFrame": 2883,
+      "probability": 0.998
+    },
+    {
+      "word": "score.",
+      "start": 96.1,
+      "end": 96.36,
+      "startFrame": 2883,
+      "endFrame": 2891,
+      "probability": 0.999
+    }
+  ]
+}

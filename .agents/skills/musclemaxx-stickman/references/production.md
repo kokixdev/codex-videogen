@@ -1,0 +1,26 @@
+# Three.js production
+
+## Start an episode
+
+From the Codex Videogen root, use `renders/threejs-push-up-test/` as the working reference. Read `full.js` for lighting, portrait framing, graphics, and canvas compositing, `timeline.js` for animation cues, and `render-full.mjs` and `package.json` for the render pipeline. Copy the relevant source and package files into `apps/MuscleMaxx/Videos/<episode-slug>/`. Install with `npm ci` when using the starter lockfile. Replace the sample’s narration, timing, title, graphics, and output filename with episode-specific versions. Use fresh QA paths under `work/<episode-slug>-qa/`.
+
+Copy [mannequin.mjs](../assets/mannequin.mjs) and [studio.mjs](../assets/studio.mjs) from the skill assets into the new episode and update the scene imports. These two files are the source of truth. The rig supplies the smoothed white torso and head, coral limbs, and recessed-looking joint rings. The studio preset supplies the matching light rig, charcoal backdrop, glow, and motion exposure. `createMannequin()` returns `{ group, pose, parts }`. `pose(height, style, shift, tremor)` uses a normalized height from bottom (0) to top (1), with standard, archer, and one-arm push-ups already implemented. For another exercise, add a pose driver around the named torso, hips, neck, head, and limb meshes exposed through `parts`, or extend the rig with a named movement. Use the same geometry, materials, and joints. Maintain ground or equipment contacts and check elbow and knee direction, symmetry where applicable, and at least one complete rep. Vary camera angles and move in for useful detail while keeping important contact points visible.
+
+## Use the shared finish
+
+Create the renderer with `createStudio(scene, width, height)` and cache `createBackdrop(width, height)` once. Render the transparent 3D layer, then place it using `compositeMannequin(ctx, renderer.domElement)` to apply the soft glow at the correct resolution. Draw captions, counts, and CTA graphics afterward.
+
+For motion blur, sample the episode timeline at each offset in `motionShutter` (37 ms and 18 ms before the output frame). Evaluate `motionStrength(current, previous)` with pose height, framing and camera angle from the timeline. Draw each earlier pose using `compositeMotionSample` before the current sharp frame. For a deliberate cut or a new exercise driver, gate the effect by shot and measure that driver's real pose movement. Inspect at least one fast rep and one stationary pose. The trail should read as an exposure smear during motion and disappear on a hold.
+## Build the edit
+
+- Use 9:16 framing and 30 fps. The original was 540 × 960. Use a higher native render resolution when needed by resizing the canvases, scaling graphics and crop coordinates consistently, and checking the actual export.
+- Reuse the deep charcoal gradient, soft contact shadows, white caption type, and coral emphasis. The original used Lilita One for prominent type. A push-up grid, rep counter, milestone strip, or progress chart earns its place by explaining a beat in the script. Keep graphics clear of the face, joints, and phone UI.
+- Use ElevenLabs **Charlie - Deep, Confident, Energetic**. The reference used Eleven v4 with stability 50 and similarity 75. Prefer the ElevenLabs connector. If it is unavailable, the signed-in ElevenLabs Text to Speech app can generate the take. Store the approved audio with the episode. Use actual word timestamps via provider alignment or local Whisper, adjust captions to those timestamps, and retime visual beats to speech. Prefer cutting script words or rebudgeting beats over a large tempo change. Keep the voice clear over any requested music or effects.
+- Use a MuscleMaxx end card in the last beat. The reference renderer after branding removal has only an outro fade, so explicitly add the spoken app CTA and the matching canvas text. Draw the card above the stage dimming layer and keep it up long enough to read at phone size.
+- Treat the reference script’s 1,038 frames, 34.6 seconds, QA checkpoints, and hard-coded filenames as episode data. For a new episode, derive total frames from its actual timeline duration and FPS, and use those same values in browser capture and FFmpeg. The existing pipeline renders deterministic frames in Chrome with Playwright and encodes H.264 video and AAC audio with FFmpeg.
+
+## Verify and deliver
+
+Preview and inspect sampled frames from the opening, a full rep, scene or camera changes, graphics, and the end card. Check the MP4 itself for readable captions, word sync, narration levels, contact points, brand text, aspect ratio, duration, and audio/video decoding. Use `ffprobe` for stream metadata and `ffmpeg -v error -xerror -i EPISODE.mp4 -f null NUL` for a Windows decode check. Keep the final MP4 with the episode in `apps/MuscleMaxx/Videos/` or use the requested delivery location. Report the link and any material departures from the brief.
+
+For pull-up episodes, the tested [pull-up mannequin](../assets/pullup-mannequin.mjs) and [pose driver](../assets/pullup.mjs) provide white arms, red lat highlights, and a bar grip. The worked episode in apps/MuscleMaxx/Videos/pull-ups-30-days places the bar at x = 0.42, y = 3.48 and uses rear camera angles to keep the head clear. Check grip and the head at the top, bottom, and transitions.

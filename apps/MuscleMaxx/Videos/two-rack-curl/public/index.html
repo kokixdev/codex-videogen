@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Racks · MuscleMaxx</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08090c;color:#fff;display:grid;justify-items:center;font:15px system-ui}
+main{width:min(100vw,48vh)}body.export main{width:100vw}#film{position:relative;aspect-ratio:9/16;container-type:inline-size;overflow:hidden;background:#07080b;font-family:Consolas,monospace}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+header{position:absolute;inset:0 0 auto;height:12%;display:grid;align-content:center;text-align:center;gap:1.5cqw}
+#title{font-size:6.5cqw;line-height:1;font-weight:700;letter-spacing:.10em;text-shadow:0 0 .42em #bcbfcc}
+#round{font-size:3.05cqw;letter-spacing:.25em;color:#afb6c4}
+.lane{position:absolute;left:5%;right:5%;display:flex;justify-content:space-between;align-items:start;line-height:1.15;text-shadow:0 2px 6px #000,0 0 6px #000}
+#top{top:14.25%;color:#ffdd9b}#bottom{top:56.2%;color:#d7e1f7}
+.lane b{display:block;font-size:5.8cqw}.lane small{font-size:2.7cqw;letter-spacing:.09em;display:block;margin-top:1.3cqw}
+.count{font-size:3.3cqw;text-align:right;font-weight:bold}
+footer{position:absolute;bottom:0;width:100%;height:3%;display:grid;place-items:center;font-size:2.55cqw;letter-spacing:.14em;color:#c3c8d2}
+.controls{display:flex;gap:8px;padding:7px 0}.controls input{flex:1;accent-color:#edd099}button{color:white;background:#272835;border:1px solid #555;border-radius:5px;padding:5px 13px}body.export .controls{display:none}
+</style>
+<main><div id="film">
+<header><div id="title"></div><div id="round"></div></header>
+<div id="top" class="lane"><div><b></b><small></small></div><div class="count"><div class="rep-total"></div><small class="mode"></small></div></div>
+<div id="bottom" class="lane"><div><b></b><small></small></div><div class="count"><div class="rep-total"></div><small class="mode"></small></div></div>
+<footer id="footer"></footer>
+</div><div class="controls"><button id="play">Play</button><input id="seek" type="range" min="0" max="719" value="0" aria-label="Frame"></div></main>
+<script type="module" src="./main.js"></script>
+</html>
+

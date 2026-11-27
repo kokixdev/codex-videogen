@@ -1,0 +1,265 @@
+{
+  "fps": 30,
+  "totalFrames": 2631,
+  "durationSec": 85.9,
+  "audio": "thanos-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 590,
+      "startFrame": 0,
+      "endFrame": 590,
+      "callouts": [
+        {
+          "text": "TIRED PREY EYES",
+          "target": {
+            "x": 580,
+            "y": 550
+          },
+          "label": {
+            "x": 780,
+            "y": 520
+          },
+          "start": 35,
+          "end": 575
+        },
+        {
+          "text": "WATER RETENTION",
+          "target": {
+            "x": 640,
+            "y": 720
+          },
+          "label": {
+            "x": 780,
+            "y": 700
+          },
+          "start": 50,
+          "end": 575
+        }
+      ]
+    },
+    {
+      "id": "item_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 GLASS SKIN",
+      "badge": "4",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "start": 590,
+      "end": 983,
+      "startFrame": 590,
+      "endFrame": 983,
+      "wipe": {
+        "start": 590,
+        "end": 614
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 611,
+        "end": 635
+      },
+      "callouts": [
+        {
+          "text": "LAVENDER GLASS SKIN",
+          "target": {
+            "x": 630,
+            "y": 710
+          },
+          "label": {
+            "x": 780,
+            "y": 680
+          },
+          "start": 610,
+          "end": 968
+        }
+      ]
+    },
+    {
+      "id": "item_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 SCULPTED JAW",
+      "badge": "6",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "start": 983,
+      "end": 1403,
+      "startFrame": 983,
+      "endFrame": 1403,
+      "wipe": {
+        "start": 983,
+        "end": 1007
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1004,
+        "end": 1028
+      },
+      "callouts": [
+        {
+          "text": "MANDIBULAR SYMMETRY",
+          "target": {
+            "x": 640,
+            "y": 850
+          },
+          "label": {
+            "x": 780,
+            "y": 820
+          },
+          "start": 1003,
+          "end": 1388
+        },
+        {
+          "text": "VERTICAL CHIN GROOVES",
+          "target": {
+            "x": 540,
+            "y": 920
+          },
+          "label": {
+            "x": 230,
+            "y": 890
+          },
+          "start": 1009,
+          "end": 1388
+        }
+      ]
+    },
+    {
+      "id": "item_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 WARLORD HUNTER EYES",
+      "badge": "8",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "start": 1403,
+      "end": 1891,
+      "startFrame": 1403,
+      "endFrame": 1891,
+      "wipe": {
+        "start": 1403,
+        "end": 1427
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1424,
+        "end": 1448
+      },
+      "callouts": [
+        {
+          "text": "POSITIVE CANTHAL TILT",
+          "target": {
+            "x": 610,
+            "y": 530
+          },
+          "label": {
+            "x": 780,
+            "y": 500
+          },
+          "start": 1423,
+          "end": 1876
+        },
+        {
+          "text": "WARLORD HUNTER GAZE",
+          "target": {
+            "x": 470,
+            "y": 530
+          },
+          "label": {
+            "x": 230,
+            "y": 500
+          },
+          "start": 1429,
+          "end": 1876
+        }
+      ]
+    },
+    {
+      "id": "item_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 INEVITABLE MOGGER",
+      "badge": "10",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "start": 1891,
+      "end": 2216,
+      "startFrame": 1891,
+      "endFrame": 2216,
+      "wipe": {
+        "start": 1891,
+        "end": 1915
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 1912,
+        "end": 1936
+      },
+      "callouts": [
+        {
+          "text": "RAZOR ZYGOMATIC ARCH",
+          "target": {
+            "x": 650,
+            "y": 650
+          },
+          "label": {
+            "x": 780,
+            "y": 620
+          },
+          "start": 1911,
+          "end": 2201
+        },
+        {
+          "text": "INEVITABLE MOGGER",
+          "target": {
+            "x": 540,
+            "y": 460
+          },
+          "label": {
+            "x": 230,
+            "y": 430
+          },
+          "start": 1917,
+          "end": 2201
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "start": 2216,
+      "end": 2415,
+      "startFrame": 2216,
+      "endFrame": 2415,
+      "activeScore": "10",
+      "activeTier": "S"
+    },
+    {
+      "id": "cta",
+      "start": 2415,
+      "end": 2631,
+      "startFrame": 2415,
+      "endFrame": 2631,
+      "activeScore": "10",
+      "activeTier": "S"
+    }
+  ]
+}

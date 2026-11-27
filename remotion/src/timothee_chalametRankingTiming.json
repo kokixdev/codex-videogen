@@ -1,0 +1,211 @@
+{
+  "fps": 30,
+  "totalFrames": 2594,
+  "audioDuration": 86.45066666666666,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "image": "tier_d.png",
+      "startFrame": 0,
+      "endFrame": 519,
+      "activeTier": "D",
+      "activeScore": "2",
+      "callouts": [
+        {
+          "text": "SPICE DEHYDRATION\nTIRED PREY EYES",
+          "target": {
+            "x": 510,
+            "y": 620
+          },
+          "label": {
+            "x": 780,
+            "y": 590
+          },
+          "start": 30,
+          "end": 519
+        },
+        {
+          "text": "SANDSTORM BLOAT\nFACIAL PUFFINESS",
+          "target": {
+            "x": 540,
+            "y": 820
+          },
+          "label": {
+            "x": 780,
+            "y": 800
+          },
+          "start": 50,
+          "end": 519
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "image": "tier_c.png",
+      "prevImage": "tier_d.png",
+      "startFrame": 519,
+      "endFrame": 1037,
+      "activeTier": "C",
+      "activeScore": "4",
+      "wipe": {
+        "start": 519,
+        "end": 539
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 908,
+        "end": 926
+      },
+      "callouts": [
+        {
+          "text": "ICE DEBLOAT\nGLASS SKIN RESET",
+          "target": {
+            "x": 560,
+            "y": 680
+          },
+          "label": {
+            "x": 780,
+            "y": 660
+          },
+          "start": 534,
+          "end": 1037
+        }
+      ]
+    },
+    {
+      "id": "scene3_tier_b",
+      "image": "tier_b.png",
+      "prevImage": "tier_c.png",
+      "startFrame": 1037,
+      "endFrame": 1556,
+      "activeTier": "B",
+      "activeScore": "6",
+      "wipe": {
+        "start": 1037,
+        "end": 1057
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1426,
+        "end": 1444
+      },
+      "callouts": [
+        {
+          "text": "ATREIDES JAW\nSCULPTED MANDIBLE",
+          "target": {
+            "x": 530,
+            "y": 920
+          },
+          "label": {
+            "x": 780,
+            "y": 900
+          },
+          "start": 1052,
+          "end": 1556
+        }
+      ]
+    },
+    {
+      "id": "scene4_tier_a",
+      "image": "tier_a.png",
+      "prevImage": "tier_b.png",
+      "startFrame": 1556,
+      "endFrame": 1900,
+      "activeTier": "A",
+      "activeScore": "8",
+      "wipe": {
+        "start": 1556,
+        "end": 1576
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1893,
+        "end": 1911
+      },
+      "callouts": [
+        {
+          "text": "BLUE-WITHIN-BLUE\nHUNTER EYES",
+          "target": {
+            "x": 510,
+            "y": 610
+          },
+          "label": {
+            "x": 780,
+            "y": 580
+          },
+          "start": 1571,
+          "end": 1900
+        },
+        {
+          "text": "CANTHAL TILT\nBROW COMPACT",
+          "target": {
+            "x": 550,
+            "y": 590
+          },
+          "label": {
+            "x": 780,
+            "y": 700
+          },
+          "start": 1586,
+          "end": 1900
+        }
+      ]
+    },
+    {
+      "id": "scene5_tier_s",
+      "image": "tier_s.png",
+      "prevImage": "tier_a.png",
+      "startFrame": 1900,
+      "endFrame": 2334,
+      "activeTier": "S",
+      "activeScore": "10",
+      "wipe": {
+        "start": 1900,
+        "end": 1920
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2282,
+        "end": 2300
+      },
+      "callouts": [
+        {
+          "text": "GALACTIC EMPEROR\nMOGGER STATUS",
+          "target": {
+            "x": 530,
+            "y": 540
+          },
+          "label": {
+            "x": 780,
+            "y": 520
+          },
+          "start": 1915,
+          "end": 2334
+        },
+        {
+          "text": "HOLLOW CHEEKBONES\nTEXTURED VOLUME",
+          "target": {
+            "x": 580,
+            "y": 720
+          },
+          "label": {
+            "x": 780,
+            "y": 720
+          },
+          "start": 1930,
+          "end": 2334
+        }
+      ]
+    },
+    {
+      "id": "scene6_summary",
+      "startFrame": 2334,
+      "endFrame": 2453
+    },
+    {
+      "id": "scene7_outro",
+      "startFrame": 2453,
+      "endFrame": 2594
+    }
+  ]
+}

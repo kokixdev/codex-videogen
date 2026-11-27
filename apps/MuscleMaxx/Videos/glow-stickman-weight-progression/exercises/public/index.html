@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exercise Progression</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#0b0b0e;color:#eee;font:15px system-ui}body{display:grid;justify-items:center}
+main{width:min(100vw,49vh)}#film{position:relative;aspect-ratio:9/16;overflow:hidden;background:#060608;container-type:inline-size;font-family:Consolas,monospace}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+header{position:absolute;inset:0 0 auto;height:15%;display:grid;align-content:center;justify-items:center;gap:1.5cqw;text-align:center}
+#title{font-size:5.7cqw;letter-spacing:.10em;font-weight:700;text-shadow:0 0 .34em #ccc}
+#subtitle{font-size:3.15cqw;letter-spacing:.14em;color:#b7bac4}
+.label{position:absolute;left:4.5%;right:4.5%;font-size:3.6cqw;line-height:1.32;letter-spacing:.1em;text-shadow:0 2px 5px #000,0 0 6px #000}
+.label b{font-size:4.5cqw}.label small{display:block;font-size:.76em;color:inherit;opacity:.84}.label span{float:right}
+#top{top:17%;color:#ffe0a1}#bottom{top:58.2%;color:#c4c9d4}
+footer{position:absolute;inset:auto 0 0;height:3.4%;display:grid;place-items:center;color:#aab0bc;font-size:2.3cqw;letter-spacing:.13em}
+.controls{display:flex;flex-wrap:wrap;gap:7px;padding:8px 0}.controls input{width:100%;accent-color:#edd099}
+button,select{background:#212126;border:1px solid #55545b;color:#eee;border-radius:4px;padding:5px 10px;font:inherit}
+body.export main{width:100vw}body.export .controls{display:none}
+</style>
+<main>
+  <div id="film">
+    <header><div id="title"></div><div id="subtitle"></div></header>
+    <div class="label" id="top"><span></span><b></b><small></small></div>
+    <div class="label" id="bottom"><span></span><b>SAME WEIGHT</b><small></small></div>
+    <footer id="form"></footer>
+  </div>
+  <div class="controls">
+    <select id="exercise" aria-label="Exercise">
+      <option value="lat-pulldown">Lat pulldown</option>
+      <option value="dumbbell-curl">Dumbbell curl</option>
+      <option value="triceps-pushdown">Triceps cable pushdown</option>
+    </select>
+    <button id="play">Play</button>
+    <input id="seek" type="range" min="0" max="13.766667" value="0" step="0.033333333" aria-label="Timeline">
+  </div>
+</main>
+<script type="module" src="./main.js"></script>
+</html>

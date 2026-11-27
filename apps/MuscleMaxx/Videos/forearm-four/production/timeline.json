@@ -1,0 +1,742 @@
+[
+  {
+    "id": "hook",
+    "title": "Forearms show.",
+    "asset": "shirt",
+    "targetSeconds": 2.8,
+    "copy": "In a T-shirt, your forearms are what people see.",
+    "start": 0,
+    "frames": 84,
+    "voiceStart": 4,
+    "voiceFrames": 75,
+    "voiceLead": 4,
+    "words": [
+      {
+        "text": "In",
+        "from": 4,
+        "to": 7
+      },
+      {
+        "text": "a",
+        "from": 6,
+        "to": 10
+      },
+      {
+        "text": "T-shirt,",
+        "from": 9,
+        "to": 21
+      },
+      {
+        "text": "your",
+        "from": 29,
+        "to": 31
+      },
+      {
+        "text": "forearms",
+        "from": 31,
+        "to": 49
+      },
+      {
+        "text": "are",
+        "from": 48,
+        "to": 54
+      },
+      {
+        "text": "what",
+        "from": 53,
+        "to": 58
+      },
+      {
+        "text": "people",
+        "from": 58,
+        "to": 67
+      },
+      {
+        "text": "see.",
+        "from": 66,
+        "to": 76
+      }
+    ]
+  },
+  {
+    "id": "thin",
+    "title": "Thin?",
+    "asset": "shirt",
+    "targetSeconds": 2.7,
+    "copy": "If they're thin, your whole build can look smaller.",
+    "start": 84,
+    "frames": 81,
+    "voiceStart": 86,
+    "voiceFrames": 67,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "If",
+        "from": 2,
+        "to": 5
+      },
+      {
+        "text": "they're",
+        "from": 5,
+        "to": 9
+      },
+      {
+        "text": "thin,",
+        "from": 9,
+        "to": 19
+      },
+      {
+        "text": "your",
+        "from": 25,
+        "to": 28
+      },
+      {
+        "text": "whole",
+        "from": 28,
+        "to": 35
+      },
+      {
+        "text": "build",
+        "from": 35,
+        "to": 43
+      },
+      {
+        "text": "can",
+        "from": 42,
+        "to": 49
+      },
+      {
+        "text": "look",
+        "from": 48,
+        "to": 53
+      },
+      {
+        "text": "smaller.",
+        "from": 52,
+        "to": 61
+      }
+    ]
+  },
+  {
+    "id": "checklist",
+    "title": "Most arm days",
+    "asset": "biceps",
+    "targetSeconds": 3.4,
+    "copy": "Most lifters curl for biceps and skip the wrist and grip.",
+    "start": 165,
+    "frames": 102,
+    "voiceStart": 167,
+    "voiceFrames": 93,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "Most",
+        "from": 2,
+        "to": 7
+      },
+      {
+        "text": "lifters",
+        "from": 6,
+        "to": 19
+      },
+      {
+        "text": "curl",
+        "from": 19,
+        "to": 29
+      },
+      {
+        "text": "for",
+        "from": 29,
+        "to": 35
+      },
+      {
+        "text": "biceps",
+        "from": 35,
+        "to": 48
+      },
+      {
+        "text": "and",
+        "from": 48,
+        "to": 61
+      },
+      {
+        "text": "skip",
+        "from": 60,
+        "to": 68
+      },
+      {
+        "text": "the",
+        "from": 67,
+        "to": 74
+      },
+      {
+        "text": "wrist",
+        "from": 74,
+        "to": 82
+      },
+      {
+        "text": "and",
+        "from": 81,
+        "to": 86
+      },
+      {
+        "text": "grip.",
+        "from": 85,
+        "to": 92
+      }
+    ]
+  },
+  {
+    "id": "direct",
+    "title": "Direct work",
+    "asset": "redhook",
+    "targetSeconds": 3.5,
+    "copy": "But forearms need their own direct work, like any other muscle.",
+    "start": 267,
+    "frames": 105,
+    "voiceStart": 269,
+    "voiceFrames": 99,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "But",
+        "from": 0,
+        "to": 4
+      },
+      {
+        "text": "forearms",
+        "from": 4,
+        "to": 17
+      },
+      {
+        "text": "need",
+        "from": 17,
+        "to": 24
+      },
+      {
+        "text": "their",
+        "from": 24,
+        "to": 30
+      },
+      {
+        "text": "own",
+        "from": 30,
+        "to": 37
+      },
+      {
+        "text": "direct",
+        "from": 37,
+        "to": 46
+      },
+      {
+        "text": "work,",
+        "from": 46,
+        "to": 57
+      },
+      {
+        "text": "like",
+        "from": 67,
+        "to": 73
+      },
+      {
+        "text": "any",
+        "from": 73,
+        "to": 79
+      },
+      {
+        "text": "other",
+        "from": 79,
+        "to": 89
+      },
+      {
+        "text": "muscle.",
+        "from": 89,
+        "to": 94
+      }
+    ]
+  },
+  {
+    "id": "setup",
+    "title": "2 dumbbells",
+    "asset": "reverse",
+    "targetSeconds": 1.7,
+    "copy": "All you need is two dumbbells, twice a week.",
+    "start": 372,
+    "frames": 51,
+    "voiceStart": 374,
+    "voiceFrames": 45,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "All",
+        "from": 2,
+        "to": 5
+      },
+      {
+        "text": "you",
+        "from": 4,
+        "to": 7
+      },
+      {
+        "text": "need",
+        "from": 7,
+        "to": 11
+      },
+      {
+        "text": "is",
+        "from": 11,
+        "to": 14
+      },
+      {
+        "text": "two",
+        "from": 13,
+        "to": 19
+      },
+      {
+        "text": "dumbbells,",
+        "from": 18,
+        "to": 32
+      },
+      {
+        "text": "twice",
+        "from": 32,
+        "to": 38
+      },
+      {
+        "text": "a",
+        "from": 37,
+        "to": 40
+      },
+      {
+        "text": "week.",
+        "from": 39,
+        "to": 44
+      }
+    ]
+  },
+  {
+    "id": "reverse",
+    "number": "1",
+    "title": "Reverse Curl",
+    "cue": "PALMS DOWN",
+    "detail": "LOWER SLOWLY",
+    "dose": "3 × 12",
+    "asset": "reverse",
+    "targetSeconds": 4,
+    "copy": "One, reverse curl. Palms down, curl up slowly, lower even slower.",
+    "start": 423,
+    "frames": 120,
+    "voiceStart": 425,
+    "voiceFrames": 115,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "One,",
+        "from": 2,
+        "to": 7
+      },
+      {
+        "text": "reverse",
+        "from": 11,
+        "to": 17
+      },
+      {
+        "text": "curl.",
+        "from": 16,
+        "to": 28
+      },
+      {
+        "text": "Palms",
+        "from": 39,
+        "to": 50
+      },
+      {
+        "text": "down,",
+        "from": 50,
+        "to": 56
+      },
+      {
+        "text": "curl",
+        "from": 58,
+        "to": 66
+      },
+      {
+        "text": "up",
+        "from": 66,
+        "to": 71
+      },
+      {
+        "text": "slowly,",
+        "from": 70,
+        "to": 78
+      },
+      {
+        "text": "lower",
+        "from": 85,
+        "to": 93
+      },
+      {
+        "text": "even",
+        "from": 93,
+        "to": 103
+      },
+      {
+        "text": "slower.",
+        "from": 102,
+        "to": 111
+      }
+    ]
+  },
+  {
+    "id": "wrist",
+    "number": "2",
+    "title": "Wrist Curl",
+    "cue": "PALMS UP",
+    "detail": "WRISTS ONLY",
+    "dose": "3 × 15",
+    "asset": "wrist",
+    "targetSeconds": 4.2,
+    "copy": "Two, wrist curl. Forearms on your thighs, palms up, move only your wrists.",
+    "start": 543,
+    "frames": 126,
+    "voiceStart": 545,
+    "voiceFrames": 120,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "Two,",
+        "from": 2,
+        "to": 7
+      },
+      {
+        "text": "wrist",
+        "from": 12,
+        "to": 16
+      },
+      {
+        "text": "curl.",
+        "from": 16,
+        "to": 25
+      },
+      {
+        "text": "Forearms",
+        "from": 40,
+        "to": 51
+      },
+      {
+        "text": "on",
+        "from": 51,
+        "to": 55
+      },
+      {
+        "text": "your",
+        "from": 55,
+        "to": 58
+      },
+      {
+        "text": "thighs,",
+        "from": 58,
+        "to": 68
+      },
+      {
+        "text": "palms",
+        "from": 71,
+        "to": 77
+      },
+      {
+        "text": "up,",
+        "from": 76,
+        "to": 85
+      },
+      {
+        "text": "move",
+        "from": 87,
+        "to": 92
+      },
+      {
+        "text": "only",
+        "from": 91,
+        "to": 101
+      },
+      {
+        "text": "your",
+        "from": 101,
+        "to": 107
+      },
+      {
+        "text": "wrists.",
+        "from": 106,
+        "to": 116
+      }
+    ]
+  },
+  {
+    "id": "carry",
+    "number": "3",
+    "title": "Farmer Carry",
+    "cue": "HEAVY",
+    "detail": "STAND TALL",
+    "dose": "40 s walk",
+    "asset": "carry",
+    "targetSeconds": 4.5,
+    "copy": "Three, farmer carry. Grab heavy dumbbells, stand tall, and walk for forty seconds.",
+    "start": 669,
+    "frames": 137,
+    "voiceStart": 671,
+    "voiceFrames": 132,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "Three,",
+        "from": 2,
+        "to": 8
+      },
+      {
+        "text": "farmer",
+        "from": 12,
+        "to": 19
+      },
+      {
+        "text": "carry.",
+        "from": 19,
+        "to": 30
+      },
+      {
+        "text": "Grab",
+        "from": 40,
+        "to": 49
+      },
+      {
+        "text": "heavy",
+        "from": 48,
+        "to": 58
+      },
+      {
+        "text": "dumbbells,",
+        "from": 57,
+        "to": 75
+      },
+      {
+        "text": "stand",
+        "from": 75,
+        "to": 82
+      },
+      {
+        "text": "tall,",
+        "from": 81,
+        "to": 93
+      },
+      {
+        "text": "and",
+        "from": 96,
+        "to": 97
+      },
+      {
+        "text": "walk",
+        "from": 97,
+        "to": 103
+      },
+      {
+        "text": "for",
+        "from": 103,
+        "to": 109
+      },
+      {
+        "text": "forty",
+        "from": 109,
+        "to": 118
+      },
+      {
+        "text": "seconds.",
+        "from": 117,
+        "to": 127
+      }
+    ]
+  },
+  {
+    "id": "hammer",
+    "number": "4",
+    "title": "Hammer Curl",
+    "cue": "THUMBS UP",
+    "detail": "ELBOWS PINNED",
+    "dose": "3 × 12",
+    "asset": "hammer",
+    "targetSeconds": 3.7,
+    "copy": "Four, hammer curl. Thumbs up, elbows pinned, squeeze at the top.",
+    "start": 806,
+    "frames": 111,
+    "voiceStart": 808,
+    "voiceFrames": 105,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "Four,",
+        "from": 2,
+        "to": 8
+      },
+      {
+        "text": "hammer",
+        "from": 11,
+        "to": 17
+      },
+      {
+        "text": "curl.",
+        "from": 17,
+        "to": 28
+      },
+      {
+        "text": "Thumbs",
+        "from": 44,
+        "to": 50
+      },
+      {
+        "text": "up,",
+        "from": 49,
+        "to": 56
+      },
+      {
+        "text": "elbows",
+        "from": 58,
+        "to": 65
+      },
+      {
+        "text": "pinned,",
+        "from": 65,
+        "to": 79
+      },
+      {
+        "text": "squeeze",
+        "from": 82,
+        "to": 89
+      },
+      {
+        "text": "at",
+        "from": 89,
+        "to": 96
+      },
+      {
+        "text": "the",
+        "from": 96,
+        "to": 98
+      },
+      {
+        "text": "top.",
+        "from": 98,
+        "to": 105
+      }
+    ]
+  },
+  {
+    "id": "plan",
+    "title": "Train With A Plan",
+    "asset": "redhook",
+    "targetSeconds": 2.6,
+    "copy": "Stop winging your workouts. Train with a plan.",
+    "start": 917,
+    "frames": 78,
+    "voiceStart": 919,
+    "voiceFrames": 71,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "Stop",
+        "from": 2,
+        "to": 8
+      },
+      {
+        "text": "winging",
+        "from": 7,
+        "to": 19
+      },
+      {
+        "text": "your",
+        "from": 19,
+        "to": 23
+      },
+      {
+        "text": "workouts.",
+        "from": 23,
+        "to": 34
+      },
+      {
+        "text": "Train",
+        "from": 44,
+        "to": 52
+      },
+      {
+        "text": "with",
+        "from": 52,
+        "to": 58
+      },
+      {
+        "text": "a",
+        "from": 57,
+        "to": 60
+      },
+      {
+        "text": "plan.",
+        "from": 60,
+        "to": 67
+      }
+    ]
+  },
+  {
+    "id": "outro",
+    "title": "Comment",
+    "asset": "outro",
+    "targetSeconds": 3.24,
+    "copy": "Comment MuscleMaxx and I'll send you the full plan.",
+    "start": 995,
+    "frames": 97,
+    "voiceStart": 997,
+    "voiceFrames": 78,
+    "voiceLead": 2,
+    "words": [
+      {
+        "text": "Comment",
+        "from": 2,
+        "to": 9
+      },
+      {
+        "text": "MuscleMaxx",
+        "from": 9,
+        "to": 43
+      },
+      {
+        "text": "and",
+        "from": 43,
+        "to": 44
+      },
+      {
+        "text": "I'll",
+        "from": 44,
+        "to": 49
+      },
+      {
+        "text": "send",
+        "from": 49,
+        "to": 54
+      },
+      {
+        "text": "you",
+        "from": 54,
+        "to": 58
+      },
+      {
+        "text": "the",
+        "from": 58,
+        "to": 61
+      },
+      {
+        "text": "full",
+        "from": 60,
+        "to": 67
+      },
+      {
+        "text": "plan.",
+        "from": 66,
+        "to": 76
+      }
+    ]
+  }
+]

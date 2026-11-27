@@ -1,0 +1,234 @@
+{
+  "fps": 30,
+  "totalFrames": 2627,
+  "durationSec": 87.048,
+  "audio": "robert-pattinson-ranking/audio.mp3",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "tier": "D",
+      "score": "2",
+      "activeScore": "2",
+      "activeTier": "D",
+      "label": "2 PRE-GLOWUP",
+      "badge": "2",
+      "image": "tier_d.png",
+      "start": 0,
+      "end": 526,
+      "startFrame": 0,
+      "endFrame": 526,
+      "callouts": [
+        {
+          "text": "NOCTURNAL PUFFINESS\nWATER RETENTION",
+          "target": {
+            "x": 580,
+            "y": 620
+          },
+          "label": {
+            "x": 780,
+            "y": 600
+          },
+          "start": 30,
+          "end": 506
+        },
+        {
+          "text": "EXHAUSTED PREY EYES\nDARK CIRCLES",
+          "target": {
+            "x": 530,
+            "y": 500
+          },
+          "label": {
+            "x": 780,
+            "y": 480
+          },
+          "start": 60,
+          "end": 506
+        }
+      ]
+    },
+    {
+      "id": "scene2_tier_c",
+      "tier": "C",
+      "score": "4",
+      "activeScore": "4",
+      "activeTier": "C",
+      "label": "4 PORCELAIN HYDRATION",
+      "badge": "4",
+      "image": "tier_c.png",
+      "start": 526,
+      "end": 1064,
+      "startFrame": 526,
+      "endFrame": 1064,
+      "callouts": [
+        {
+          "text": "DEEP DERMAL HYDRATION\nPORCELAIN GLASS SKIN",
+          "target": {
+            "x": 620,
+            "y": 560
+          },
+          "label": {
+            "x": 780,
+            "y": 540
+          },
+          "start": 551,
+          "end": 1044
+        }
+      ],
+      "prevImage": "tier_d.png",
+      "wipe": {
+        "start": 526,
+        "end": 550
+      },
+      "cardDrop": {
+        "tier": "C",
+        "start": 929,
+        "end": 947
+      }
+    },
+    {
+      "id": "scene3_tier_b",
+      "tier": "B",
+      "score": "6",
+      "activeScore": "6",
+      "activeTier": "B",
+      "label": "6 GOTHIC MANDIBLE",
+      "badge": "6",
+      "image": "tier_b.png",
+      "start": 1064,
+      "end": 1473,
+      "startFrame": 1064,
+      "endFrame": 1473,
+      "callouts": [
+        {
+          "text": "RAZOR-SHARP SQUARE JAW\nLETHAL GONIAL ANGLES",
+          "target": {
+            "x": 540,
+            "y": 700
+          },
+          "label": {
+            "x": 780,
+            "y": 680
+          },
+          "start": 1089,
+          "end": 1453
+        }
+      ],
+      "prevImage": "tier_c.png",
+      "wipe": {
+        "start": 1064,
+        "end": 1088
+      },
+      "cardDrop": {
+        "tier": "B",
+        "start": 1370,
+        "end": 1388
+      }
+    },
+    {
+      "id": "scene4_tier_a",
+      "tier": "A",
+      "score": "8",
+      "activeScore": "8",
+      "activeTier": "A",
+      "label": "8 DARK KNIGHT GAZE",
+      "badge": "8",
+      "image": "tier_a.png",
+      "start": 1473,
+      "end": 1928,
+      "startFrame": 1473,
+      "endFrame": 1928,
+      "callouts": [
+        {
+          "text": "HOODED HUNTER EYES\nAGGRESSIVE CANTHAL TILT",
+          "target": {
+            "x": 570,
+            "y": 470
+          },
+          "label": {
+            "x": 780,
+            "y": 450
+          },
+          "start": 1498,
+          "end": 1908
+        }
+      ],
+      "prevImage": "tier_b.png",
+      "wipe": {
+        "start": 1473,
+        "end": 1497
+      },
+      "cardDrop": {
+        "tier": "A",
+        "start": 1814,
+        "end": 1832
+      }
+    },
+    {
+      "id": "scene5_tier_s",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "10 VENGEANCE MOGGER",
+      "badge": "10",
+      "image": "tier_s.png",
+      "start": 1928,
+      "end": 2314,
+      "startFrame": 1928,
+      "endFrame": 2314,
+      "callouts": [
+        {
+          "text": "VENGEANCE MOGGER\nSCULPTED HOLLOW CHEEKS",
+          "target": {
+            "x": 620,
+            "y": 550
+          },
+          "label": {
+            "x": 780,
+            "y": 530
+          },
+          "start": 1953,
+          "end": 2294
+        }
+      ],
+      "prevImage": "tier_a.png",
+      "wipe": {
+        "start": 1928,
+        "end": 1952
+      },
+      "cardDrop": {
+        "tier": "S",
+        "start": 2217,
+        "end": 2235
+      }
+    },
+    {
+      "id": "scene6_summary",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "THE ASCENSION",
+      "image": "tier_s.png",
+      "start": 2314,
+      "end": 2470,
+      "startFrame": 2314,
+      "endFrame": 2470
+    },
+    {
+      "id": "scene7_outro_cta",
+      "tier": "S",
+      "score": "10",
+      "activeScore": "10",
+      "activeTier": "S",
+      "label": "POTENTIAL AI",
+      "image": "tier_s.png",
+      "start": 2470,
+      "end": 2627,
+      "startFrame": 2470,
+      "endFrame": 2627
+    }
+  ]
+}
