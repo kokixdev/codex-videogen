@@ -8,8 +8,8 @@ import { createServer } from 'vite';
 
 const project = fileURLToPath(new URL('.', import.meta.url));
 const qa = 'C:/Users/myoun/Desktop/codex-videogen/work/push-ups-365-days-qa';
-const output = join(project, 'musclemaxx-push-ups-365-days.mp4');
 const [source = join(project, 'charlie.mp3'), option] = process.argv.slice(2);
+const output = option && option !== '--qa' ? option : join(project, 'musclemaxx-push-ups-365-days.mp4');
 
 const frameRate = 30;
 const { duration } = JSON.parse(await readFile(join(project, 'timing.json'), 'utf8'));
@@ -32,7 +32,7 @@ try {
   });
   await page.goto(new URL('index.html?capture', server.resolvedUrls.local[0]).href);
   await page.waitForFunction(() => typeof window.getFullFrame === 'function');
-  const checkpoints = [.2,1,1.6,3.8,5.7,8.9,11,14.7,17,19,22,25.7,26.6,30,33,36.8,38.5];
+  const checkpoints = [.2,1.57,1.63,1.68,1.74,1.81,4.42,4.85,5.25,5.6,5.83,7.37,7.4,9.65,10.5,12.39,12.43,14.1,18.75,18.82,20.4,21.1,23.44,23.49,25.7,26.6,28.26,28.31,31.1,34.7,34.75,38.5];
   const samples = await page.evaluate(times => times.map(window.getFullFrame), checkpoints);
   for (const [i, sample] of samples.entries()) {
     const name = 'sample-' + String(i).padStart(2, '0') + '.jpg';

@@ -7,13 +7,13 @@ export function createStudio(scene, width, height) {
   renderer.setSize(width, height);
   renderer.setClearColor(0, 0);
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.16;
+  renderer.toneMappingExposure = 1.04;
   const lighting = new THREE.Group();
-  lighting.add(new THREE.HemisphereLight(0xeaf4ff, 0x747b8a, 1.72));
+  lighting.add(new THREE.HemisphereLight(0xeaf4ff, 0x566581, 0.95));
   for (const [color, power, x, y, z] of [
-    [0xfff2ed, 2.38, 3, 6, 4],
-    [0xd3e7ff, 2.9, -3, 4, -4],
-    [0xffffff, 1.16, -4, 1.7, 5],
+    [0xfff4ea, 2.8, 2.8, 6, 3.6],
+    [0xbad7ff, 2.0, -3, 3.5, -4],
+    [0xe1ecff, 0.5, -4, 2, 5],
   ]) {
     const light = new THREE.DirectionalLight(color, power);
     light.position.set(x, y, z);
@@ -21,6 +21,32 @@ export function createStudio(scene, width, height) {
   }
   scene.add(lighting);
   return renderer;
+}
+
+export function addFloorShadows(scene, renderer, mannequin) {
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
+  const key = scene.children.flatMap(child => child.children)
+    .find(light => light.isDirectionalLight);
+  key.castShadow = true;
+  key.shadow.mapSize.set(512, 512);
+  key.shadow.camera.left = -3.4;
+  key.shadow.camera.right = 3.4;
+  key.shadow.camera.top = 2.7;
+  key.shadow.camera.bottom = -2.7;
+  key.shadow.camera.far = 14;
+  key.shadow.normalBias = 0.018;
+  key.shadow.radius = 3;
+  mannequin.traverse(object => {
+    if (object.isMesh) object.castShadow = true;
+  });
+  const floor = new THREE.Mesh(
+    new THREE.PlaneGeometry(15, 15),
+    new THREE.ShadowMaterial({ opacity: 0.48 }),
+  );
+  floor.rotation.x = -Math.PI / 2;
+  floor.receiveShadow = true;
+  scene.add(floor);
 }
 
 export function createBackdrop(W, H) {
@@ -66,10 +92,10 @@ export function compositeMannequin(ctx, source) {
   ctx.save();
   ctx.globalCompositeOperation = 'screen';
   ctx.filter = 'blur(' + (6.4 * scale) + 'px)';
-  ctx.globalAlpha = .24;
+  ctx.globalAlpha = .10;
   ctx.drawImage(source, 0, 0);
   ctx.filter = 'blur(' + (1.65 * scale) + 'px)';
-  ctx.globalAlpha = .20;
+  ctx.globalAlpha = .12;
   ctx.drawImage(source, 0, 0);
   ctx.restore();
   ctx.drawImage(source, 0, 0);

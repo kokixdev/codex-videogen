@@ -1,0 +1,22 @@
+{
+  "name": "skils-post-one-push-ups",
+  "version": "1.0.0",
+  "description": "Editable Three.js recreation of the Post 1 push-up progression",
+  "scripts": {
+    "dev": "vite --open /full.html",
+    "render": "node render.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.3.0",
+    "@fontsource/patua-one": "^5.3.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "vite": "^8.3.8"
+  }
+}

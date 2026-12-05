@@ -13,9 +13,9 @@ export function createMannequin() {
   const white = paint(0xe9eff7, 0.43);
   const inset = paint(0xb1b9c7);
   const pinWhite = paint(0xe3e9f2);
-  const coral = paint(0xf47d56, 0.49);
-  const warmInset = paint(0xd16449);
-  const pinCoral = paint(0xec805d);
+  const blue = paint(0x399bff, 0.49);
+  const blueInset = paint(0x2671bc);
+  const pinBlue = paint(0x399bff);
 
   function mesh(geometry, material) {
     const object = new THREE.Mesh(geometry, material);
@@ -64,11 +64,11 @@ export function createMannequin() {
   const arms = [-1, 1].map(sign => ({
     sign,
     socket: oval(white, [0.157, 0.149, 0.104]),
-    upper: mesh(capsule(0.116, 0.596), coral),
-    lower: mesh(capsule(0.100, 0.54), coral),
-    hand: oval(coral, [0.160, 0.102, 0.122]),
-    shoulderPin: hinge(0.078, warmInset, pinCoral),
-    elbowPin: hinge(0.066, warmInset, pinCoral),
+    upper: mesh(capsule(0.116, 0.596), blue),
+    lower: mesh(capsule(0.100, 0.54), blue),
+    hand: oval(blue, [0.160, 0.102, 0.122]),
+    shoulderPin: hinge(0.078, blueInset, pinBlue),
+    elbowPin: hinge(0.066, blueInset, pinBlue),
     thigh: mesh(capsule(0.137, 0.62), white),
     shin: mesh(capsule(0.120, 0.596), white),
     kneePin: hinge(0.055, inset, pinWhite),

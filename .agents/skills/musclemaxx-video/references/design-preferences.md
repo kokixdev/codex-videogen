@@ -4,11 +4,11 @@ The approved [Forearm Finisher](../../../../apps/MuscleMaxx/Videos/forearm-four/
 
 ## Carry across episodes
 
-- **Mascot.** Use the [blue character reference](../../../../apps/MuscleMaxx/character/character.jpeg) in ImageGen. Preserve the smooth faceless head, cobalt body, and recognizable proportions. Adapt pose, crop, apparel, and environment to the script. Ask for true transparency on composited character assets.
+- **Mascot.** Use the [blue character reference](../../../../apps/MuscleMaxx/character/character.jpeg) in ImageGen. Preserve the smooth head silhouette, cobalt body, and recognizable proportions. For Muscle Man mascot episodes, use a minimal mask-like face with flat white eye shapes or a simple closed-eye crease. Omit pupils, irises, and rendered eyeballs. Use eye shape, small mouth changes, head angle, and sweat to show emotion. Generate matching expressions in front, three-quarter, and side views from a single approved face reference. Add sweat beads only where the action calls for exertion. Adapt pose, crop, apparel, and environment to the script. Ask for true transparency on composited character assets.
 - **Anatomy.** Use ImageGen to integrate muscle color and fibers into the character art. Check the visible muscle region and exercise position against the intended training cue. Make highlights legible at phone size.
 - **Callouts.** Favor hand-drawn marker strokes that reveal around the target as it is mentioned. Keep them registered to the intended body part through motion. Change placement, color, and shape to suit the scene.
 - **Narration.** Use ElevenLabs **Charlie - Deep, Confident, Energetic**. The approved take used Eleven v4, stability 50, and similarity 75. Time the edit to the actual read.
-- **Motion and sound.** Favor smooth, anchored exercise motion and sparse accents. In seated exercises, keep the character and bench fixed while the working joint and weights move. Let the voice lead a quiet music bed.
+- **Motion and sound.** For Muscle Man mascot episodes, use quick up/down pose cuts for exercise beats and about two frames for entrances. Hold each pose long enough to read and keep the equipment registered across cuts. Favor sparse audio accents. In seated exercises, keep the character and bench fixed while the working joint and weights move. Let the voice lead a quiet music bed.
 - **CTA.** Use **“Comment MuscleMaxx”** when the approved script calls for a keyword comment. Match the spoken and on-screen wording.
 
 ## Vary with the story
