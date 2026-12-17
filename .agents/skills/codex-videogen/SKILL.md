@@ -16,6 +16,7 @@ From the root, run `python scripts/studio.py catalog <app> --json`, then start w
 - **Make a glowy split-screen weight progression short:** Use [MuscleMaxx Weight Progression](../musclemaxx-weight-progression/SKILL.md) for the continuous Three.js stickman, example exercises, synchronized weight cues, and keyframe checks.
 - **Make a MuscleMaxx stickman short:** Use [MuscleMaxx Stickman](../musclemaxx-stickman/SKILL.md) for gym “what if” scripts and Three.js videos with the white-and-blue mannequin, Charlie narration, and a MuscleMaxx CTA.
 - **Work on MuscleMaxx:** Use the sibling [MuscleMaxx video skill](../musclemaxx-video/SKILL.md) to pitch ideas, develop scripts and visual plans, and produce approved videos.
+- **Make or revise a 3D episode for a 30-day series:** Use the [Three.js day-series workflow](../threejs-day-series/SKILL.md) for frame-matched motion, character detail, and verified WebGL output.
 - **Work on the Marlon Glow-Up series:** Read the [Glow-Up production guide](../../../apps/potential-ai/projects/glowup-30-days/README.md). Use [script generation](../glowup-script-generator/SKILL.md) or the [animation engine](../glowup-animation-engine/SKILL.md) as needed.
 - **Edit a celebrity face-analysis video:** Use the sibling [celebrity-face-analysis-video](../celebrity-face-analysis-video/SKILL.md).
 

@@ -30,6 +30,7 @@ APPS = {
             "rankings": "potential-ai-ranking-video-generator",
             "face-analysis": "celebrity-face-analysis-video",
             "slides": "potential-ai-slideshow-generator",
+            "threejs-day-series": "threejs-day-series",
             "marlon-script": "glowup-script-generator",
             "marlon-animation": "glowup-animation-engine",
         },
@@ -47,6 +48,9 @@ GUIDES = (
     "remotion/README.md",
     "remotion/legacy/README.md",
     ".agents/skills/codex-videogen/SKILL.md",
+    ".agents/skills/threejs-day-series/SKILL.md",
+    ".agents/skills/threejs-day-series/references/workflow.md",
+    "engine/day-series-webgl/README.md",
     ".agents/skills/musclemaxx-video-production/references/asset-map.md",
 )
 LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)(?:\s+[^)]*)?\)")

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex VideoGen / Motion study</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { width: 100%; height: 100%; margin: 0; background: #000; overflow: hidden; }
+  body { color: #e4f9f8; font-family: Arial, sans-serif; }
+  #stage, #stage canvas, #overlay, #graphic, #black { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #stage canvas { display: block; }
+  #overlay, #graphic, #black { pointer-events: none; }
+  #graphic { background: transparent; }
+  #overlay { background: linear-gradient(180deg,#070e19a8 0%,transparent 22%,transparent 68%,#0a131bcc 84%,#070d16 100%); }
+  .top { margin: 8.7vw 6.6vw 0; display: flex; justify-content: space-between; border-bottom: 1px solid #acc8ce66; padding-bottom: 3.3vw; }
+  .eyebrow { font: 700 2.55vw/1.1 monospace; letter-spacing: .17em; color: #9ed5da; }
+  .index { color: #f7bb80; }
+  .marker { position: absolute; right: 6.6vw; top: 16vw; font: 600 2.1vw monospace; color: #8ca6ad; letter-spacing: .1em; }
+  #caption { position: absolute; left: 6.6vw; right: 6.6vw; bottom: 12.2vw; }
+  #note { color: #f7bb80; }
+  #title { font-size: 11.2vw; line-height: .96; letter-spacing: -.073em; margin: 2.15vw 0 0; font-weight: 900; }
+  .footer { position: absolute; left: 6.6vw; right: 6.6vw; bottom: 4.1vw; color: #94a8b4;
+    border-top: 1px solid #acc8ce45; padding-top: 2.4vw; font: 500 2.15vw/1 monospace; letter-spacing: .11em;
+    display: flex; justify-content: space-between; }
+  #black { background: #000; }
+</style>
+<script type="importmap">{ "imports": { "three": "/three.module.js" } }</script>
+<div id="stage"></div>
+<canvas id="graphic"></canvas>
+<div id="overlay">
+  <div class="top"><span class="eyebrow">FRAME LAB</span><span class="eyebrow index">STUDY / <span id="index">01</span></span></div>
+  <span class="marker">MOTION SERIES</span>
+  <div id="caption"><div id="note" class="eyebrow"></div><h1 id="title"></h1></div>
+  <div class="footer"><span>VIDEOGEN / WEBGL</span><span>60 FPS / 9:16</span></div>
+</div>
+<div id="black" hidden></div>
+<script type="module" src="/scene.mjs"></script>
+</html>

@@ -68,6 +68,8 @@ class StudioTests(unittest.TestCase):
         self.assertEqual(entry["id"], "potential-ai")
         self.assertIn("apps/potential-ai/projects/glowup-30-days", entry["projects"])
         self.assertTrue((ROOT / entry["workflows"]["new-video"]).is_file())
+        self.assertTrue((ROOT / entry["workflows"]["threejs-day-series"]).is_file())
+        self.assertTrue((ROOT / entry["workflows"]["marlon-animation"]).is_file())
 
 
 if __name__ == "__main__":
