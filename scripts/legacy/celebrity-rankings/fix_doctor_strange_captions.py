@@ -41,8 +41,8 @@ with open(src_file, 'w', encoding='utf-8') as f:
     json.dump(blocks, f, indent=2)
 
 # Also copy to video 16 folder
-archive_file = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\video 16 - doctor strange\captions.json'
-archive_file2 = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\video 16 - doctor strange\doctor_strangeRankingCaptions.json'
+archive_file = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\video 16 - doctor strange\captions.json'
+archive_file2 = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\video 16 - doctor strange\doctor_strangeRankingCaptions.json'
 with open(archive_file, 'w', encoding='utf-8') as f:
     json.dump(blocks, f, indent=2)
 with open(archive_file2, 'w', encoding='utf-8') as f:

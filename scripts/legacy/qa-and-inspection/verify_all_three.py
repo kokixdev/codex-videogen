@@ -1,7 +1,7 @@
 import subprocess, json, os
 
 ffmpeg_probe = r'C:\Users\myoun\Desktop\codex-videogen\tools\ffmpeg\bin\ffprobe.exe'
-base = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank'
+base = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank'
 
 videos = [
     ('Video 1 (Marlon AI Model)', os.path.join(base, 'video 1', 'final_render.mp4')),

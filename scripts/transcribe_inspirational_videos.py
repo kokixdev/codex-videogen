@@ -4,7 +4,7 @@ import tempfile
 
 root = r"C:\Users\myoun\Desktop\codex-videogen"
 python = os.path.join(root, r"voice\.venv\Scripts\python.exe")
-insp_dir = os.path.join(root, r"apps\Potential AI\Inspiration\world.wide.story")
+insp_dir = os.path.join(root, r"apps\potential-ai\inspiration\world.wide.story")
 
 files = [
     "01 - Did you know that about mount everest？ #storytime #animation    [7533604609361743126].mp4",

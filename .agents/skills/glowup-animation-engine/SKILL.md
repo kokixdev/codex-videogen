@@ -23,11 +23,11 @@ Every single episode, scene, and asset generation MUST strictly execute the **4 
 +---------------------------------------------------------------------------------------------------+
 ```
 
-Detailed technical modules are maintained in [`references/`](file:///C:/Users/myoun/Desktop/codex-videogen/.agents/skills/glowup-animation-engine/references/):
-- 🏛️ [Stage 1: Environment Architecture](file:///C:/Users/myoun/Desktop/codex-videogen/.agents/skills/glowup-animation-engine/references/stage1-environment-architecture.md)
-- 👤 [Stage 2: Character Construction & Anatomy](file:///C:/Users/myoun/Desktop/codex-videogen/.agents/skills/glowup-animation-engine/references/stage2-character-rigging.md)
-- 🏃 [Stage 3: Character Kinematics & Motion](file:///C:/Users/myoun/Desktop/codex-videogen/.agents/skills/glowup-animation-engine/references/stage3-motion-kinematics.md)
-- 💡 [Stage 4: Lighting, Atmosphere & Camera](file:///C:/Users/myoun/Desktop/codex-videogen/.agents/skills/glowup-animation-engine/references/stage4-lighting-cinematography.md)
+Detailed technical modules are maintained in [`references/`](references/):
+- 🏛️ [Stage 1: Environment Architecture](references/stage1-environment-architecture.md)
+- 👤 [Stage 2: Character Construction & Anatomy](references/stage2-character-rigging.md)
+- 🏃 [Stage 3: Character Kinematics & Motion](references/stage3-motion-kinematics.md)
+- 💡 [Stage 4: Lighting, Atmosphere & Camera](references/stage4-lighting-cinematography.md)
 
 ---
 

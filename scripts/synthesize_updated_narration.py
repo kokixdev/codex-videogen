@@ -8,7 +8,7 @@ from faster_whisper import WhisperModel
 
 SCRIPT_DIR = r"C:\Users\myoun\Desktop\codex-videogen\scripts"
 MODELS_DIR = r"C:\Users\myoun\Desktop\codex-videogen\engine\models"
-OUTPUT_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story"
+OUTPUT_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story"
 REMOTION_PUBLIC = r"C:\Users\myoun\Desktop\codex-videogen\remotion\public\potential-ai-story"
 REMOTION_ISOLATED = r"C:\Users\myoun\Desktop\codex-videogen\remotion\public_isolated\potential-ai-story"
 WORDS_JSON = r"C:\Users\myoun\Desktop\codex-videogen\remotion\src\potentialAIStoryWords.json"

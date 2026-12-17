@@ -9,8 +9,8 @@ Use this skill for new or revised short-form face-analysis videos in the `celebr
 
 ## Project defaults
 
-- Work in `C:/Users/myoun/Desktop/codex-videogen/apps/Potential AI/Ready to Post Videos/celebrity-face-analysis`. Each finished episode belongs in its own `Post N` folder; use Post 1 as the implementation reference.
-- Use the existing Remotion project at `C:/Users/myoun/Desktop/codex-videogen/remotion` unless the user names a different build setup.
+- Work in `apps/potential-ai/projects/<slug>/` and deliver to `apps/potential-ai/exports/celebrity-face-analysis/`. Each finished episode belongs in its own `Post N` folder; use approved local Post 1 material if available.
+- Use the existing Remotion project at `remotion/` unless the user names a different build setup.
 - Default to vertical 9:16, 720 × 1280, 30 fps; follow any explicit output spec in the request.
 - Read [the design system](references/design-system.md) for the approved palette, portrait treatment, cards, typography, framing, and motion.
 - Read [the idea and script questionnaire](references/ideation-questionnaire.md) when developing a new episode or changing its narrative.

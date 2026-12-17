@@ -22,7 +22,7 @@ wav_16k_path = os.path.join(output_dir, 'audio_16k.wav')
 captions_path = os.path.join(base_dir, r'remotion\src\brad_pittRankingCaptions.json')
 timing_path = os.path.join(base_dir, r'remotion\src\brad_pittRankingTiming.json')
 
-archive_dir = os.path.join(base_dir, r'apps\Potential AI\Ready to Post Videos\glowup-rank\video 18 - brad pitt')
+archive_dir = os.path.join(base_dir, r'apps\potential-ai\exports\glowup-rank\video 18 - brad pitt')
 
 paragraphs = [
     "Could Brad Pitt reach the undisputed pinnacle of 90s shredded looksmaxxing aesthetics?",

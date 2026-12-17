@@ -6,7 +6,7 @@ Generates:
 3. Local Faster-Whisper word-level alignments (captions.json and timing.json).
 4. Remotion TSX components with non-overlapping callout layout, character names below cards, and styled subtitles.
 5. Registration in Root.tsx.
-6. Self-contained ready-to-post archive directories under apps/Potential AI/Ready to Post Videos/glowup-rank/.
+6. Self-contained ready-to-post archive directories under apps/potential-ai/exports/glowup-rank/.
 7. Update standing_quota_scheduler.py to manage the entire 40-video roster.
 """
 

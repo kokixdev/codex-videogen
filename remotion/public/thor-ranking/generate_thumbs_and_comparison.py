@@ -2,7 +2,7 @@ import os
 from PIL import Image
 
 pub_dir = r"C:\Users\myoun\Desktop\codex-videogen\remotion\public\thor-ranking"
-assets_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\video 9 - thor\assets"
+assets_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\video 9 - thor\assets"
 os.makedirs(assets_dir, exist_ok=True)
 
 tiers = ['tier_d.png', 'tier_c.png', 'tier_b.png', 'tier_a.png', 'tier_s.png']

@@ -11,7 +11,7 @@ voices_path = r'C:\Users\myoun\Desktop\codex-videogen\remotion\work\kokoro-model
 ffmpeg_exe = r'C:\Users\myoun\Desktop\codex-videogen\tools\ffmpeg\bin\ffmpeg.exe'
 whisper_model_path = r'C:\Users\myoun\Desktop\codex-videogen\engine\models\whisper-base.en'
 
-day5_dir = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup 30 days\Day 5 - Episode 05 (Story Day 26 - The Dental Plaque Scrub)'
+day5_dir = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-30-days\Day 5 - Episode 05 (Story Day 26 - The Dental Plaque Scrub)'
 out_dir = os.path.join(day5_dir, 'audio')
 os.makedirs(out_dir, exist_ok=True)
 remotion_public_dir = r'C:\Users\myoun\Desktop\codex-videogen\remotion\public\glowupDay26'

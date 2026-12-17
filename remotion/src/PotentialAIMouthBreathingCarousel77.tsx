@@ -43,7 +43,7 @@ const QuickInsight: React.FC = () => <Paper><Header/>
 </Paper>;
 
 const StructuralMechanism: React.FC = () => <Paper><Header/>
-  <Title top={250} size={94} width={610}><div>STRUCTURAL</div><div>MECHANISM</div></Title>
+  <Title top={250} size={94}><div>STRUCTURAL</div><div>MECHANISM</div></Title>
   <Img src={asset('skull-tongue.png')} style={{position: 'absolute', zIndex: 3, top: 225, right: 18, width: 440, height: 460, objectFit: 'contain'}} />
   <Block top={745} width={930} size={40}>Your <span style={{color: red}}>MAXILLA</span> develops in response to tongue pressure.</Block>
   <Block top={925} width={930} size={40}>Nasal breathing keeps the tongue on the roof of the mouth.</Block>
@@ -54,7 +54,7 @@ const StructuralMechanism: React.FC = () => <Paper><Header/>
 </Paper>;
 
 const NitricOxide: React.FC = () => <Paper><Header/>
-  <Title top={260} size={94} width={630}><div>NITRIC OXIDE</div><div>EFFECT</div></Title>
+  <Title top={260} size={94}><div>NITRIC OXIDE</div><div>EFFECT</div></Title>
   <Img src={asset('nitric-oxide-airway.png')} style={{position: 'absolute', zIndex: 3, top: 250, right: 16, width: 430, height: 475, objectFit: 'contain'}} />
   <Block top={745} width={940} size={38}>The nose produces <span style={{color: red}}>NITRIC OXIDE.</span> The mouth does not. It opens blood vessels, improves oxygen delivery, and supports cellular health. Mouth breathers bypass this entirely.</Block>
   <Block top={1085} width={940} size={38}>Less nitric oxide means reduced oxygen efficiency at the cellular level.</Block>
@@ -64,7 +64,7 @@ const NitricOxide: React.FC = () => <Paper><Header/>
 </Paper>;
 
 const SleepDestruction: React.FC = () => <Paper><Header/>
-  <Title top={245} size={96} width={640}><div>SLEEP</div><div>DESTRUCTION</div></Title>
+  <Title top={245} size={96}><div>SLEEP</div><div>DESTRUCTION</div></Title>
   <Block top={565} width={565} size={37}>Mouth breathing collapses the airway during sleep.</Block>
   <Block top={770} width={565} size={37}>This fragments sleep architecture — deep sleep drops.</Block>
   <Block top={1000} width={565} size={37}>Deep sleep is when <span style={{color: red}}>GROWTH HORMONE</span> peaks.</Block>

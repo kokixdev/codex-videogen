@@ -18,7 +18,7 @@ for comp_id, pub_fld, folder in JOBS:
     
     cmd = [
         "node",
-        os.path.join(REMOTION_DIR, "render_celebrity_video_and_stills.mjs"),
+        os.path.join(REMOTION_DIR, "legacy", "render_celebrity_video_and_stills.mjs"),
         comp_id,
         pub_fld,
         folder

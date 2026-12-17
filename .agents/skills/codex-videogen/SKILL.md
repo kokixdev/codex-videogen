@@ -5,7 +5,7 @@ description: Work in the Codex Video Studio project to produce or edit app video
 
 # Codex Video Studio
 
-Start at the project root and use the existing app's conventions under `apps/`. Keep app assets and ready-to-post exports with the app. Independent Story Video Engine projects can live in `renders/<slug>/`.
+From the root, run `python scripts/studio.py catalog <app> --json`, then start with [MuscleMaxx](../../../apps/musclemaxx/README.md) or [Potential AI](../../../apps/potential-ai/README.md). Keep editable projects in the app's `projects/`, final media in its ignored `exports/`, and transient previews under `work/`.
 
 ## Choose the workflow
 
@@ -16,8 +16,8 @@ Start at the project root and use the existing app's conventions under `apps/`. 
 - **Make a glowy split-screen weight progression short:** Use [MuscleMaxx Weight Progression](../musclemaxx-weight-progression/SKILL.md) for the continuous Three.js stickman, example exercises, synchronized weight cues, and keyframe checks.
 - **Make a MuscleMaxx stickman short:** Use [MuscleMaxx Stickman](../musclemaxx-stickman/SKILL.md) for gym “what if” scripts and Three.js videos with the white-and-blue mannequin, Charlie narration, and a MuscleMaxx CTA.
 - **Work on MuscleMaxx:** Use the sibling [MuscleMaxx video skill](../musclemaxx-video/SKILL.md) to pitch ideas, develop scripts and visual plans, and produce approved videos.
-- **Work on the Marlon Glow-Up series:** Read the [Glow-Up production guide](../../../apps/Potential%20AI/Ready%20to%20Post%20Videos/glowup%2030%20days/production-guide.md). Use [script generation](../glowup-script-generator/SKILL.md) or the [animation engine](../glowup-animation-engine/SKILL.md) as needed.
+- **Work on the Marlon Glow-Up series:** Read the [Glow-Up production guide](../../../apps/potential-ai/projects/glowup-30-days/README.md). Use [script generation](../glowup-script-generator/SKILL.md) or the [animation engine](../glowup-animation-engine/SKILL.md) as needed.
 - **Edit a celebrity face-analysis video:** Use the sibling [celebrity-face-analysis-video](../celebrity-face-analysis-video/SKILL.md).
 
-Use `scripts/` for maintained launchers, `engine/` for reusable production code, and `work/<slug>-qa/` for previews and verification frames. Sample meaningful scenes and review representative frames before the final render. Keep the finished export in the existing app's output location or under `renders/<slug>/` for standalone projects.
+Use `scripts/` for maintained launchers, `engine/` for reusable production code, and `work/<slug>-qa/` for previews and verification frames. Sample meaningful scenes and review representative frames before the final render. Run `python scripts/studio.py check` for a repository-only check. Keep the finished export in the app’s ignored `exports/` or under `renders/<slug>/` for standalone renders.
 

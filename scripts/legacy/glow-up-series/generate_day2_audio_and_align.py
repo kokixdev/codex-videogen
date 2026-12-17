@@ -11,7 +11,7 @@ voices_path = r'C:\Users\myoun\Desktop\codex-videogen\remotion\work\kokoro-model
 ffmpeg_exe = r'C:\Users\myoun\Desktop\codex-videogen\tools\ffmpeg\bin\ffmpeg.exe'
 whisper_model_path = r'C:\Users\myoun\Desktop\codex-videogen\engine\models\whisper-base.en'
 
-out_dir = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup 30 days\Day 2 - Episode 02 (Story Day 29 - The Shower)\audio'
+out_dir = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-30-days\Day 2 - Episode 02 (Story Day 29 - The Shower)\audio'
 os.makedirs(out_dir, exist_ok=True)
 remotion_public_dir = r'C:\Users\myoun\Desktop\codex-videogen\remotion\public\glowupDay29'
 os.makedirs(remotion_public_dir, exist_ok=True)
@@ -92,7 +92,7 @@ for seg in segments:
     seg_idx += 1
 
 # Save timing json in Day 2 folder and in remotion/src/glowup30days
-timing_day2 = os.path.join(r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup 30 days\Day 2 - Episode 02 (Story Day 29 - The Shower)', 'glowupDay29Timing.json')
+timing_day2 = os.path.join(r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-30-days\Day 2 - Episode 02 (Story Day 29 - The Shower)', 'glowupDay29Timing.json')
 timing_remotion = r'C:\Users\myoun\Desktop\codex-videogen\remotion\src\glowup30days\glowupDay29Timing.json'
 
 with open(timing_day2, 'w', encoding='utf-8') as f:

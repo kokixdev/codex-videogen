@@ -617,7 +617,7 @@ def render_and_package_celeb(celeb):
     log(f"--> Triggering render for {c_comp} ({c_folder})...")
     render_cmd = [
         "node",
-        os.path.join(REMOTION_DIR, "render_celebrity_video_and_stills.mjs"),
+        os.path.join(REMOTION_DIR, "legacy", "render_celebrity_video_and_stills.mjs"),
         c_comp,
         f"{c_id}-ranking",
         c_folder

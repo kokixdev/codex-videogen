@@ -1,6 +1,6 @@
 import json
 
-data = json.load(open(r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\words_60s.json", encoding="utf-8"))
+data = json.load(open(r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\words_60s.json", encoding="utf-8"))
 words = data["words"]
 print("Total words:", len(words))
 print("Start:", words[0])

@@ -8,7 +8,7 @@ const scriptPath = fileURLToPath(import.meta.url);
 const scriptDir = path.dirname(scriptPath);
 const remotionRoot = path.resolve(scriptDir, '..');
 const entryPoint = path.join(remotionRoot, 'src', 'koki30days', 'entry.tsx');
-const outputDir = 'C:/Users/myoun/Desktop/codex-videogen/apps/Potential AI/Ready to Post Videos/30 day koki looksmax/renders';
+const outputDir = 'C:/Users/myoun/Desktop/codex-videogen/apps/potential-ai/exports/30 day koki looksmax/renders';
 const chrome = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const variantJobs = [
   {id: 'KokiConceptCozy', file: 'koki-option-01-cozy.png'},

@@ -12,7 +12,7 @@ This skill automates and standardizes the creation of viral, retention-engineere
 ## 🎭 The Narrative Bible & Universal Canon
 
 > [!IMPORTANT]
-> All video implementations and scene animations derived from these scripts MUST strictly execute the **4-Stage Production Pipeline** codified in [`glowup-animation-engine`](file:///C:/Users/myoun/Desktop/codex-videogen/.agents/skills/glowup-animation-engine/SKILL.md):
+> All video implementations and scene animations derived from these scripts MUST strictly execute the **4-Stage Production Pipeline** codified in [`glowup-animation-engine`](../glowup-animation-engine/SKILL.md):
 > 1. **Stage 1 (Environment):** Perfect the surroundings, 3-tier horizon, marble vanity counter, gooseneck faucet, soap, toothbrush cup, and under-sink plumbing before character action.
 > 2. **Stage 2 (Character):** 3-joint FK arms (`ArticulatedArm.tsx`), volumetric cartoon knuckles, cylindrical gold bands (no floating blocks), tube socks stay on.
 > 3. **Stage 3 (Kinematics):** Calibrated FK angles, continuous breathing loop, smooth gesture blending (zero snaps), active physical comedy every 3-4s.

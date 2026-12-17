@@ -1,6 +1,6 @@
 import json
 
-data = json.load(open(r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\words_v2.json", encoding="utf-8"))
+data = json.load(open(r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\words_v2.json", encoding="utf-8"))
 words = data["words"]
 total_dur = 151.425
 
@@ -59,4 +59,4 @@ for s in timeline:
     dur = round(s["end"] - s["start"], 2)
     print(f"{s['id']:28} | {s['start']:6.2f}s -> {s['end']:6.2f}s ({dur}s) | file: {s['file']}")
 
-open(r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\timeline_v3.json", "w", encoding="utf-8").write(json.dumps(timeline, indent=2))
+open(r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\timeline_v3.json", "w", encoding="utf-8").write(json.dumps(timeline, indent=2))

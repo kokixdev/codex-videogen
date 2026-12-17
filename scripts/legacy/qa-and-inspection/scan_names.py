@@ -1,7 +1,7 @@
 import os
 import re
 
-base_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank"
+base_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank"
 
 for folder in sorted(os.listdir(base_dir)):
     tsx_path = os.path.join(base_dir, folder, "Composition.tsx")

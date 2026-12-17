@@ -2,7 +2,7 @@
 
 ## Start from an editable example
 
-Run `scripts/New-VideoProject.ps1 -Post 1 -Destination <new project path>`. The selected post brings its own exact rig, environment, font and license, palette, compositor, timing, and editable audio tracks. The attached effects track and narration are examples for that post. Replace them when producing a different video.
+From the repo root, run `python scripts/studio.py new musclemaxx <slug> --from-post 1`. The skill’s `scripts/New-VideoProject.ps1 -Post 1 -Destination <new project path>` remains available. The selected post brings its own exact rig, environment, font and license, palette, compositor, timing, and editable audio tracks. A clean checkout includes the editable timing and source. Supply any untracked effects, narration, or mix locally. Replace them when producing a different video.
 
 From `source`, run `npm ci` and `npm run dev` for a preview. With Chrome and FFmpeg available, `npm run render` writes the MP4. The 540 × 960 composition is rendered as a 720 × 1280 MP4 at 30 fps.
 
@@ -24,7 +24,7 @@ When revoicing a mixed reference, separate speech from background and effects, k
 
 Decode the finished export and probe dimensions, FPS, frame count, and audio duration. Check the final file after muxing. Templates that expose `node render.mjs --check-head` use the same projected framing as the final render. Review selected frames visually even when that check passes. Deliver the final MP4, editable project, and timed transcript.
 
-`nUse scripts/Mix-Soundtrack.ps1 with the aligned WAVs and final duration to reproduce the approved compression, background ducking, and AAC mix.
+Use `scripts/Mix-Soundtrack.ps1` with the aligned WAVs and final duration to reproduce the approved compression, background ducking, and AAC mix.
 
 For examples with config.json, author the camera and graphics as shot rows and cue arrays there. For earlier individually keyed examples, adjust timeline.js. Treat times as seconds, convert a time to a capture frame using the 30 fps clock, and keep each timeline's total frame count and audio trim in agreement. When the final CTA extends the hold, freeze the final 3D pose while letting captions continue to advance.
 

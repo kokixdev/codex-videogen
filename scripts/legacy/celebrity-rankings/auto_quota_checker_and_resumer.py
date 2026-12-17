@@ -2,7 +2,7 @@
 Automated Quota Checker and Pipeline Resumer for Looksmaxxing Videos.
 Checks quota status, generates images for remaining celebrities (Captain America, Thor,
 Black Widow, Spider-Man, Thomas Shelby, Superman), processes assets, renders Remotion
-videos + stills, and packages all files into apps/Potential AI/Ready to Post Videos/glowup-rank/.
+videos + stills, and packages all files into apps/potential-ai/exports/glowup-rank/.
 """
 
 import os
@@ -77,7 +77,7 @@ def run_render_and_package(celeb_id, comp_name, folder_name):
     log(f"Rendering {comp_name} for {folder_name}...")
     render_cmd = [
         "node",
-        os.path.join(REMOTION_DIR, "render_celebrity_video_and_stills.mjs"),
+        os.path.join(REMOTION_DIR, "legacy", "render_celebrity_video_and_stills.mjs"),
         comp_name,
         f"{celeb_id}-ranking",
         folder_name

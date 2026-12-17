@@ -3,8 +3,8 @@ import {
   AbsoluteFill, Audio, Composition, Easing, Img, interpolate, registerRoot,
   Sequence, spring, staticFile, useCurrentFrame, useVideoConfig,
 } from 'remotion';
-import timeline from '../../apps/MuscleMaxx/Videos/forearm-four/production/timeline.json';
-import charlieTimeline from '../../apps/MuscleMaxx/Videos/forearm-four/production/timeline-charlie.json';
+import timeline from '../../apps/musclemaxx/projects/forearm-four/production/timeline.json';
+import charlieTimeline from '../../apps/musclemaxx/projects/forearm-four/production/timeline-charlie.json';
 
 type Word = {text: string; from: number; to: number};
 type Scene = {

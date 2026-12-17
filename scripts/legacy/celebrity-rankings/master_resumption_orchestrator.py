@@ -68,7 +68,7 @@ def render_and_package(celeb_id, comp_name, folder_name):
     # 1. Render Video and Stills
     render_cmd = [
         "node",
-        os.path.join(REMOTION_DIR, "render_celebrity_video_and_stills.mjs"),
+        os.path.join(REMOTION_DIR, "legacy", "render_celebrity_video_and_stills.mjs"),
         comp_name,
         f"{celeb_id}-ranking",
         folder_name

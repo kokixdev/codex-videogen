@@ -3,8 +3,8 @@ param(
     [Parameter(Mandatory=$true)][string]$Destination
 )
 $ErrorActionPreference = 'Stop'
-$skill = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
-$source = Join-Path $skill "assets/posts/Post $Post"
+$root = (Resolve-Path (Join-Path $PSScriptRoot '../../../..')).Path
+$source = Join-Path $root ("apps/musclemaxx/templates/posts/post-{0:D2}" -f $Post)
 $resolved = [IO.Path]::GetFullPath($Destination)
 if (Test-Path -LiteralPath $resolved) { throw "Choose a new project folder: $resolved" }
 foreach ($file in Get-ChildItem -LiteralPath $source -Recurse -File) {

@@ -1,52 +1,38 @@
-**/node_modules/
-voice/.venv/
-cache/
-engine/vendor/
-engine/models/
-engine/sfx/
-renders/
-*.log
-__pycache__/
-*.py[cod]
+# Generated media, deliveries, QA, and downloads
+/renders/
+/work/
+/cache/
+/apps/*/exports/
+/apps/*/inspiration/
+/apps/Output/
+Ready to Post Videos/
+Inspiration/
+*.[lL][oO][gG]
 *.part
-.env.local
-tools/rea-video/.venv/
-cache/rea-video/
-work/rea-analysis/
-work/qa/
-work/*-qa/
-work/*-inspect/
-work/*-inspection/
-**/*.egg-info/
-
-to delete/
-
-
-# Local runtimes, dependencies, and build output
-/.remotion/
-/tools/ffmpeg/
-/tools/node/
-/tools/python/
-.venv/
-.venv-*/
-dist/
-.pnpm-store/
+/remotion/latest_bundle.txt
 /remotion/out[0-9]*/
 /remotion/output_stills/
 /remotion/public-render*/
 /remotion/work/
-/apps/Output/
-Ready to Post Videos/
-Inspiration/
+to delete/
 
-# Scratch workspace and standalone render artifacts
-/work/*
-!/work/cleanup-review/
-/work/cleanup-review/*
-!/work/cleanup-review/README.md
-!/renders/
-/renders/*/
-!/renders/threejs-push-up-test/
+# Local runtimes, dependencies and build output
+/node_modules/
+node_modules/
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.pnpm-store/
+/.remotion/
+/tools/ffmpeg/
+/tools/node/
+/tools/python/
+/engine/vendor/
+/engine/models/
+/engine/sfx/
 
 # Local credentials and machine files
 .env
@@ -60,7 +46,7 @@ Inspiration/
 Thumbs.db
 .DS_Store
 
-# Video, audio, and raster media
+# Keep render outputs out of Git, including case variants of MP4.
 *.[mM][pP]4
 *.mov
 *.mkv
@@ -84,6 +70,7 @@ Thumbs.db
 *.tiff
 *.avif
 
-# Small reusable character and skill assets
-!/apps/MuscleMaxx/character/character.jpeg
-!**/.agents/skills/**/assets/*.png
+# Intentionally versioned, reusable assets. Other previously tracked source
+# assets stay tracked; add new licensed masters explicitly.
+!/apps/musclemaxx/assets/character/character.jpeg
+!/.agents/skills/*/assets/*.png

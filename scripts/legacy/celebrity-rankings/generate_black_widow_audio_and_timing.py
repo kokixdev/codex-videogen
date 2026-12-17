@@ -355,7 +355,7 @@ with open(timing_path, 'w', encoding='utf-8') as f:
 print(f"Saved timing: {timing_path}")
 
 # Sync script.txt, captions, and timing to archive folder
-archive_dir = os.path.join(base_dir, r'apps\Potential AI\Ready to Post Videos\glowup-rank\video 10 - black widow')
+archive_dir = os.path.join(base_dir, r'apps\potential-ai\exports\glowup-rank\video 10 - black widow')
 with open(os.path.join(archive_dir, 'script.txt'), 'w', encoding='utf-8') as f:
     f.write('=== Natasha Romanoff / Scarlett Johansson (High-Fashion Black Widow) ===\n\n')
     f.write('Natasha Romanoff / Scarlett Johansson (High-Fashion Black Widow)\n')

@@ -1,8 +1,8 @@
 import os
 import subprocess
 
-VIDEO_PATH = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\potential_ai_story.mp4"
-PREVIEW_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\previews"
+VIDEO_PATH = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\potential_ai_story.mp4"
+PREVIEW_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\previews"
 
 TIMESTAMPS = [
     ("preview_01_hook_breakup.jpg", "00:00:02"),

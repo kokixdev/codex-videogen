@@ -2,7 +2,7 @@ import subprocess
 import os
 
 ffmpeg = r'C:\Users\myoun\Desktop\codex-videogen\tools\ffmpeg\bin\ffmpeg.exe'
-base = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank'
+base = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank'
 
 configs = [
     {

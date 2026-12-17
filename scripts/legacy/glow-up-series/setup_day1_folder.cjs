@@ -169,7 +169,7 @@ node render.cjs
 \`\`\`
 Or from the project root:
 \`\`\`bash
-node remotion/render_full_video.cjs
+node remotion/legacy/render_full_video.cjs
 \`\`\`
 `;
 

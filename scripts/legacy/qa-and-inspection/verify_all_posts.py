@@ -4,7 +4,7 @@ import subprocess
 import glob
 import re
 
-BASE_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank"
+BASE_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank"
 
 REQUIRED_TERMS = [
     "cooked", "untuned", "prey", "hunter", "canthal tilt", 

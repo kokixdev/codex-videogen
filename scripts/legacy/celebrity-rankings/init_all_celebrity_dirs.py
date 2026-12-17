@@ -1,6 +1,6 @@
 import os
 
-base_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank"
+base_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank"
 
 celebrities = [
     ("video 4 - tom cruise", "tom-cruise", "Tom Cruise"),

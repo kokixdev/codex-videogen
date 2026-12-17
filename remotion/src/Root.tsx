@@ -1,5 +1,7 @@
 import React from "react";
 import {Composition} from "remotion";
+import {Starter} from "./Starter";
+import {StorySceneDemo} from "./StorySceneDemo";
 import {HenryCavillPost2} from "./HenryCavillPost2";
 import {RyanGoslingRankingVideo} from "./RyanGoslingRankingVideo";
 import {BradPittRankingVideo} from "./BradPittRankingVideo";
@@ -24,6 +26,8 @@ import {PotentialAIStoryVideo} from "./PotentialAIStoryVideo";
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition id="Starter" component={Starter} durationInFrames={90} fps={30} width={1080} height={1920} />
+    <Composition id="Story3D2D" component={StorySceneDemo} durationInFrames={120} fps={30} width={1080} height={1920} />
     <Composition
       id="PotentialAIStoryVideo"
       component={PotentialAIStoryVideo}

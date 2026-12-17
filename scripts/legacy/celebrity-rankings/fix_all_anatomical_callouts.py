@@ -4,7 +4,7 @@ import json
 import shutil
 
 remotion_src = r"C:\Users\myoun\Desktop\codex-videogen\remotion\src"
-apps_base = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank"
+apps_base = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank"
 
 def classify_and_map_callout(text, index_in_scene=0):
     t = text.upper().replace("\n", " ").strip()

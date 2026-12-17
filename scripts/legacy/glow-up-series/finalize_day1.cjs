@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const baseDir = 'C:/Users/myoun/Desktop/codex-videogen';
-const renderedVideo = path.join(baseDir, 'apps/Potential AI/Ready to Post Videos/glowup 30 days/episode_01_day_30_glowup.mp4');
+const renderedVideo = path.join(baseDir, 'apps/potential-ai/exports/glowup-30-days/episode_01_day_30_glowup.mp4');
 
 // 1. Copy to day 1/video/
 const day1VideoDir = path.join(baseDir, 'day 1/video');
@@ -11,8 +11,8 @@ const day1Video = path.join(day1VideoDir, 'episode_01_day_30_glowup.mp4');
 fs.copyFileSync(renderedVideo, day1Video);
 console.log('Copied final video to: ' + day1Video);
 
-// 2. Also replicate to apps/Potential AI/Ready to Post Videos/day 1/
-const readyDay1 = path.join(baseDir, 'apps/Potential AI/Ready to Post Videos/day 1');
+// 2. Also replicate to apps/potential-ai/exports/day 1/
+const readyDay1 = path.join(baseDir, 'apps/potential-ai/exports/day 1');
 fs.mkdirSync(readyDay1, { recursive: true });
 fs.copyFileSync(renderedVideo, path.join(readyDay1, 'episode_01_day_30_glowup.mp4'));
 

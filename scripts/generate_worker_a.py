@@ -1,6 +1,6 @@
 import os, time, glob, shutil, subprocess
 
-TARGET_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\assets"
+TARGET_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\assets"
 REMOTION_PUBLIC = r"C:\Users\myoun\Desktop\codex-videogen\remotion\public\potential-ai-story"
 REMOTION_ISOLATED = r"C:\Users\myoun\Desktop\codex-videogen\remotion\public_isolated\potential-ai-story"
 CODEX_IMG_DIR = r"C:\Users\myoun\.codex\generated_images"

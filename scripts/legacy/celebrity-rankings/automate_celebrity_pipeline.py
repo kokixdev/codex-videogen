@@ -28,7 +28,7 @@ def render_and_package_celeb(celeb):
     print(f"=======================================================")
     
     # 1. Render Video and Stills
-    node_cmd = f'cd /d "{remotion_dir}" && node render_celebrity_video_and_stills.mjs {celeb["comp"]} {celeb["id"]}-ranking "{celeb["folder"]}"'
+    node_cmd = f'cd /d "{remotion_dir}" && node legacy/render_celebrity_video_and_stills.mjs {celeb["comp"]} {celeb["id"]}-ranking "{celeb["folder"]}"'
     subprocess.run(f'cmd /c "{node_cmd}"', shell=True)
     
     # 2. Package Archive

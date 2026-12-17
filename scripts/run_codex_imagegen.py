@@ -5,7 +5,7 @@ import glob
 import shutil
 import subprocess
 
-TARGET_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\assets"
+TARGET_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\assets"
 CODEX_IMG_DIR = r"C:\Users\myoun\.codex\generated_images"
 
 def get_latest_codex_image():

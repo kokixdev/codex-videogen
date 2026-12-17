@@ -2,7 +2,7 @@ import os
 import glob
 import json
 
-base_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank"
+base_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank"
 
 print("=== CHECKING SCRIPTS AND CALLOUTS IN ALL VIDEOS ===")
 for folder in sorted(os.listdir(base_dir)):

@@ -14,8 +14,8 @@ for p in sorted(glob.glob(r"C:\Users\myoun\Desktop\codex-videogen\remotion\src\*
     else:
         print(f"{fname:34s} -> NO MATCH")
 
-print("\n=== CHECKING apps/Potential AI/Ready to Post Videos/glowup-rank/*/Composition.tsx ===")
-for p in sorted(glob.glob(r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\*\Composition.tsx")):
+print("\n=== CHECKING apps/potential-ai/exports/glowup-rank/*/Composition.tsx ===")
+for p in sorted(glob.glob(r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\*\Composition.tsx")):
     folder = os.path.basename(os.path.dirname(p))
     with open(p, "r", encoding="utf-8") as f:
         c = f.read()

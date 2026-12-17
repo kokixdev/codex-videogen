@@ -2,7 +2,7 @@ import os
 import re
 
 md_path = r"C:\Users\myoun\.gemini\antigravity\brain\95fb0521-5d09-43f4-976a-3907db059ace\10_looksmaxxing_celebrity_ranking_scripts.md"
-archive_base = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank"
+archive_base = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank"
 
 with open(md_path, 'r', encoding='utf-8') as f:
     content = f.read()

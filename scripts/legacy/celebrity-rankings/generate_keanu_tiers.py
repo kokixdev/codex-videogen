@@ -6,7 +6,7 @@ import time
 
 anchor = r"C:\Users\myoun\Desktop\codex-videogen\remotion\work\keanu_reeves_tier_a_raw.png"
 work_dir = r"C:\Users\myoun\Desktop\codex-videogen\remotion\work"
-assets_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\video 20 - keanu reeves\assets"
+assets_dir = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\video 20 - keanu reeves\assets"
 
 tiers = [
     ("tier_d", "prompt_keanu_reeves_tier_d.txt"),

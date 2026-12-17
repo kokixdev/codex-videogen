@@ -1,3 +1,4 @@
+import {rankingCaptionWords} from "./ranking-caption-words";
 import React, {useMemo} from 'react';
 import {
   AbsoluteFill,
@@ -907,18 +908,15 @@ export const TonyStarkRankingVideo: React.FC = () => {
             }}
           >
             {(() => {
-              const words =
-                currentCaption.words && currentCaption.words.length > 0
-                  ? currentCaption.words
-                  : currentCaption.text.split(' ').map((t: string) => ({text: t, startFrame: 0, endFrame: 9999}));
+              const words = rankingCaptionWords(currentCaption, fps);
 
-              const activeIndex = words.findIndex((w: any, idx: number) => {
+              const activeIndex = words.findIndex((w, idx) => {
                 const next = words[idx + 1];
                 const nextStart = next ? next.startFrame : w.endFrame + 5;
                 return frame >= w.startFrame && frame < nextStart;
               });
 
-              return words.map((w: any, idx: number) => {
+              return words.map((w, idx) => {
                 const isActive = idx === activeIndex;
 
                 return (
@@ -936,7 +934,7 @@ export const TonyStarkRankingVideo: React.FC = () => {
                         : '0 3px 10px rgba(0, 0, 0, 0.85)',
                       transition: 'transform 0.08s ease, color 0.08s ease',
                     }}
-                  >{w.word || w.text}</span>
+                  >{w.word}</span>
                 );
               });
             })()}

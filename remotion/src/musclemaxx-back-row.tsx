@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill,Audio,Composition,Img,interpolate,registerRoot,staticFile,useCurrentFrame} from 'remotion';
-import words from '../../apps/MuscleMaxx/Videos/back-row-first/production/words.json';
+import words from '../../apps/musclemaxx/projects/back-row-first/production/words.json';
 const scenes=[
  {start:0,end:6,art:'hook',title:'ROW FIRST',sub:'BACK DAY',dose:''},
  {start:6,end:15.22,art:'row',title:'Chest-supported\nmachine row',sub:'CHEST ON PAD',dose:'3 × 8–10'},

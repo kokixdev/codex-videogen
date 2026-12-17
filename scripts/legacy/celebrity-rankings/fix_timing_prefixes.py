@@ -2,8 +2,8 @@ import json
 
 files = [
     r'C:\Users\myoun\Desktop\codex-videogen\remotion\src\doctor_strangeRankingTiming.json',
-    r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\video 16 - doctor strange\timing.json',
-    r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\video 16 - doctor strange\doctor_strangeRankingTiming.json',
+    r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\video 16 - doctor strange\timing.json',
+    r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\video 16 - doctor strange\doctor_strangeRankingTiming.json',
 ]
 
 for p in files:

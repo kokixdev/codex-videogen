@@ -22,7 +22,7 @@ wav_16k_path = os.path.join(output_dir, 'audio_16k.wav')
 captions_path = os.path.join(base_dir, r'remotion\src\thanosRankingCaptions.json')
 timing_path = os.path.join(base_dir, r'remotion\src\thanosRankingTiming.json')
 
-archive_dir = os.path.join(base_dir, r'apps\Potential AI\Ready to Post Videos\glowup-rank\video 17 - thanos')
+archive_dir = os.path.join(base_dir, r'apps\potential-ai\exports\glowup-rank\video 17 - thanos')
 
 # Script for Thanos (Integer scores 2, 4, 6, 8, 10; no 'untuned')
 paragraphs = [

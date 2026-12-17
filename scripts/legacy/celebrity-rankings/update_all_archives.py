@@ -1,7 +1,7 @@
 import os
 import shutil
 
-base_archive = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank'
+base_archive = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank'
 renders_dir = r'C:\Users\myoun\Desktop\codex-videogen\renders'
 remotion_src = r'C:\Users\myoun\Desktop\codex-videogen\remotion\src'
 remotion_public = r'C:\Users\myoun\Desktop\codex-videogen\remotion\public'

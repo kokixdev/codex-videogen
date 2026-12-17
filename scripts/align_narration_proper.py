@@ -6,7 +6,7 @@ import soundfile as sf
 from faster_whisper import WhisperModel
 
 MODELS_DIR = r"C:\Users\myoun\Desktop\codex-videogen\engine\models"
-AUDIO_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\potential ai story\audio"
+AUDIO_DIR = r"C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\potential ai story\audio"
 WORDS_JSON = r"C:\Users\myoun\Desktop\codex-videogen\remotion\src\potentialAIStoryWords.json"
 
 wav_orig = os.path.join(AUDIO_DIR, "narration.wav")

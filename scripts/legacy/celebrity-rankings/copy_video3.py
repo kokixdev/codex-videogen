@@ -1,6 +1,6 @@
 import os, shutil
 
-dest = r'C:\Users\myoun\Desktop\codex-videogen\apps\Potential AI\Ready to Post Videos\glowup-rank\video 3'
+dest = r'C:\Users\myoun\Desktop\codex-videogen\apps\potential-ai\exports\glowup-rank\video 3'
 render_mp4 = r'C:\Users\myoun\Desktop\codex-videogen\renders\marlon-streamer-ranking.mp4'
 tsx_comp = r'C:\Users\myoun\Desktop\codex-videogen\remotion\src\MarlonStreamerRankingVideo.tsx'
 captions_json = r'C:\Users\myoun\Desktop\codex-videogen\remotion\src\marlonStreamerCaptions.json'
