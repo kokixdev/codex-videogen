@@ -48,11 +48,11 @@ Thumbs.db
 
 # Keep render outputs out of Git, including case variants of MP4.
 *.[mM][pP]4
-*.mov
-*.mkv
-*.webm
-*.avi
-*.m4v
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM]4[vV]
 *.mp3
 *.wav
 *.m4a

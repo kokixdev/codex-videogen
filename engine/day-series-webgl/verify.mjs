@@ -81,20 +81,34 @@ export function verifyMedia(file, { frames, fps = 60, width, height, audio = tru
   return report;
 }
 
-function aacSignature(file) {
-  const { packets, streams } = probe(file, ["-select_streams", "a:0", "-show_streams", "-show_packets",
-    "-show_data_hash", "sha256", "-show_entries", "stream=codec_name,time_base:packet=pts,dts,duration,data_hash"]);
-  if (streams?.[0]?.codec_name !== "aac" || !packets?.length ||
+export function aacPresentationSignature({ packets, streams }) {
+  const stream = streams?.[0];
+  if (stream?.codec_name !== "aac" || !stream.extradata_hash || !packets?.length ||
     packets.some(p => !p.data_hash || p.pts === undefined || p.dts === undefined || p.duration === undefined)) {
-    throw new Error("Expected a complete timed AAC stream.");
+    throw new Error("Expected a complete timed AAC stream with decoder configuration.");
   }
-  return [streams[0].time_base, packets.map(p => [p.pts, p.dts, p.duration, p.data_hash])];
+  return [
+    [stream.time_base, stream.start_pts, stream.duration_ts, stream.sample_rate, stream.channels,
+      stream.channel_layout ?? null, stream.profile ?? null, stream.extradata_hash],
+    packets.map(p => [
+      p.pts, p.dts, p.duration, p.data_hash,
+      (p.side_data_list ?? []).filter(data => data.side_data_type === "Skip Samples")
+        .map(data => [data.skip_samples, data.discard_padding]),
+    ]),
+  ];
+}
+
+function aacSignature(file) {
+  return aacPresentationSignature(probe(file, ["-select_streams", "a:0", "-show_streams", "-show_packets",
+    "-show_data_hash", "sha256", "-show_entries",
+    "stream=codec_name,time_base,start_pts,duration_ts,sample_rate,channels,channel_layout,profile,extradata_hash:" +
+    "packet=pts,dts,duration,data_hash:packet_side_data=side_data_type,skip_samples,discard_padding"]));
 }
 
 export function verifyIdenticalAAC(file, approved) {
   const actual = aacSignature(file), expected = aacSignature(approved);
   if (JSON.stringify(actual) !== JSON.stringify(expected)) {
-    throw new Error("AAC packet bytes or presentation/decode timestamps differ from the approved mix.");
+    throw new Error("AAC packet bytes, timing, or decoder configuration differs from the approved mix.");
   }
   return actual[1].length;
 }

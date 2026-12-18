@@ -5,10 +5,26 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 import { writeDemoWav } from "./foley.mjs";
-import { verifyIdenticalAAC, verifyMedia } from "./verify.mjs";
+import { aacPresentationSignature, verifyIdenticalAAC, verifyMedia } from "./verify.mjs";
 
 const ffmpeg = process.env.FFMPEG ?? "ffmpeg";
 const run = args => execFileSync(ffmpeg, ["-hide_banner", "-nostdin", "-loglevel", "error", ...args]);
+
+test("AAC equivalence notices presentation edits with the same timed packet bytes", () => {
+  const fixture = {
+    streams: [{ codec_name: "aac", extradata_hash: "SHA256:configuration",
+      sample_rate: "48000", channels: 2, time_base: "1/48000", start_pts: 0, duration_ts: 1024 }],
+    packets: [{ pts: -1024, dts: -1024, duration: 1024, data_hash: "SHA256:payload",
+      side_data_list: [{ side_data_type: "Skip Samples", skip_samples: 1024, discard_padding: 0 }] }],
+  };
+  const signature = aacPresentationSignature(fixture);
+  const trim = structuredClone(fixture);
+  trim.packets[0].side_data_list[0].skip_samples = 512;
+  assert.notDeepEqual(aacPresentationSignature(trim), signature);
+  const config = structuredClone(fixture);
+  config.streams[0].extradata_hash = "SHA256:different";
+  assert.notDeepEqual(aacPresentationSignature(config), signature);
+});
 
 test("verification reads all decoded frame PTS and distinguishes unchanged AAC", t => {
   const folder = mkdtempSync(join(tmpdir(), "day-series-test-"));

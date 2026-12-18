@@ -59,6 +59,34 @@ class StudioTests(unittest.TestCase):
             studio.create_project(self.root, "musclemaxx", "must-not-exist", 1)
         self.assertFalse((self.root / "apps/musclemaxx/projects/must-not-exist").exists())
 
+    def test_tracked_credentials_and_video_are_not_copied(self):
+        for source in (".env.production", "local.key", "cut.MOV", "cut.WebM"):
+            with self.subTest(source=source):
+                (self.post / source).write_text("synthetic fixture only", encoding="utf-8")
+                path = (self.post / source).relative_to(self.root).as_posix()
+                self.git("add", "-f", path)
+                with self.assertRaisesRegex(ValueError, "Unsafe"):
+                    studio.create_project(self.root, "musclemaxx", "blocked", 1)
+                self.assertFalse((self.root / "apps/musclemaxx/projects/blocked").exists())
+                self.git("rm", "-f", path)
+
+    def test_output_and_credentials_gate_keeps_editable_assets(self):
+        for path in (
+            "work/qa/manifest.json", "renders/final/report.json", "cache/record.json",
+            "apps/potential-ai/exports/episode/verification.json",
+            "apps/musclemaxx/inspiration/episode/private.txt", "misc/demo.MOV",
+            "secret.PEM", "folder/.env.production", "bundle.part",
+        ):
+            with self.subTest(path=path):
+                self.assertTrue(studio.forbidden_file(path))
+        for path in (
+            "apps/potential-ai/projects/episode/scene.mjs", ".env.example", ".env.worker.example",
+            ".agents/skills/potential-ai-video-production/assets/soft-air-sweep.wav",
+            "apps/musclemaxx/templates/posts/post-01/source/caption.woff2",
+        ):
+            with self.subTest(path=path):
+                self.assertFalse(studio.forbidden_file(path))
+
     def test_catalog_cli_can_run_from_outside_repo(self):
         run = subprocess.run(
             [sys.executable, str(ROOT / "scripts/studio.py"), "catalog", "potential-ai", "--json"],

@@ -37,6 +37,11 @@ APPS = {
     },
 }
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+FORBIDDEN_SUFFIXES = {
+    ".mp4", ".mov", ".mkv", ".webm", ".avi", ".m4v",
+    ".log", ".pyc", ".pyo", ".part", ".pem", ".key", ".pfx", ".p12",
+}
+LOCAL_TOP_LEVEL_DIRS = {"work", "renders", "cache"}
 WINDOWS_RESERVED = {"con", "prn", "aux", "nul", *(f"com{n}" for n in range(1, 10)), *(f"lpt{n}" for n in range(1, 10))}
 GUIDES = (
     "README.md",
@@ -52,6 +57,7 @@ GUIDES = (
     ".agents/skills/threejs-day-series/references/workflow.md",
     "engine/day-series-webgl/README.md",
     ".agents/skills/musclemaxx-video-production/references/asset-map.md",
+    ".agents/skills/musclemaxx-weight-progression/SKILL.md",
 )
 LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)(?:\s+[^)]*)?\)")
 
@@ -96,8 +102,16 @@ def app_catalog(root, app):
 
 
 def forbidden_file(path):
-    name = Path(path).name.lower()
-    return Path(name).suffix in {".mp4", ".log", ".pyc", ".pyo"} or name == "latest_bundle.txt"
+    # The caller supplies a repository-relative path from the Git index.
+    *folders, name = path.lower().split("/")
+    if name == "latest_bundle.txt" or Path(name).suffix in FORBIDDEN_SUFFIXES:
+        return True
+    if name == ".env" or (name.startswith(".env.") and not name.endswith(".example")):
+        return True
+    return bool(folders) and (
+        folders[0] in LOCAL_TOP_LEVEL_DIRS
+        or (len(folders) >= 3 and folders[0] == "apps" and folders[2] in {"exports", "inspiration"})
+    )
 
 
 def copy_post(root, post, destination):
@@ -109,7 +123,7 @@ def copy_post(root, post, destination):
     for item in files:
         file = root / item
         rel = file.relative_to(source)
-        if forbidden_file(file) or not file.is_file() or file.resolve() != file:
+        if forbidden_file(item) or not file.is_file() or file.resolve() != file:
             raise ValueError(f"Unsafe or missing template file: {rel}")
         target = destination / rel
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -170,7 +184,7 @@ def check(root):
             if not path.is_relative_to(root) or not path.exists():
                 issues.append(f"Broken local link in {doc}: {link}")
     for path in [
-        "demo.Mp4", "render.LOG", "work/sample/frame.png", "renders/preview.jpg",
+        "demo.Mp4", "demo.MOV", "demo.WebM", "render.LOG", "work/sample/frame.png", "renders/preview.jpg",
         "apps/musclemaxx/exports/delivery.txt", "apps/potential-ai/inspiration/reference.txt",
         "remotion/latest_bundle.txt",
     ]:

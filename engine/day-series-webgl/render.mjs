@@ -13,6 +13,7 @@ import { measureLoudness, verifyMedia } from "./verify.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const ffmpeg = process.env.FFMPEG ?? "ffmpeg";
+const ffprobe = process.env.FFPROBE ?? "ffprobe";
 const localOrigin = "http://render.invalid";
 const modules = resolve(here, "node_modules/three/build");
 const localFiles = {
@@ -43,13 +44,26 @@ async function sha256(path) {
   return sum.digest("hex");
 }
 
-async function key(config) {
+async function loadBundle() {
+  const files = await Promise.all(Object.entries(localFiles).map(async ([route, [path, contentType]]) => [
+    route, { body: await readFile(path), contentType },
+  ]));
+  return Object.fromEntries(files);
+}
+
+export async function fingerprintFor(config, bundle) {
   const result = createHash("sha256").update(JSON.stringify(config));
-  for (const file of ["timeline.mjs", "index.html", "scene.mjs", "foley.mjs", "render.mjs", "verify.mjs", "package-lock.json"]) {
+  for (const route of Object.keys(bundle).sort()) {
+    const { body, contentType } = bundle[route];
+    result.update(JSON.stringify([route, contentType, createHash("sha256").update(body).digest("hex")]));
+  }
+  for (const file of ["foley.mjs", "render.mjs", "verify.mjs", "package-lock.json"]) {
     result.update(file).update(await sha256(join(here, file)));
   }
   return result.digest("hex");
 }
+
+const versionLine = executable => execFileSync(executable, ["-version"], { encoding: "utf8" }).split("\n")[0];
 
 function parseIntInRange(value, name, min, max) {
   if (!/^\d+$/.test(value) || !Number.isSafeInteger(Number(value)) || Number(value) < min || Number(value) > max) {
@@ -58,19 +72,18 @@ function parseIntInRange(value, name, min, max) {
   return Number(value);
 }
 
-async function startPage(browser, width, height) {
+async function startPage(browser, width, height, bundle) {
   const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, serviceWorkers: "block" });
   const failures = [];
   await context.route("**/*", async route => {
     const url = new URL(route.request().url());
     const local = url.origin === localOrigin && route.request().method() === "GET" && !url.search &&
-      Object.hasOwn(localFiles, url.pathname);
+      Object.hasOwn(bundle, url.pathname);
     if (!local) {
       if (url.origin !== localOrigin || url.pathname !== "/favicon.ico") failures.push("Unexpected render asset request.");
       return route.abort();
     }
-    const [path, contentType] = localFiles[url.pathname];
-    await route.fulfill({ path, contentType });
+    await route.fulfill(bundle[url.pathname]);
   });
   const page = await context.newPage();
   page.on("pageerror", error => failures.push(error.message));
@@ -84,9 +97,10 @@ async function startPage(browser, width, height) {
     if (failures.length) throw new Error(failures.join("; "));
     return image;
   };
-  const before = await frame(plan.cues.at(-1).frame);
-  await frame(0);
-  if (!before.equals(await frame(plan.cues.at(-1).frame))) {
+  const replayFrame = plan.cues.at(-1)?.frame ?? Math.floor(plan.frameCount / 2);
+  const before = await frame(replayFrame);
+  await frame(replayFrame === 0 ? plan.frameCount - 1 : 0);
+  if (!before.equals(await frame(replayFrame))) {
     throw new Error("WebGL replay is not deterministic when seeking out of order.");
   }
   console.log(`WebGL2 browser ${browser.version()}; out-of-order frame replay is pixel-identical.`);
@@ -187,10 +201,11 @@ async function main() {
   if (width % 18) throw new Error("--width must be a multiple of 18 for an even-sized 9:16 image.");
   const height = width / 9 * 16;
   const chunk = parseIntInRange(values.chunk, "chunk", 1, Math.min(600, plan.frameCount));
-  const maxNew = values["max-new-chunks"]
-    ? parseIntInRange(values["max-new-chunks"], "max-new-chunks", 1, plan.frameCount) : Infinity;
+  const maxNew = values["max-new-chunks"] === undefined ? Infinity
+    : parseIntInRange(values["max-new-chunks"], "max-new-chunks", 1, plan.frameCount);
   const out = resolve(values.out);
-  const ffmpegVersion = execFileSync(ffmpeg, ["-version"], { encoding: "utf8" }).split("\n")[0];
+  const ffmpegVersion = versionLine(ffmpeg);
+  const ffprobeVersion = versionLine(ffprobe);
   const executablePath = process.env.CHROMIUM_EXECUTABLE
     ? resolve(process.env.CHROMIUM_EXECUTABLE) : undefined;
   const engineArgs = values.gpu ? [] : ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--disable-dev-shm-usage"];
@@ -208,10 +223,12 @@ async function main() {
     if (!run && (await readdir(out)).some(name => name !== ".render-lock")) {
       throw new Error("Output directory is not empty and has no render manifest. Choose a fresh --out.");
     }
+    const bundle = await loadBundle();
     browser = await chromium.launch({ executablePath, args: engineArgs, headless: true });
     const config = { width, height, fps: plan.fps, chunk, browser: browser.version(),
-      renderer: values.gpu ? "gpu" : "swiftshader", ffmpegVersion, platform: `${process.platform}-${process.arch}` };
-    const fingerprint = await key(config);
+      renderer: values.gpu ? "gpu" : "swiftshader", ffmpegVersion, ffprobeVersion,
+      node: process.version, platform: `${process.platform}-${process.arch}` };
+    const fingerprint = await fingerprintFor(config, bundle);
     if (run && run.fingerprint !== fingerprint) {
       throw new Error("Output contains a different source/runtime/options fingerprint. Choose a new --out.");
     }
@@ -233,7 +250,7 @@ async function main() {
         console.log("Stopped at the requested chunk limit. Rerun with the same output and options to resume.");
         return;
       }
-      frame ??= await startPage(browser, width, height);
+      frame ??= await startPage(browser, width, height, bundle);
       const sha256 = await renderChunk(frame, range, path, config);
       await jsonAtomic(path + ".json", { start: range.start, end: range.end, fingerprint, sha256 });
       console.log(`Rendered and decoded frames [${range.start}, ${range.end}).`);
@@ -245,4 +262,6 @@ async function main() {
   }
 }
 
-main().catch(error => { console.error(error.stderr?.toString() || error.message); process.exitCode = 1; });
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch(error => { console.error(error.stderr?.toString() || error.message); process.exitCode = 1; });
+}
