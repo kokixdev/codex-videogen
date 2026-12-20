@@ -6,6 +6,9 @@
 | Match a specific camera, motion, timing, or mannequin | [Production skill and asset map](../../.agents/skills/musclemaxx-video-production/references/asset-map.md) |
 | Make a Three.js stickman episode | [Stickman workflow](../../.agents/skills/musclemaxx-stickman/SKILL.md) and [starter source](templates/threejs-push-up/) |
 | Make a split-screen progression | [Weight progression skill](../../.agents/skills/musclemaxx-weight-progression/SKILL.md) |
+| Make a 2D Get Fit with Yeti reel | [Get Fit with Yeti](../../.agents/skills/getfitwithyeti-skill/SKILL.md) |
+| Make a manga consistency reel | [MuscleMaxx Manga](../../.agents/skills/musclemaxx-manga/SKILL.md) |
+| Make a 4K physique breakdown | [MuscleMaxx Physique](../../.agents/skills/musclemaxx-physique/SKILL.md) |
 | Use the blue mascot | [Canonical character image](assets/character/character.jpeg) |
 | Edit a previous episode | [Editable projects](projects/) |
 

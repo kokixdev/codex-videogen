@@ -99,6 +99,23 @@ class StudioTests(unittest.TestCase):
         self.assertTrue((ROOT / entry["workflows"]["threejs-day-series"]).is_file())
         self.assertTrue((ROOT / entry["workflows"]["marlon-animation"]).is_file())
 
+    def test_musclemaxx_catalog_exposes_imported_workflows(self):
+        run = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/studio.py"), "catalog", "musclemaxx", "--json"],
+            cwd=self.root, check=True, text=True, capture_output=True,
+        )
+        [entry] = json.loads(run.stdout)["apps"]
+        expected = {
+            "get-fit-with-yeti": "getfitwithyeti-skill",
+            "manga": "musclemaxx-manga",
+            "physique": "musclemaxx-physique",
+        }
+        for route, skill in expected.items():
+            with self.subTest(route=route):
+                path = f".agents/skills/{skill}/SKILL.md"
+                self.assertEqual(entry["workflows"][route], path)
+                self.assertTrue((ROOT / path).is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -21,6 +21,9 @@ APPS = {
             "match-a-post": "musclemaxx-video-production",
             "stickman": "musclemaxx-stickman",
             "split-screen": "musclemaxx-weight-progression",
+            "get-fit-with-yeti": "getfitwithyeti-skill",
+            "manga": "musclemaxx-manga",
+            "physique": "musclemaxx-physique",
         },
     },
     "potential-ai": {
@@ -58,6 +61,10 @@ GUIDES = (
     "engine/day-series-webgl/README.md",
     ".agents/skills/musclemaxx-video-production/references/asset-map.md",
     ".agents/skills/musclemaxx-weight-progression/SKILL.md",
+    ".agents/skills/getfitwithyeti-skill/SKILL.md",
+    ".agents/skills/musclemaxx-manga/SKILL.md",
+    ".agents/skills/musclemaxx-physique/SKILL.md",
+    ".agents/skills/musclemaxx-manga/references/formats.md",
 )
 LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)(?:\s+[^)]*)?\)")
 
