@@ -24,4 +24,6 @@ python scripts/studio.py check
 
 Source goes in `apps/<app>/projects/<slug>/`; put generated delivery files under the app's ignored `exports/` and QA in `work/<slug>-qa/`. Use `renders/` for standalone generated output. A clean clone does not include local narration, references, or finished media unless an asset was deliberately versioned. Never stage private media or force-add generated files.
 
+For standalone work, [Motion Kit](.agents/skills/motion-kit/SKILL.md) creates or recreates a motion reference in a local Remotion studio, while [Zeshflow Maps](.agents/skills/zeshflow-maps/SKILL.md) makes portrait geography videos from bundled maps without tile or speech services. Follow each skill's setup and keep source separate from local outputs.
+
 See [layout migration](docs/layout-migration.md) for the old-to-new paths and [AGENTS.md](AGENTS.md) for the agent workflow. The Story Video Engine derives from an upstream MIT-licensed project ([license](LICENSE)).
