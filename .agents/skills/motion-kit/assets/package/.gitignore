@@ -1,0 +1,8 @@
+/inputs/*
+!/inputs/README.md
+/work/
+/output/
+/PROGRESS.md
+/node_modules/
+.env
+.env.*
