@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Inter;src:url(fonts/Inter.ttf);font-weight:100 900}html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head>
+<body><canvas id="main" width="1920" height="1080"></canvas>
+<script>window.onerror=(m)=>{fetch("error",{method:"POST",body:String(m)})}</script><script type="module">
+import { shots1 } from "./shots1.js"; import { shots2, initAssets } from "./shots2.js"; import { ctx, W, H, breakup } from "./core.js";
+await document.fonts.load("500 40px Inter"); await document.fonts.load("700 40px Inter"); await document.fonts.load("300 40px Inter"); await document.fonts.ready;
+await initAssets(); await (await import("./button.js")).loadPlates();
+window.draw = f => { window.__f = f; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = "none"; ctx.globalCompositeOperation = "source-over"; ctx.clearRect(0, 0, W, H); f < 194 ? shots1(f) : shots2(f); breakup(f); if (f === 19) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = "none"; ctx.save();ctx.globalCompositeOperation="screen"; const flare=ctx.createLinearGradient(1017,433,1315,457);flare.addColorStop(0,"rgba(255,224,188,0)");flare.addColorStop(1,"#fff7e2");ctx.fillStyle=flare;ctx.shadowColor="#fff5da";ctx.shadowBlur=20;ctx.beginPath();ctx.moveTo(1017,436);ctx.lineTo(1315,433);ctx.lineTo(1315,495);ctx.fill();ctx.restore(); } };
+for(let i=0;i<617;i++){
+ window.draw(i);
+ const jpg=await new Promise(r=>document.getElementById("main").toBlob(r,"image/jpeg",.98));
+ if(!(await fetch(String(i),{method:"POST",body:jpg})).ok)throw Error("Failed frame "+i);
+}
+</script></body></html>
