@@ -1,6 +1,6 @@
 # Three.js starter
 
-The dependency-only starter is deliberately small and editable. Its `scene.json` is a two-second synthetic geometry smoke test, not a film template with real art. Replace the test scene with the actual film and local, authorized ImageGen artwork.
+The dependency-only starter is deliberately small and editable. Its `scene.json` is a two-second synthetic geometry smoke test, not a film template with real art. Replace the test scene with the actual film and local, authorized ImageGen artwork. Run the bundled `motion-demo.json` to inspect an independent hinged fold, curling sheet, prop entry and peel exit before authoring the film.
 
 ## Setup and render
 
@@ -47,12 +47,17 @@ All coordinates are in world units. Camera looks toward -Z; increasing layer Z m
 | enter | Optional at, duration, mode (slap, slide, rise, fold), side (left/right for slide) |
 | exit | Optional at, duration, mode (fly, peel), side (left/right for fly) |
 | visibleFrom / visibleUntil | Local seconds, useful for hiding a hand after a rip or activating a revealed object |
-| keyframes | Array of local t and any x/y/z/rx/ry/rz/scale values, easing between authored keyframes |
+| keyframes | Array of local t and any x/y/z/rx/ry/rz/scale/curl values, easing between authored keyframes |
+| pivot | Optional left/right/top/bottom hinge; x/y specify the hinge position rather than center |
+| curl | Mesh curl angle in radians (0 flat), keyframable; choose curlAxis x or y |
+| curlAxis | x bends across width, y bends across height; default x; use matching pivot |
+| role | Optional semantic motion-audit role; mark static backdrops as backdrop |
+| scenes[].holdReason | Explanation for intentional extended reveal or readability hold |
 | castShadow / receiveShadow | Optional booleans for backdrops and foreground elements |
 
 Image dimensions determine width when `w` is omitted. Do not specify an opaque texture for a cutout; use alpha PNGs. Default camera Z=10. In 16:9, at Z=0 the camera sees approximately 11.9 world units horizontally and 6.7 vertically. At closer depths the visible area is smaller. Inspect actual rendered frames for safe titles.
 
-For an unfolding piece, use a card with bend, animated ry and z. A physically convincing rip needs a foreground piece, a background card with a hole or red backing, and a separate hand with matching keyframes. For a continuous dive through an opening rather than the starter's full-screen paper wipe, edit the renderer and stage real geometry behind the opening. Test the join; don't leave a one-frame foreground flash.
+For a pop-up, set a hinge (e.g. pivot: bottom), then animate curl or rx from the folded position to zero; the hinge stays anchored. For a peeling sheet, use a transparent removed-piece texture over a matching hole, animate curl independently from its rigid translation, and keyframe a separate gripping hand at the edge. Example: {"pivot":"left","curlAxis":"x","keyframes":[{"t":0.1,"curl":0,"x":-1.4,"z":0.1},{"t":0.4,"curl":2.0,"x":-1.4,"z":0.15},{"t":0.8,"curl":0,"x":-3.5,"z":1.0}]}. A physically convincing rip needs a foreground piece, a background card with a hole or red backing, and a separate hand with matching keyframes. For a continuous dive through an opening rather than the starter's full-screen paper wipe, edit the renderer and stage real geometry behind the opening. Test the join; don't leave a one-frame foreground flash.
 
 ## Prepare lettering and papers
 
