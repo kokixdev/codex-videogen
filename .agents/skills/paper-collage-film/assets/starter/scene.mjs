@@ -72,13 +72,25 @@ async function layer(spec){
   });
   // Transparent texture pixels must be removed from both the material and shadow.
   if(map)material.alphaTest=.45;
-  const mesh=new THREE.Mesh(geometry(w,h,spec.bend??.045),material);
+  const g=geometry(w,h,spec.bend??.045);
+  // Keep the pivot at the stationary hinge, and maintain UV coordinates on the paper.
+  const pivot=spec.pivot,ax=pivot==='left'?-w/2:pivot==='right'?w/2:0,ay=pivot==='bottom'?-h/2:pivot==='top'?h/2:0;
+  g.translate(-ax,-ay,0);
+  const mesh=new THREE.Mesh(g,material);
+  const rest=g.attributes.position.array.slice();
+  const curlAxis=spec.curlAxis||(pivot==='bottom'||pivot==='top'?'y':'x');
+  const axis=curlAxis==='y'?1:0,span=axis===1?h:w;
+  const direction=(pivot==='right'||pivot==='top')?-1:1;
+  // Without a hinge, curl progressively from the lower/left paper edge.
+  const anchored=(axis===0&&['left','right'].includes(pivot))||(axis===1&&['top','bottom'].includes(pivot));
+  const origin=anchored?0:-span/2;
+  const flex={rest,axis,span,direction:anchored?direction:1,origin,last:null};
   mesh.castShadow=spec.castShadow!==false;
   mesh.receiveShadow=spec.receiveShadow!==false;
   if(map)mesh.customDepthMaterial=new THREE.MeshDepthMaterial({
     depthPacking:THREE.RGBADepthPacking,map,alphaTest:.45,side:THREE.DoubleSide
   });
-  return {mesh,spec};
+  return {mesh,spec,flex};
 }
 const sets=[];
 for(const spec of config.scenes){
@@ -111,9 +123,25 @@ function pose(item,local){
   if(mode==='slap'){z+=(1-a)*3;scale*=1+.3*(1-a);rz+=(1-a)*.35;rx+=(1-a)*.45;}
   if(mode==='slide')x+=(1-a)*(s.enter.side==='left'?-9:9);
   if(mode==='rise')y-=(1-a)*6;
-  if(mode==='fold')ry+=(1-a)*1.5;
+  if(mode==='fold'){if(s.pivot==='bottom'||s.pivot==='top')rx+=(s.pivot==='bottom'?1:-1)*(1-a)*1.5;else ry+=(s.pivot==='right'?-1:1)*(1-a)*1.5;}
   if(s.exit?.mode==='fly'){x+=b*(s.exit.side==='right'?8:-8);y+=b*2;rz+=b*.8;z+=b*2;}
   if(s.exit?.mode==='peel'){x-=b*3;y+=b*1.8;ry+=b*1.8;rz-=b*.6;z+=b*2;}
+  // Cylindrical arc along the original flat paper coordinate. The hinge remains
+  // fixed, UVs follow the surface, and the alpha-cut shape casts its real shadow.
+  const curl=key(fr,s.keyframes,'curl',s.curl??0),f=item.flex;
+  if(f && f.last!==curl){
+    const attr=m.geometry.attributes.position;
+    for(let i=0;i<attr.count;i++){
+      const base=i*3,xyz=[f.rest[base],f.rest[base+1],f.rest[base+2]];
+      if(Math.abs(curl)>1e-5){
+        const q=(xyz[f.axis]-f.origin)*f.direction,theta=curl*q/f.span,r=f.span/curl;
+        xyz[f.axis]=f.origin+f.direction*r*Math.sin(theta);
+        xyz[2]+=r*(1-Math.cos(theta));
+      }
+      attr.setXYZ(i,...xyz);
+    }
+    attr.needsUpdate=true;m.geometry.computeVertexNormals();m.geometry.computeBoundingSphere();f.last=curl;
+  }
   m.position.set(x,y,z);
   m.rotation.set(rx,ry,rz);
   m.scale.setScalar(scale);
@@ -131,7 +159,7 @@ window.renderAt=(t)=>{
   wipe.visible=false;
   for(let i=1;i<sets.length;i++){
     const at=sets[i].spec.start;
-    if(Math.abs(t-at)<half){
+    if(sets[i].spec.transition!=='cut' && Math.abs(t-at)<half){
       const u=smooth((t-at+half)/(2*half));
       wipe.visible=true;wipe.scale.set(sw*2.8,sh*3.0,1);
       wipe.position.x=mix(-sw*2.1,sw*2.1,u);
