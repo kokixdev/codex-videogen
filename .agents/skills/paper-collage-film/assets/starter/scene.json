@@ -1,0 +1,29 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "duration": 2.0,
+  "paperHz": 15,
+  "background": "#211c19",
+  "wipe": { "color": "#a92b24", "duration": 0.55 },
+  "scenes": [
+    {
+      "start": 0,
+      "camera": [{"t":0,"z":10},{"t":1,"x":0.15,"z":9.6}],
+      "layers": [
+        {"color":"#c6bba2","w":16,"h":10,"z":-1,"castShadow":false},
+        {"color":"#332c24","w":5,"h":3,"x":-2,"z":0,"rz":-0.09},
+        {"color":"#a92b24","w":3,"h":3,"x":1.5,"z":0.4,"rz":0.08,"enter":{"at":0.12,"mode":"slap","duration":0.28}}
+      ]
+    },
+    {
+      "start": 1,
+      "camera": [{"t":0,"z":10},{"t":1,"z":9.5,"x":-0.2}],
+      "layers": [
+        {"color":"#c6bba2","w":16,"h":10,"z":-1,"castShadow":false},
+        {"color":"#332c24","w":6,"h":3.5,"x":-0.6,"z":0,"rz":0.11},
+        {"color":"#a92b24","w":2.5,"h":2.5,"x":2,"z":0.6,"enter":{"at":0.2,"mode":"rise","duration":0.35}}
+      ]
+    }
+  ]
+}

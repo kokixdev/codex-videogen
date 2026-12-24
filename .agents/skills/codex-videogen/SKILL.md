@@ -23,7 +23,7 @@ From the root, run `python scripts/studio.py catalog <app> --json`, then start w
 - **Work on the Marlon Glow-Up series:** Read the [Glow-Up production guide](../../../apps/potential-ai/projects/glowup-30-days/README.md). Use [script generation](../glowup-script-generator/SKILL.md) or the [animation engine](../glowup-animation-engine/SKILL.md) as needed.
 - **Edit a celebrity face-analysis video:** Use the sibling [celebrity-face-analysis-video](../celebrity-face-analysis-video/SKILL.md).
 
-For standalone videos, [Motion Kit](../motion-kit/SKILL.md) provides a local frame-by-frame Remotion workflow; [Zeshflow Maps](../zeshflow-maps/SKILL.md) provides offline vector maps and globe scenes. Copy the matching studio into a working project before editing.
+For standalone videos, [Paper Collage Film](../paper-collage-film/SKILL.md) provides an ImageGen-first, tactile 3D collage documentary workflow and offline frame renderer. [Motion Kit](../motion-kit/SKILL.md) provides a local frame-by-frame Remotion workflow; [Zeshflow Maps](../zeshflow-maps/SKILL.md) provides offline vector maps and globe scenes. Copy the matching studio into a working project before editing.
 
 Use `scripts/` for maintained launchers, `engine/` for reusable production code, and `work/<slug>-qa/` for previews and verification frames. Sample meaningful scenes and review representative frames before the final render. Run `python scripts/studio.py check` for a repository-only check. Keep the finished export in the app’s ignored `exports/` or under `renders/<slug>/` for standalone renders.
 
