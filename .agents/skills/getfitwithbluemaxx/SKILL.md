@@ -1,0 +1,14 @@
+---
+name: getfitwithbluemaxx
+description: Create or recreate MuscleMaxx fitness, nutrition, and anatomy explainers in the Get Fit with BlueMaxx pitch-black, white anatomical monoline style with selective cobalt highlights. Use when asked for BlueMaxx or a black-and-cobalt anatomical ecorché reel, not for generic blue-mascot or stickman videos.
+---
+
+# Get Fit with BlueMaxx
+
+Produce portrait 1080×1920, 60 fps explainers with one white anatomical monoline focal point per beat. Use pitch-black (#000000), dark occlusion (#050608), off-white (#F2F5FA), selective cobalt (#3B9EFF / #6BC0FF), mint (#4EF08A) for positive cues, and coral (#F05D6E) for warnings. Never use yellow or gold.
+
+1. **Choose the beat.** For a new preview, animate one recognizable action or clear visual concept in the requested runtime. For an authorized reference, probe format and duration, then review a 1 fps contact sheet and hero stills. If only a transcript is available, state that and design an original visual treatment. Verify exercise or nutrition claims separately; do not use a reference's wording, soundtrack, branding, or unverified outcome claims as your own.
+2. **Build the figure.** Read [production and verification](references/production.md) for obtaining the authorized local PyCairo figure/organ assets and rendering. Reuse their anatomical linework after inspecting the helper code; don't publish or commit the private package. If it isn't accessible, disclose that and make an original anatomical treatment rather than swapping in the regular MuscleMaxx mascot.
+3. **Animate and time.** Keep motion continuous: a slow camera move, coherent articulated poses, thin cobalt wipes, and selective highlights. For an exercise, show at least one legible full rep including a controlled return. Keep captions and callouts subordinate to the anatomy. No progress bars, pill buttons, opaque cards, third-party marks, shockwave rings, or duplicate branding.
+4. **Use voice only when called for.** Fit the script to the requested runtime. Use a single continuous take from the approved local stock voice for prototypes, not welded sentence clips, a celebrity imitation, or cloud TTS. Measure the actual word/cue timing before animating. If that voice isn't available, use a clearly labeled local scratch voice or a silent preview. Use ElevenLabs for a final pass only after explicit approval; re-time and verify that pass. An unvoiced character study needs no soundtrack.
+5. **Verify and deliver.** Do a pre-render hero-and-transition pass, then decode the complete final MP4 and inspect a 1 fps contact sheet and four native-sized detail crops. Use the MuscleMaxx outro only when appropriate and with verified art; treat protein targets as examples, not universal advice. Keep the reference and source unchanged. Deliver the preview privately; upload or move Drive files only when the user's request explicitly covers that action.
