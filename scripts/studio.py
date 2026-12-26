@@ -68,6 +68,9 @@ GUIDES = (
     ".agents/skills/musclemaxx-manga/SKILL.md",
     ".agents/skills/musclemaxx-physique/SKILL.md",
     ".agents/skills/musclemaxx-manga/references/formats.md",
+    ".agents/skills/paper-collage-film/SKILL.md",
+    ".agents/skills/paper-collage-film/references/production.md",
+    ".agents/skills/paper-collage-film/references/scene-schema.md",
 )
 LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)(?:\s+[^)]*)?\)")
 
