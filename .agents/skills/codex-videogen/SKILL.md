@@ -16,7 +16,7 @@ From the root, run `python scripts/studio.py catalog <app> --json`, then start w
 - **Make a glowy split-screen weight progression short:** Use [MuscleMaxx Weight Progression](../musclemaxx-weight-progression/SKILL.md) for the continuous Three.js stickman, example exercises, synchronized weight cues, and keyframe checks.
 - **Make a MuscleMaxx stickman short:** Use [MuscleMaxx Stickman](../musclemaxx-stickman/SKILL.md) for gym “what if” scripts and Three.js videos with the white-and-blue mannequin, Charlie narration, and a MuscleMaxx CTA.
 - **Make a 2D Get Fit with Yeti reel:** Use [Get Fit with Yeti](../getfitwithyeti-skill/SKILL.md) for the mascot masters, form-fix cel animation, and 60 fps reference analysis.
-- **Make a black-and-cobalt anatomical monoline reel:** Use [Get Fit with BlueMaxx](../getfitwithbluemaxx/SKILL.md) for the ecorché figure, selective muscle highlights, and native 60 fps workflow.
+- **Make a black-and-cobalt anatomical monoline reel:** Use [Get Fit with BlueMaxx](../getfitwithbluemaxx/SKILL.md) for private canonical vector rigs, native high-rate animation, expressive timing, and intentional loops.
 - **Make a manga consistency reel:** Use [MuscleMaxx Manga](../musclemaxx-manga/SKILL.md) for six manga formats, RGBA cutouts, timing, and 60 fps visual QA.
 - **Make a 4K physique breakdown:** Use [MuscleMaxx Physique](../musclemaxx-physique/SKILL.md) for editorial cutouts, scorecards, captions, and native 4K render checks.
 - **Work on MuscleMaxx:** Use the sibling [MuscleMaxx video skill](../musclemaxx-video/SKILL.md) to pitch ideas, develop scripts and visual plans, and produce approved videos.

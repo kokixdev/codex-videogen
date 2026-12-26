@@ -1,0 +1,19 @@
+{
+  "fixture": "vector-motion-demo",
+  "title": "Vector motion and loop starter",
+  "duration": "4",
+  "master_fps": 120,
+  "phone_fps": 60,
+  "master_size": [1080, 1920],
+  "voice": "silent",
+  "beats": [
+    {"id":"enter","start_frame":0,"end_frame":48,"role":"hook","intent":"Keep the floor and moving silhouette coherent at the seam."},
+    {"id":"explain","start_frame":48,"end_frame":384,"role":"mechanism","intent":"Show physical contact, a parameterized dial, and a subordinate trace.","cues":[{"id":"start-dial","frame":48,"visual":"Clock winds from the same measured state as its rolling readout."},{"id":"start-trace","frame":120,"visual":"A marker follows the original traced diagram."}]},
+    {"id":"return","start_frame":384,"end_frame":480,"role":"return","intent":"Clear the text/dial overlay by a fade, not a hard reset; continue the same mechanical pose phase."}
+  ],
+  "loop": {
+    "mode":"visual",
+    "end_exclusive":480,
+    "match_through_boundary":["logical-camera","planted-contact","continuous-pose","graphic-opacity","audio-silent"]
+  }
+}
