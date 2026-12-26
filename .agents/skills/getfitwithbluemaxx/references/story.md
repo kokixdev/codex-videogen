@@ -27,11 +27,15 @@ Outline hook → visual mechanism → test/evidence → actionable payoff. Some 
 
 Make the beat sheet machine-readable using the [sample schema](../templates/episode.fixture.json). For production, also store an evidence ledger, script, word anchors, palette, silhouette anchors, body/prop ownership, camera motion, SFX anchors, temporary intentional holds, and delivery settings. Every beat should carry its own role and goal.
 
-### Give the athlete something new to do
+### Build a narration-first action map
 
-Before rendering, add the beat's physical verb, initial/final pose, contact/prop transition, and narrative reason to the sheet. For example, a rest-timer story might move from one hard set to securing the bar, checking a timer, a supported seated recovery, shaking out an arm, or returning to the rack setup. Select only actions that fit the current claim and anatomy; this is not a fixed sequence. Distinguish subject action, camera, graphics and intentional reading holds. A montage of the same rep or bent-rest pose with new words does not count as distinct action. Carry the same gesture across beats only when it advances the explanation or closes the loop. A purposeful repeat can communicate contrast; explicitly mark why.
+For each named beat, start with the measured word span and what viewers should notice. Add a physical verb (or an explicitly graphic-led beat), start/end pose and prop contact, focal composition, meaningful visual change, and transition/hold. Keep subject action, camera, motion graphic and caption separate; pick a single primary focus. A held reading beat is not a motion defect.
 
-At the storyboard and encoded-output review, check neighboring beats side by side for silhouette/pose diversity, purposeful gesture and continuous contact. If action has only changed in camera scale, label or body bob, replace at least one beat with genuinely different motion. Preserve the opening and closing pose/velocity seam when revising.
+- **Action:** A legible wide rep can establish form; switch to a grip/plate insert, a different load or tempo, a supported recovery gesture, or a pose-matched comparison only when it makes the next point clearer. A reach, brace release or brow wipe should change contact or posture, not simply bob the whole figure. Use split-screen just long enough to read the comparison.
+- **Evidence:** Change the visual question, not just the label. An original vector cohort can divide into correctly counted groups, a timeline can advance through the study period, or a lockout guide can show where an illustrative rep stalls. Distinguish study observations from examples; no invented magnitude, mechanism or precision.
+- **Payoff:** Use an action such as recording a set or a progressive check/share cue, not another static card. Let a viewer read the takeaway and verified logo before returning to the opening state. Keep captions and explanatory labels clear as graphics move.
+
+Compare neighboring shots both as thumbnails and in motion. A new zoom, caption, or tempo on the same rep is not a new physical action. If a split, press or recovery silhouette repeats without adding information, replace it with a different pose, focused insert or diagram. Speed up by removing dead beats and advancing the story; don't fill a deliberate evidence hold with noise. Preserve the opening/closing pose and velocity when revising.
 
 ## Analyze an authorized reference
 
