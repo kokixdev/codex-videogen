@@ -1,0 +1,20 @@
+{
+  "file": "musclemaxx-app-icon.png",
+  "app": "Gym Tracker MuscleMaxx",
+  "app_store_id": "6767927728",
+  "usage": "phone-screen-only",
+  "public_listing": "https://apps.apple.com/us/app/gym-tracker-musclemaxx/id6767927728",
+  "source_artwork": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/37/7e/ec377e2e-cb98-d79c-f402-1b3b486b733d/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "source_webp_sha256": "d2483a1e1ab4daf6f744d718b52f70f69cc66f7b4675fd4628c18c607e50e71d",
+  "decoded_source_png_sha256": "e09c2e8b21bb9ddec952c1903f69084c3275a8c2816344a70b378f9970934070",
+  "sha256": "908ba29bd03b12c3e096b71cefb92e64778ff16f52e061d117591778fc4b6dfb",
+  "dimensions": [
+    200,
+    200
+  ],
+  "transparent_pixels": 28828,
+  "opaque_pixels": 10478,
+  "partial_alpha_pixels": 694,
+  "processing": "Remove the background with an antialiased alpha matte; all foreground RGB pixels match the decoded 200×200 published asset.",
+  "rights": "App-owner authorized branded preview asset. The repository code license does not grant rights to the MuscleMaxx name or artwork. Use only for authorized MuscleMaxx product previews, not as a watermark, character source, or generic reusable mark."
+}
